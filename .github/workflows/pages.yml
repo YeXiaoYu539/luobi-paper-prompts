@@ -23,7 +23,11 @@ jobs:
         run: |
           mkdir _site
           cp prototype/*.html _site/
-          cp -r prototype/assets prototype/img prototype/fonts _site/
+          for d in prototype/*/; do
+            n=$(basename "$d")
+            case "$n" in src|screenshots) ;; *) cp -r "$d" "_site/$n" ;; esac
+          done
+          ls -R _site | head -40
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
