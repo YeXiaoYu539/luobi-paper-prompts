@@ -46,19 +46,53 @@ def wan(n): return ("%.1f" % (n / 10000)).rstrip("0").rstrip(".")
 
 
 # ---------- 公共外壳 ----------
+SITE = {}                                             # content/site.json：作者信息、社交账号
+DY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+
+
+def socials(cls="soc"):
+    out = []
+    for l in SITE.get("links", []):
+        if not l.get("url"): continue
+        out.append('<a class="%s" href="%s" target="_blank" rel="noopener me">%s<span>%s</span></a>' % (cls, E(l["url"]), DY_ICON if l["platform"] == "抖音" else "", E(l.get("cta") or l["platform"])))
+    return "".join(out)
+
+
+def footer():
+    au = SITE.get("author", {})
+    return """<footer class="foot">
+  <div class="fcol">
+    <p class="motto s6">帮你把稿子改好，不替你写。</p>
+    <p>落笔是开源的论文提示词手册，目前是测试版。写作规则来自对公开论文和评审的归纳，原文不在本站分发；论文库只列出处和本站整理的要点。</p>
+  </div>
+  <div class="fcol">
+    <h5>作者</h5>
+    <p><b>%s</b></p>
+    <p>2023 年起深度使用 AI 工具，分享好用的工具和真实用法。<a href="index.html#about">关于作者 →</a></p>
+    <div class="socs">%s</div>
+  </div>
+  <div class="fcol">
+    <h5>统计与许可</h5>
+    <p class="cnt" id="busuanzi_container_site_pv" style="display:none">本站访问 <b id="busuanzi_value_site_pv"></b> 次 · 访客 <b id="busuanzi_value_site_uv"></b> 人</p>
+    <p>内容 CC BY 4.0，代码 MIT。图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者。标题字体为思源宋体（SIL OFL 1.1）的裁剪版。<span class="gh" hidden>源码与反馈：<a id="gh-link" href="#">GitHub</a>。</span></p>
+    <p class="fine">浏览量由第三方服务“不蒜子”统计，它会获得访问者的 IP 地址。</p>
+  </div>
+</footer>""" % (E(au.get("headline", "")), socials())
+
+
 def shell(tpl, title, desc, body, nav, n_papers, after="", scripts=(), attrs=""):
     soon = "\n".join('      <span>%s<small>筹备中</small></span>' % s for s in SOON)
     on = lambda k: ' class="on" aria-current="page"' if nav == k else ""
     out = tpl
     for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "N_PAPERS": str(n_papers), "FIELDS_SOON": soon,
                  "ON_WRITE": on("write"), "ON_FIG": " on" if nav == "fig" else "", "ON_PAPERS": on("papers"),
-                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs}.items():
+                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOTER": footer()}.items():
         out = out.replace("{{%s}}" % k, v)
     return out
 
 
 def venue_tags(papers, limit=None):
-    """发表处标签：Nature/Science 系列用金色。"""
+    """发表处标签：Nature/Science 系列用金色；超过 limit 种时只列前 limit 种，末尾写“等 N 种”。"""
     groups = {}
     for p in papers:
         v = p["venue"]
@@ -67,8 +101,9 @@ def venue_tags(papers, limit=None):
         groups[k] = groups.get(k, 0) + 1
     order = ["Nature", "Nature 子刊", "Science Robotics", "CVPR / ICCV", "IEEE TRO", "RSS", "IEEE TPAMI", "ACM TOG"]
     keys = sorted(groups, key=lambda k: (order.index(k) if k in order else 99, -groups[k]))
+    more = '<span class="vt etc">等 %d 种期刊和会议</span>' % len(keys) if limit and len(keys) > limit else ""
     if limit: keys = keys[:limit]
-    return "".join('<span class="vt%s">%s <b>%d</b></span>' % (" gold" if k in ("Nature", "Nature 子刊", "Science Robotics") else "", E(k), groups[k]) for k in keys)
+    return "".join('<span class="vt%s">%s <b>%d</b></span>' % (" gold" if k in ("Nature", "Nature 子刊", "Science Robotics") else "", E(k), groups[k]) for k in keys) + more
 
 
 # ---------- 写作页 ----------
@@ -146,7 +181,7 @@ def build_section(md, ch, tpl, D, figs):
     hero = ('<section class="hero">\n  <div class="no s9" aria-hidden="true">%s</div>\n  <div class="kicker">写作 · 第%s章 · %s</div>\n'
             '  <h1 class="s9">%s</h1>\n  <p class="lead">%s</p>\n  %s\n  <div class="meta">%s</div>\n</section>') % (
         no, cn, en, nm, inline(P["lead"]), proof(P, D["summary"], D["papers"]),
-        "".join("<span>%s</span>" % E(x) for x in draft + ["未经真实稿件测试"]))
+        "".join("<span>%s</span>" % E(x) for x in draft + ["未经真实稿件测试"]) + '<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv"></b> 次</span>')
     steps = re.findall(r"^\d+\.\s+\*\*(.+?)\*\*：(.+)$", section(md, "它会做什么"), re.M)
     st = '<ol class="steps">\n' + "".join('    <li><span class="n s9">%s</span><h3 class="s6">%s</h3><p>%s</p></li>\n' % (
         CN_NUM[i], E(h), inline(p)) for i, (h, p) in enumerate(steps)) + "  </ol>"
@@ -175,7 +210,7 @@ def build_section(md, ch, tpl, D, figs):
     exh = "".join(('<a class="ex-card" href="papers.html#%s"><span class="ex-h"><b class="s6">%s</b><span class="ex-c">被引 %s</span></span>'
                    '<span class="ex-v">%s · %d · %s</span><p>%s</p><span class="ex-go">看这篇的全部要点 →</span></a>') % (
         p["id"], E(name(p)), format(p["cites"], ","), E(p["vshort"]), p["year"], E(p["dir"]), E(next(t for s, t in p["learn"] if s == nm))) for p in ex)
-    exs = ('<section class="sec">\n  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>\n'
+    exs = ('<section class="sec" id="examples">\n  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>\n'
            '  <div class="exm">%s</div>\n</section>') % exh
     # 本章配图
     fs = ""
@@ -184,7 +219,7 @@ def build_section(md, ch, tpl, D, figs):
         F = {f["id"]: f for f in figs}
         tiles = "".join('<a href="figures.html#%s"><span class="plate"><img src="img/%s.webp" alt="%s" loading="lazy"></span><span class="s6">%s<small>%s · %s</small></span></a>' % (
             i, i, E(F[i]["名称"]), E(F[i]["名称"]), E(F[i]["出处"]["发表处"]), F[i]["出处"]["年份"]) for i in ids)
-        fs = ('<section class="sec">\n  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>%s</em></div>\n'
+        fs = ('<section class="sec" id="figs">\n  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>%s</em></div>\n'
               '  <div class="fstrip">%s<a class="all" href="figures.html"><span><b class="s9">%d</b>张顶刊原图<br>去图表页 →</span></a></div>\n</section>') % (E(txt), tiles, len(figs))
     checks = re.findall(r"^\d+\.\s+(.+)$", section(md, "用完后自己核对"), re.M)
     ck = '<ul class="todo">\n' + "".join('    <li><label><input type="checkbox"><span>%s</span></label></li>\n' % inline(c, False) for c in checks) + "  </ul>"
@@ -217,8 +252,10 @@ def build_section(md, ch, tpl, D, figs):
     nxt = ('<a class="nx" href="%s.html"><small>下一章</small><b class="s6">%s</b></a>' % (CHAPTERS[i + 1][1], CHAPTERS[i + 1][2]) if i + 1 < len(CHAPTERS)
            else '<a class="nx" href="figures.html"><small>写完了，去画图</small><b class="s6">图表</b></a>')
     pnh = '<nav class="pn" aria-label="上一章和下一章">\n  %s\n  %s\n</nav>' % (prev, nxt)
+    toc = [("prompt", "提示词"), ("steps", "它会做什么"), ("ba", "落笔前后"), ("examples", "高引论文这样写")] + ([("figs", "本章配图")] if fs else []) + [("check", "用完后核对"), ("evidence", "写法依据")]
+    toch = '<nav class="toc" aria-label="本页"><h4>本页</h4>%s</nav>' % "".join('<a href="#%s">%s</a>' % (i, t) for i, t in toc)
     body = tpl
-    for k, v in {"RAIL": rail(cid, figs), "RAILFIG": railfig(figs), "HERO": hero, "STEPS_EN": "%s STEPS" % EN_NUM[len(steps)], "STEPS": st,
+    for k, v in {"TOC": toch, "NAME": nm, "RAIL": rail(cid, figs), "RAILFIG": railfig(figs), "HERO": hero, "STEPS_EN": "%s STEPS" % EN_NUM[len(steps)], "STEPS": st,
                  "MS": ms, "EXEMPLARS": exs, "FIGSTRIP": fs, "CHECKS": ck, "EVIDENCE": ev, "PN": pnh}.items():
         body = body.replace("{{%s}}" % k, v)
     body += ('\n<script type="text/plain" id="p-full">\n%s\n</script>\n<script type="text/plain" id="p-short">\n%s\n</script>' % (
@@ -274,8 +311,28 @@ def build_home(D, figs, metas):
   <div class="sec-h"><h2 class="s6">图表</h2><i>FIGURES</i><a href="figures.html">看全部 %d 张 →</a></div>
   <div class="cats">%s</div>
 </section>
-</main>''' % (S["n"], len(figs), wall, S["n"], S["n"], wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
-              S["review_items"], S["reviews_with_items"], venue_tags(papers), fam, chs, len(figs), cats)
+''' % (S["n"], len(figs), wall, S["n"], S["n"], wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
+              S["review_items"], S["reviews_with_items"], venue_tags(papers, 6), fam, chs, len(figs), cats) + author_block()
+
+
+def author_block():
+    au = SITE.get("author", {})
+    if not au: return "</main>"
+    tags = "".join('<span>%s</span>' % E(t) for t in au.get("tags", []))
+    cta = socials("btn pri s6")
+    return """<section class="band" id="about">
+  <div class="sec-h"><h2 class="s6">关于作者</h2><i>ABOUT</i></div>
+  <div class="au">
+    <div class="au-av" aria-hidden="true">🐯</div>
+    <div class="au-tx">
+      <b class="s6">%s</b>
+      <div class="au-tags">%s</div>
+      <p>%s</p>
+    </div>
+    <div class="au-cta">%s</div>
+  </div>
+</section>
+</main>""" % (E(au.get("name") or au.get("headline", "")), tags, E(au.get("bio", "")), cta)
 
 
 # ---------- 论文库 ----------
@@ -373,6 +430,8 @@ def main():
     for d in ("fonts", "assets", "img"): os.makedirs(os.path.join(out, d), exist_ok=True)
     for n in ("site.css", "site.js", "section.js", "figures.js", "papers.js"): shutil.copy(os.path.join(tdir, n), os.path.join(out, "assets", n))
     D = json.load(open(os.path.join(root, "content", "papers", "papers.json"), encoding="utf-8"))
+    sp = os.path.join(root, "content", "site.json")
+    if os.path.exists(sp): SITE.update(json.load(open(sp, encoding="utf-8")))
     figs = json.load(open(os.path.join(root, "content", "figures", "figures.json"), encoding="utf-8"))
     for f in figs:
         p = os.path.join(root, "content", "figures", "img", f["id"] + ".webp")

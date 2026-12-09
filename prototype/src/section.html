@@ -3,6 +3,7 @@
   <div class="rail-in">
     <h4>写作 · 六章</h4>
     {{RAIL}}
+    {{TOC}}
     {{RAILFIG}}
   </div>
 </aside>
@@ -10,7 +11,7 @@
 <main>
 {{HERO}}
 
-<section class="card" aria-labelledby="p-title">
+<section class="card" id="prompt" aria-labelledby="p-title">
   <div class="card-top">
     <h2 class="s6" id="p-title">提示词</h2>
     <div class="seg" role="group" aria-label="版本">
@@ -41,12 +42,12 @@
   </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="steps">
   <div class="sec-h"><h2 class="s6">它会做什么</h2><i>{{STEPS_EN}}</i></div>
   {{STEPS}}
 </section>
 
-<section class="sec">
+<section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">{{MS}}</div>
 </section>
@@ -55,7 +56,7 @@
 
 {{FIGSTRIP}}
 
-<section class="sec">
+<section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   {{CHECKS}}
 </section>
@@ -65,3 +66,4 @@
 {{PN}}
 </main>
 </div>
+<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制{{NAME}}提示词</span></button><a href="#prompt">看全文</a></div>

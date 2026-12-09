@@ -55,6 +55,7 @@
       <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
       <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
     </ol>
+    <nav class="toc" aria-label="本页"><h4>本页</h4><a href="#prompt">提示词</a><a href="#steps">它会做什么</a><a href="#ba">落笔前后</a><a href="#examples">高引论文这样写</a><a href="#figs">本章配图</a><a href="#check">用完后核对</a><a href="#evidence">写法依据</a></nav>
     <a class="railfig" href="figures.html"><span class="rf-img"><i style="background-image:url(img/B02_F2.webp)"></i><i style="background-image:url(img/B03_F5.webp)"></i><i style="background-image:url(img/B13_F1.webp)"></i><i style="background-image:url(img/A12_F6.webp)"></i></span><b class="s6">图表 →</b><small>16 张顶刊原图，连同提示词和配色一起复制</small></a>
   </div>
 </aside>
@@ -65,11 +66,11 @@
   <div class="kicker">写作 · 第四章 · METHOD</div>
   <h1 class="s9">方法</h1>
   <p class="lead">审稿人最常批评的就是方法部分。把提示词连同你的草稿、公式和框图交给智能体，它<strong>先给全貌</strong>，再逐个模块讲清<strong>为什么这样设计</strong>。</p>
-  <a class="proof" href="papers.html"><span class="pf-n s9">37</span><span class="pf-t">篇高引论文<small>合计被引 11 万次 · 127 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>2</b></span><span class="vt gold">Nature 子刊 <b>9</b></span><span class="vt gold">Science Robotics <b>3</b></span><span class="vt">CVPR / ICCV <b>6</b></span><span class="vt">IEEE TRO <b>6</b></span></span><span class="pf-go">看论文库 →</span></a>
-  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span></div>
+  <a class="proof" href="papers.html"><span class="pf-n s9">37</span><span class="pf-t">篇高引论文<small>合计被引 11 万次 · 127 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>2</b></span><span class="vt gold">Nature 子刊 <b>9</b></span><span class="vt gold">Science Robotics <b>3</b></span><span class="vt">CVPR / ICCV <b>6</b></span><span class="vt">IEEE TRO <b>6</b></span><span class="vt etc">等 12 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
+  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span><span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv"></b> 次</span></div>
 </section>
 
-<section class="card" aria-labelledby="p-title">
+<section class="card" id="prompt" aria-labelledby="p-title">
   <div class="card-top">
     <h2 class="s6" id="p-title">提示词</h2>
     <div class="seg" role="group" aria-label="版本">
@@ -100,7 +101,7 @@
   </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="steps">
   <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
   <ol class="steps">
     <li><span class="n s9">壹</span><h3 class="s6">理清流程</h3><p>从你的草稿、公式和框图里理出模块、顺序和数据流。</p></li>
@@ -110,7 +111,7 @@
   </ol>
 </section>
 
-<section class="sec">
+<section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">
     <article class="sheet before">
@@ -132,17 +133,17 @@
   </div>
 </section>
 
-<section class="sec">
+<section class="sec" id="examples">
   <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>
   <div class="exm"><a class="ex-card" href="papers.html#A02"><span class="ex-h"><b class="s6">KISS-ICP</b><span class="ex-c">被引 786</span></span><span class="ex-v">IEEE RA-L · 2023 · 定位与状态估计</span><p>开头一段把流程列成四步，后面小节标题直接写“Step 1…Step 4”，读者始终知道自己在哪一步。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#B01"><span class="ex-h"><b class="s6">Perceptive Locomotion in the Wild</b><span class="ex-c">被引 1,479</span></span><span class="ex-v">Science Robotics · 2022 · 运动控制与操作</span><p>Overview 用三句话交代教师训练、学生蒸馏、零样本部署三个阶段并配总览图，随后先用 POMDP 形式化问题，再按三阶段顺序展开。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#C03"><span class="ex-h"><b class="s6">3D Gaussian Splatting</b><span class="ex-c">被引 13,221</span></span><span class="ex-v">ACM TOG · 2023 · 计算机视觉</span><p>用一节短“Overview”先交代输入、表示、优化、渲染四步及各自所在章节，再分章展开，读者始终知道自己在哪一步。</p><span class="ex-go">看这篇的全部要点 →</span></a></div>
 </section>
 
-<section class="sec">
+<section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>方法部分的示意图：先给全貌，再画清模块和数据流。</em></div>
   <div class="fstrip"><a href="figures.html#A11_FED2"><span class="plate"><img src="img/A11_FED2.webp" alt="网络结构图（虚线分组）" loading="lazy"></span><span class="s6">网络结构图（虚线分组）<small>Nature Machine Intelligence · 2022</small></span></a><a href="figures.html#A12_F3"><span class="plate"><img src="img/A12_F3.webp" alt="原理示意图（三联极简）" loading="lazy"></span><span class="s6">原理示意图（三联极简）<small>Nature Communications · 2024</small></span></a><a href="figures.html#B03_F1"><span class="plate"><img src="img/B03_F1.webp" alt="模型结构图（时间展开、极简）" loading="lazy"></span><span class="s6">模型结构图（时间展开、极简）<small>Nature · 2025</small></span></a><a class="all" href="figures.html"><span><b class="s9">16</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 
-<section class="sec">
+<section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   <ul class="todo">
     <li><label><input type="checkbox"><span>公式、参数和算法步骤与你的原稿一致，没有被改动含义。</span></label></li>
@@ -177,6 +178,7 @@
 </nav>
 </main>
 </div>
+<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制方法提示词</span></button><a href="#prompt">看全文</a></div>
 
 <script type="text/plain" id="p-full">
 请帮我修改或重写论文的方法部分。
@@ -232,14 +234,28 @@
 请帮我修改或重写论文的方法部分。先读我给的材料，弄清输入输出和符号、整体流程、每个关键设计及其理由、假设、实现细节；只有整体流程或设计理由找不到时才问我，最多三个问题。然后写：开头一段先讲全貌并指向总览图，再定义问题和符号，每个模块一个描述性小标题，每个设计按"为什么需要、怎么做、带来什么"来写，写明假设，实现细节和超参数给全。公式和参数只能来自我的材料，缺的标【待补】，推测的理由单独列出，不要编造。最后给出符号表、改动说明和需要我确认的地方。投稿去向：【名称】。材料：【粘贴】
 </script>
 
-<footer>
-  <p class="motto s6">帮你把稿子改好，不替你写。</p>
-  落笔是开源的论文提示词手册，目前是测试版。写作规则来自对公开论文和评审的归纳，原文不在本站分发；论文库只列出处和本站整理的要点；图表页只收录 CC BY 许可论文的原图，并注明出处。<br>
-  本站内容以 CC BY 4.0 发布，代码以 MIT 发布；图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者。标题字体为思源宋体（SIL OFL 1.1）的裁剪版。<span class="gh" hidden> 源码与问题反馈：<a id="gh-link" href="#">GitHub</a>。</span>
+<footer class="foot">
+  <div class="fcol">
+    <p class="motto s6">帮你把稿子改好，不替你写。</p>
+    <p>落笔是开源的论文提示词手册，目前是测试版。写作规则来自对公开论文和评审的归纳，原文不在本站分发；论文库只列出处和本站整理的要点。</p>
+  </div>
+  <div class="fcol">
+    <h5>作者</h5>
+    <p><b>中山大学工科博士 · 科研院所高级工程师</b></p>
+    <p>2023 年起深度使用 AI 工具，分享好用的工具和真实用法。<a href="index.html#about">关于作者 →</a></p>
+    <div class="socs"></div>
+  </div>
+  <div class="fcol">
+    <h5>统计与许可</h5>
+    <p class="cnt" id="busuanzi_container_site_pv" style="display:none">本站访问 <b id="busuanzi_value_site_pv"></b> 次 · 访客 <b id="busuanzi_value_site_uv"></b> 人</p>
+    <p>内容 CC BY 4.0，代码 MIT。图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者。标题字体为思源宋体（SIL OFL 1.1）的裁剪版。<span class="gh" hidden>源码与反馈：<a id="gh-link" href="#">GitHub</a>。</span></p>
+    <p class="fine">浏览量由第三方服务“不蒜子”统计，它会获得访问者的 IP 地址。</p>
+  </div>
 </footer>
 </div>
 
 <script src="assets/site.js"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 <script src="assets/section.js"></script>
 </body>
 </html>

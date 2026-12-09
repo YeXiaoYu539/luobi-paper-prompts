@@ -46,7 +46,7 @@
     else if(b.dataset.venue){st.venue=st.venue===b.dataset.venue?null:b.dataset.venue;press(0,'data-venue',st.venue);render();}
     else if(b.id==='toggle'){st.open=!st.open;render();if(!st.open)paper.scrollIntoView({block:'start'});}
     else if(b.id==='ev-more'){var m=$('meters');m.classList.toggle('all');b.textContent=m.classList.contains('all')?'收起':b.getAttribute('data-label');}
-    else if(b.id==='copy'){copy();}
+    else if(b.id==='copy'||b.id==='dock-copy'){copy();}
   });
   $('ref').addEventListener('change',function(){st.ref=this.checked;render();});
 
@@ -79,4 +79,17 @@
   if(/venue/.test(q)){st.venue='领域期刊';press(0,'data-venue','领域期刊');}
   if(/all/.test(q)&&$('meters'))$('meters').classList.add('all');
   render();
+  /* 手机：提示词卡片不在视野里时，底部显示复制条 */
+  var dock=$('dock'),card=document.getElementById('prompt');
+  if(dock&&card&&window.IntersectionObserver){
+    new IntersectionObserver(function(es){var v=es[0].isIntersecting||es[0].boundingClientRect.top>0;dock.classList.toggle('on',!v);}).observe(card);
+  }
+  /* 电脑：左栏本页目录随滚动高亮 */
+  var toc=[].slice.call(document.querySelectorAll('.toc a'));
+  if(toc.length){
+    var secs=toc.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))}).filter(Boolean),tk=0;
+    function spy(){tk=0;var cur=secs[0];secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*0.3)cur=s;});
+      toc.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id)});}
+    addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(spy);},{passive:true});spy();
+  }
 })();

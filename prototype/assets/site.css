@@ -514,3 +514,63 @@ body.lock{overflow:hidden}
 footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 .beta{display:flex;gap:10px;align-items:baseline;margin:18px 0 0;padding:10px 14px;border:1px dashed var(--gold);border-radius:4px;font-size:13.5px;line-height:1.7;color:var(--ink2)}
 .beta b{color:var(--gold);white-space:nowrap}
+
+/* ===== 页脚三栏 ===== */
+.foot{display:grid;gap:26px;margin-top:56px;padding:34px 0 56px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--ink2);line-height:1.85}
+.foot p{margin:0 0 8px}
+.foot h5{margin:4px 0 10px;font:400 11.5px/1 var(--sans);letter-spacing:.3em;color:var(--ink3)}
+.foot b{color:var(--ink);font-weight:600}
+.foot .motto{font-size:18px;color:var(--ink);letter-spacing:.1em;margin-bottom:10px}
+.foot .fine{font-size:12px;color:var(--ink3)}
+.foot .cnt b{font-variant-numeric:tabular-nums}
+.socs{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.soc{display:inline-flex;align-items:center;gap:7px;padding:6px 14px 6px 10px;border-radius:999px;background:var(--ink);color:var(--sheet);font-size:13px;letter-spacing:.06em}
+.soc:hover{background:var(--red)}
+.soc svg,.au-cta svg{width:16px;height:16px}
+@media (min-width:860px){.foot{grid-template-columns:1.1fr 1fr 1fr;gap:44px}}
+@media (min-width:1100px){body:not(.wide) .wrap>footer.foot{margin-left:254px}}
+
+/* 关于作者 */
+.au{display:grid;grid-template-columns:auto 1fr;gap:16px 22px;align-items:center;padding:24px;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;box-shadow:var(--shadow)}
+.au-av{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:40px;background:var(--red-faint);box-shadow:inset 0 0 0 2px var(--red-wash)}
+.au-tx b{display:block;font-size:20px;letter-spacing:.06em;line-height:1.4}
+.au-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.au-tags span{padding:1px 10px;border:1px solid var(--rule);border-radius:999px;font-size:12.5px;color:var(--ink2);background:var(--paper)}
+.au-tx p{margin:10px 0 0;font-size:15px;line-height:1.85;color:var(--ink2);max-width:40em}
+.au-cta{grid-column:1/-1}
+.au-cta:empty{display:none}
+@media (min-width:860px){.au{grid-template-columns:auto 1fr auto;padding:28px 30px}.au-cta{grid-column:auto}}
+
+/* 发表处“等 N 种” */
+.vt.etc{border-style:dashed;color:var(--ink3)}
+
+/* 写作页：左栏本页目录 */
+.toc{display:none}
+@media (min-width:1100px){
+  .toc{display:block;margin-top:26px}
+  .toc h4{margin:0 0 10px;font:400 11.5px/1 var(--sans);letter-spacing:.34em;color:var(--ink3)}
+  .toc a{display:block;padding:4px 0 4px 16px;font-size:13.5px;color:var(--ink3);border-left:1px solid var(--rule)}
+  .toc a:hover{color:var(--ink)}
+  .toc a.on{color:var(--red-ink);border-left:2px solid var(--red);padding-left:15px}
+  .railfig{margin-top:22px}
+}
+
+/* 手机：底部复制条 */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .25s}
+.dock.on{transform:none}
+.dock .copy{flex:1;justify-content:center;padding:11px 16px;font-size:15.5px;letter-spacing:.12em}
+.dock a{font-size:13.5px;color:var(--ink2);white-space:nowrap}
+@media (min-width:1100px){.dock{display:none}}
+
+/* 论文库：电脑上两列卡片 */
+@media (min-width:1000px){
+  .plist{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-top:18px;align-items:start}
+  .pp{grid-template-columns:84px minmax(0,1fr);padding:22px 22px 20px;border:1px solid var(--rule);border-radius:8px;background:var(--sheet);transition:border-color .2s}
+  .pp:hover{border-color:var(--ink3)}
+  .pp .cit b{font-size:23px}
+  .pp h3{font-size:18px}
+  .pp dl{background:var(--paper)}
+}
+.foot a{color:var(--red-ink)}
+@media (max-width:600px){.au{align-items:start;gap:12px 14px;padding:20px}.au-av{width:52px;height:52px;font-size:28px}.au-tx b{font-size:17px}}
