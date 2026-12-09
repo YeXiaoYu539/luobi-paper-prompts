@@ -574,3 +574,4 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 }
 .foot a{color:var(--red-ink)}
 @media (max-width:600px){.au{align-items:start;gap:12px 14px;padding:20px}.au-av{width:52px;height:52px;font-size:28px}.au-tx b{font-size:17px}}
+.meta span#busuanzi_container_page_pv::before{display:inline-block;vertical-align:middle;margin:0 8px 2px 0}
