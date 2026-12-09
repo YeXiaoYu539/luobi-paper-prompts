@@ -41,14 +41,31 @@ VT = ["综合类期刊", "领域期刊", "会议"]
 E = lambda s: html.escape(str(s), quote=True)
 
 
-def name(p): return NAME.get(p["id"], p["short"])
+def name(p): return p.get("name") or NAME.get(p["id"], p["short"])
 
 
 def wan(n): return ("%.1f" % (n / 10000)).rstrip("0").rstrip(".")
 
 
 # ---------- 公共外壳 ----------
-SITE = {}                                             # content/site.json：作者信息、社交账号
+SITE = {}                                             # content/site.json：领域列表、作者信息、社交账号
+CUR = {"field": None, "page": "index.html", "n": 0}    # 正在生成的领域和页面
+FIELDS = [{"id": "rcv", "name": "机器人与计算机视觉", "dir": ""}]
+
+
+def rel(frm, to):
+    """从目录 frm 到目录 to 的相对前缀（目录形如 "" 或 "rcv/"）。"""
+    return ("../" * frm.count("/")) + to
+
+
+def field_items():
+    out = []
+    for f in FIELDS:
+        page = CUR["page"] if CUR["page"] != "figures.html" else "index.html"
+        href = rel(CUR["field"]["dir"] if CUR["field"] else "", f["dir"]) + page
+        on = CUR["field"] and f["id"] == CUR["field"]["id"]
+        out.append('      <a href="%s"%s><b>%s</b><small>%s 篇论文</small></a>' % (href, ' class="on" aria-current="true"' if on else "", E(f["name"]), f.get("n", "")))
+    return "\n".join(out)
 DY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
 
 
@@ -74,14 +91,19 @@ def footer():
 
 
 def shell(tpl, title, desc, body, nav, n_papers, after="", scripts=(), attrs=""):
-    soon = "\n".join('      <span>%s<small>筹备中</small></span>' % s for s in SOON)
+    soon = "\n".join('      <span>%s<small>筹备中</small></span>' % s for s in SITE.get("soon", SOON))
+    fname = CUR["field"]["name"] if CUR["field"] else FIELDS[0]["name"]
+    fn = CUR["field"].get("n", n_papers) if CUR["field"] else FIELDS[0].get("n", n_papers)
     on = lambda k: ' class="on" aria-current="page"' if nav == k else ""
     out = tpl
-    for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "N_PAPERS": str(n_papers), "FIELDS_SOON": soon,
+    for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "N_PAPERS": str(fn), "FIELDS_SOON": soon, "FIELD_NAME": E(fname), "FIELD_ITEMS": field_items(),
                  "ON_WRITE": on("write"), "ON_FIG": " on" if nav == "fig" else "", "ON_PAPERS": on("papers"),
                  "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOTER": footer(), "SOCIAL_TOP": social_top()}.items():
         out = out.replace("{{%s}}" % k, v)
     return out
+
+
+GOLD = ("Nature", "Nature 子刊", "Science", "Science Robotics")
 
 
 def venue_tags(papers, limit=None):
@@ -92,11 +114,11 @@ def venue_tags(papers, limit=None):
         k = ("Nature" if v == "Nature" else "Nature 子刊" if v.startswith("Nature ") else "Science Robotics" if v == "Science Robotics"
              else "CVPR / ICCV" if p["vshort"] in ("CVPR", "ICCV") else p["vshort"])
         groups[k] = groups.get(k, 0) + 1
-    order = ["Nature", "Nature 子刊", "Science Robotics", "CVPR / ICCV", "IEEE TRO", "RSS", "IEEE TPAMI", "ACM TOG"]
+    order = ["Nature", "Nature 子刊", "Science", "Science Robotics", "CVPR / ICCV", "IEEE TRO", "RSS", "IEEE TPAMI", "ACM TOG"]
     keys = sorted(groups, key=lambda k: (order.index(k) if k in order else 99, -groups[k]))
     more = '<span class="vt etc">等 %d 种期刊和会议</span>' % len(keys) if limit and len(keys) > limit else ""
     if limit: keys = keys[:limit]
-    return "".join('<span class="vt%s">%s <b>%d</b></span>' % (" gold" if k in ("Nature", "Nature 子刊", "Science Robotics") else "", E(k), groups[k]) for k in keys) + more
+    return "".join('<span class="vt%s">%s <b>%d</b></span>' % (" gold" if k in GOLD else "", E(k), groups[k]) for k in keys) + more
 
 
 # ---------- 写作页 ----------
@@ -162,6 +184,7 @@ def proof(P, summ, papers):
 
 
 USED = set()                                          # 各章示例论文不重复，让读者看到更多论文
+USED_DIRS = []                                        # 已经出现过的方向，按出现顺序
 
 
 def build_section(md, ch, tpl, D, figs):
@@ -196,10 +219,13 @@ def build_section(md, ch, tpl, D, figs):
         quote("修改前"), quote("修改后"), "\n".join(notes), E(cap))
     # 高引论文这样写：每个方向取被引最高、且这一章有“值得借鉴”的一篇
     ex = []
-    for d in DIRS:
-        cand = sorted((p for p in D["papers"] if p["dir"] == d and any(s == nm for s, _ in p["learn"])), key=lambda p: -p["cites"])
-        cand = [p for p in cand if p["id"] not in USED] or cand
-        if cand: ex.append(cand[0]); USED.add(cand[0]["id"])
+    # 方向轮换：各章依次取还没出现过的方向，每个方向取被引最高、且这一章有“值得借鉴”的论文
+    cand = sorted((p for p in D["papers"] if any(s == nm for s, _ in p["learn"])), key=lambda p: -p["cites"])
+    dirs = [d for d in D["summary"]["dirs"] if d not in USED_DIRS] + [d for d in D["summary"]["dirs"] if d in USED_DIRS]
+    for d in dirs:
+        if len(ex) == 3: break
+        pick = next((p for p in cand if p["dir"] == d and p["id"] not in USED), None)
+        if pick: ex.append(pick); USED.add(pick["id"]); USED_DIRS.append(d) if d not in USED_DIRS else None
     exh = "".join(('<a class="ex-card" href="papers.html#%s"><span class="ex-h"><b class="s6">%s</b><span class="ex-c">被引 %s</span></span>'
                    '<span class="ex-v">%s · %d · %s</span><p>%s</p><span class="ex-go">看这篇的全部要点 →</span></a>') % (
         p["id"], E(name(p)), format(p["cites"], ","), E(p["vshort"]), p["year"], E(p["dir"]), E(next(t for s, t in p["learn"] if s == nm))) for p in ex)
@@ -272,7 +298,7 @@ def build_home(D, figs, metas):
     return '''<main>
 <section class="home-hero">
   <div>
-    <div class="kicker">机器人与计算机视觉 · %d 篇高引论文</div>
+    <div class="kicker">%s · %d 篇高引论文</div>
     <h1 class="s9"><span>照着顶刊，</span><br><span>写论文、<em>画图</em>。</span></h1>
     <p class="lead">六章写作提示词，每条规则都来自高引论文的统计；%d 张顶刊原图，连同提示词和配色一起复制给你的智能体。</p>
     <div class="cta"><a class="btn pri s6" href="abstract.html">开始写作 →</a><a class="btn s6" href="figures.html">看图表</a></div>
@@ -304,7 +330,7 @@ def build_home(D, figs, metas):
   <div class="sec-h"><h2 class="s6">图表</h2><i>FIGURES</i><a href="figures.html">看全部 %d 张 →</a></div>
   <div class="cats">%s</div>
 </section>
-''' % (S["n"], len(figs), wall, S["n"], S["n"], wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
+''' % (E(S["field_name"]), S["n"], len(figs), wall, S["n"], S["n"], wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
               S["review_items"], S["reviews_with_items"], venue_tags(papers, 6), fam, chs, len(figs), cats) + "</main>"
 
 
@@ -388,8 +414,8 @@ def build_papers(D):
 </main>
 <script type="application/json" id="rules">%s</script>''' % (
         S["n"], S["n"], format(S["cites_sum"], ","), S["cites_source"], S["cites_date"], format(S["cites_median"], ","), S["review_items"],
-        S["reviews_files"], S["reviews_with_items"], venue_tags(papers),
-        seg("d", ["全部"] + DIRS, lambda v: len(papers) if v == "全部" else sum(1 for p in papers if p["dir"] == v)),
+        S["reviews_files"], S["reviews_with_items"], venue_tags(papers, 8),
+        seg("d", ["全部"] + S["dirs"], lambda v: len(papers) if v == "全部" else sum(1 for p in papers if p["dir"] == v)),
         seg("v", ["全部"] + VT + ["公开评审"], lambda v: len(papers) if v == "全部" else sum(1 for p in papers if (p["review"] if v == "公开评审" else p["vtype"] == v))),
         len(papers), "\n".join(items), S["cites_source"], S["cites_date"],
         json.dumps({k: {"yes": r["yes"], "n": r["n"], "label": E(r.get("label", k)), "page": r.get("page", "")} for k, r in D["rules"].items() if "label" in r},
@@ -421,35 +447,61 @@ def main():
     T = lambda n: open(os.path.join(tdir, n), encoding="utf-8").read()
     out = os.path.join(root, "prototype")
     for d in ("fonts", "assets", "img"): os.makedirs(os.path.join(out, d), exist_ok=True)
-    for n in ("site.css", "site.js", "section.js", "figures.js", "papers.js"): shutil.copy(os.path.join(tdir, n), os.path.join(out, "assets", n))
-    D = json.load(open(os.path.join(root, "content", "papers", "papers.json"), encoding="utf-8"))
+    for nm_ in ("site.css", "site.js", "section.js", "figures.js", "papers.js"): shutil.copy(os.path.join(tdir, nm_), os.path.join(out, "assets", nm_))
     sp = os.path.join(root, "content", "site.json")
     if os.path.exists(sp): SITE.update(json.load(open(sp, encoding="utf-8")))
+    # 领域：content/fields/<id>/paper/*.md 和 papers.json；第一个领域放在站点根目录，其余放在 <dir>/ 子目录
+    if SITE.get("fields"):
+        FIELDS[:] = SITE["fields"]
+        for f in FIELDS:
+            f["content"] = os.path.join(root, "content", "fields", f["id"])
+    else:                                             # 旧结构：只有一个领域
+        FIELDS[0]["content"] = os.path.join(root, "content")
+    for f in FIELDS:
+        pj = os.path.join(f["content"], "papers.json") if SITE.get("fields") else os.path.join(root, "content", "papers", "papers.json")
+        f["D"] = json.load(open(pj, encoding="utf-8")); f["n"] = f["D"]["summary"]["n"]
     figs = json.load(open(os.path.join(root, "content", "figures", "figures.json"), encoding="utf-8"))
     for f in figs:
         p = os.path.join(root, "content", "figures", "img", f["id"] + ".webp")
         f["w"], f["h"] = Image.open(p).size
         shutil.copy(p, os.path.join(out, "img", f["id"] + ".webp"))
         FIGIDS.append(f["id"])
-    shell_t, n = T("shell.html"), D["summary"]["n"]
+    shell_t = T("shell.html")
     c = Collect()
+    GLOBAL = re.compile(r'((?:href|src)=")(assets/|img/|figures\.html)|(url\()(img/)')
     def write(fn, page):
-        open(os.path.join(out, fn), "w", encoding="utf-8").write(page)
+        d = CUR["field"]["dir"] if CUR["field"] else ""
+        if d:                                         # 子目录里的页面：共用资源和图表页改成上一级
+            page = GLOBAL.sub(lambda m: (m.group(1) or m.group(3)) + "../" + (m.group(2) or m.group(4)), page)
+        os.makedirs(os.path.join(out, d), exist_ok=True)
+        open(os.path.join(out, d, fn), "w", encoding="utf-8").write(page)
         c.stack = []; c.feed(page)
         assert "{{" not in page, (fn, re.findall(r"\{\{\w+\}\}", page))
-        print(fn, len(page) // 1024, "KB")
-    metas = {}
-    for ch in CHAPTERS:
-        md = open(os.path.join(root, "content", "paper", ch[1] + ".md"), encoding="utf-8").read()
-        body, P, full = build_section(md, ch, T("section.html"), D, figs)
-        top = block(md, "meters").split("\n")[0].split("|")
-        metas[ch[1]] = {"home": P["desc"].split("：", 1)[-1], "stat": "<i>%s/%s</i> 篇做到：%s" % (top[1], top[2], E(top[0]))}
-        attrs = ' data-ref="%s"' % E(P["ref"])
-        write(ch[1] + ".html", shell(shell_t, "%s · 落笔 论文提示词手册" % ch[2], P["desc"], body, "write", n, scripts=["section.js"], attrs=attrs))
-        for line in full.split("\n"):                 # 提示词里由脚本渲染成宋体的行
-            if re.match(r"^第.步：", line) or line in ("结构", "表达", "底线", "我的材料"):
-                c.chars["s6"].update(line)
-    # 图表页：图片以 data URI 内嵌（本地打开时复制图片需要同源）
+        print(d + fn, len(page) // 1024, "KB")
+    for F in FIELDS:
+        CUR["field"], D = F, F["D"]
+        n = D["summary"]["n"]; USED.clear(); USED_DIRS.clear()
+        metas = {}
+        for ch in CHAPTERS:
+            mdp = os.path.join(F["content"], "paper", ch[1] + ".md")
+            md = open(mdp, encoding="utf-8").read()
+            CUR["page"] = ch[1] + ".html"
+            body, P, full = build_section(md, ch, T("section.html"), D, figs)
+            metas[ch[1]] = {}
+            attrs = ' data-ref="%s"' % E(P["ref"])
+            write(ch[1] + ".html", shell(shell_t, "%s · %s · 落笔 论文提示词手册" % (ch[2], F["name"]), P["desc"], body, "write", n, scripts=["section.js"], attrs=attrs))
+            for line in full.split("\n"):             # 提示词里由脚本渲染成宋体的行
+                if re.match(r"^第.步：", line) or line in ("结构", "表达", "底线", "我的材料"):
+                    c.chars["s6"].update(line)
+        CUR["page"] = "papers.html"
+        write("papers.html", shell(shell_t, "论文库 · %s · 落笔 论文提示词手册" % F["name"], "落笔 %s 的写作规则来自这 %d 篇高引论文：出处、被引次数和每篇的可学之处。" % (F["name"], n),
+                                   build_papers(D), "papers", n, scripts=["papers.js"], attrs=' class="wide"'))
+        CUR["page"] = "index.html"
+        write("index.html", shell(shell_t, "落笔 · 照着顶刊写论文、画图" + ("" if not F["dir"] else " · " + F["name"]), "论文写作提示词和顶刊图表样式，规则来自 %d 篇高引论文的统计。" % n,
+                                  build_home(D, figs, metas), "home", n, attrs=' class="wide"'))
+    # 图表页：各领域共用，放在根目录；图片以 data URI 内嵌（本地打开时复制图片需要同源）
+    CUR["field"], CUR["page"] = None, "figures.html"
+    n = FIELDS[0]["n"]
     fd = [dict(f, src="data:image/webp;base64," + base64.b64encode(open(os.path.join(root, "content", "figures", "img", f["id"] + ".webp"), "rb").read()).decode()) for f in figs]
     srcs = sorted({f["出处"]["发表处"] for f in figs})
     body = T("figures.html").replace("{{N}}", str(len(figs))).replace("{{N_CAT}}", str(len({f["大类"] for f in figs}))) \
@@ -461,10 +513,6 @@ def main():
         c.chars["s6"].update(f["名称"])
         for line in f["提示词"].split("\n"):
             if re.match(r"^(风格要点|配色方案|要求)", line): c.chars["s6"].update(line)
-    write("papers.html", shell(shell_t, "论文库 · 落笔 论文提示词手册", "落笔的写作规则来自这 %d 篇高引论文：出处、被引次数和每篇的可学之处。" % n,
-                               build_papers(D), "papers", n, scripts=["papers.js"], attrs=' class="wide"'))
-    write("index.html", shell(shell_t, "落笔 · 照着顶刊写论文、画图", "论文写作提示词和顶刊图表样式，规则来自 %d 篇高引论文的统计。" % n,
-                              build_home(D, figs, metas), "home", n, attrs=' class="wide"'))
     c.chars["s9"].update("已复制")
     base = set("0123456789/%.,:;·—-–()（）【】《》“”‘’、，。：；！？+ →")
     for key, weight, src in (("s6", 600, "SourceHanSerifCN-SemiBold.otf"), ("s9", 900, "SourceHanSerifCN-Heavy.otf")):

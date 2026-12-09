@@ -600,3 +600,10 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 .foot .soc{padding:6px 14px 6px 11px;font-size:12.5px;background:#161823;color:#fff}
 .foot .soc svg{color:#25F4EE;filter:drop-shadow(1px 1px 0 #FE2C55)}
 .foot .soc:hover{background:var(--red)}
+/* 领域菜单：多个领域 */
+.fmenu a{background:none;color:var(--ink)}
+.fmenu a:hover{background:var(--paper)}
+.fmenu a.on{background:var(--red-faint)}
+.fmenu a small{color:var(--ink3)}
+.fmenu a.on small{color:var(--red-ink)}
+.fmenu h5+span,.fmenu span+span{margin-top:0}

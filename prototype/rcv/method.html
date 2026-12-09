@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方法 · 机器人与计算机视觉 · 落笔 论文提示词手册</title>
+<meta name="description" content="把提示词连同方法草稿、公式和框图一起交给智能体：它先给全貌，再逐个模块讲清为什么这样设计。">
+<meta property="og:title" content="方法 · 机器人与计算机视觉 · 落笔 论文提示词手册">
+<meta property="og:description" content="把提示词连同方法草稿、公式和框图一起交给智能体：它先给全貌，再逐个模块讲清为什么这样设计。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-ref="粘贴一两篇目标期刊上你想模仿的论文的方法部分">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">机器人与计算机视觉<small>37 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../method.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/method.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>电子信息<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>能源<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="abstract.html" class="on" aria-current="page">写作</a>
+    <a href="../figures.html" class="fig">图表</a>
+    <a href="papers.html">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<div class="grid">
+<aside class="rail" aria-label="写作章节">
+  <div class="rail-in">
+    <h4>写作 · 六章</h4>
+    <ol>
+      <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
+      <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
+      <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
+      <li class="s6 on" aria-current="page"><a href="method.html"><span>04</span>方法</a></li>
+      <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
+      <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
+    </ol>
+    <nav class="toc" aria-label="本页"><h4>本页</h4><a href="#prompt">提示词</a><a href="#steps">它会做什么</a><a href="#ba">落笔前后</a><a href="#examples">高引论文这样写</a><a href="#figs">本章配图</a><a href="#check">用完后核对</a><a href="#evidence">写法依据</a></nav>
+    <a class="railfig" href="../figures.html"><span class="rf-img"><i style="background-image:url(../img/B02_F2.webp)"></i><i style="background-image:url(../img/B03_F5.webp)"></i><i style="background-image:url(../img/B13_F1.webp)"></i><i style="background-image:url(../img/A12_F6.webp)"></i></span><b class="s6">图表 →</b><small>16 张顶刊原图，连同提示词和配色一起复制</small></a>
+  </div>
+</aside>
+
+<main>
+<section class="hero">
+  <div class="no s9" aria-hidden="true">04</div>
+  <div class="kicker">写作 · 第四章 · METHOD</div>
+  <h1 class="s9">方法</h1>
+  <p class="lead">审稿人最常批评的就是方法部分。把提示词连同你的草稿、公式和框图交给智能体，它<strong>先给全貌</strong>，再逐个模块讲清<strong>为什么这样设计</strong>。</p>
+  <a class="proof" href="papers.html"><span class="pf-n s9">37</span><span class="pf-t">篇高引论文<small>合计被引 11 万次 · 127 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>2</b></span><span class="vt gold">Nature 子刊 <b>9</b></span><span class="vt gold">Science Robotics <b>3</b></span><span class="vt">CVPR / ICCV <b>6</b></span><span class="vt">IEEE TRO <b>6</b></span><span class="vt etc">等 12 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
+  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span><span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv"></b> 次</span></div>
+</section>
+
+<section class="card" id="prompt" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="full" aria-pressed="true">完整版</button>
+      <button data-mode="short" aria-pressed="false">一句话版</button>
+    </div>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+  </div>
+</section>
+
+<section class="sec" id="steps">
+  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
+  <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">理清流程</h3><p>从你的草稿、公式和框图里理出模块、顺序和数据流。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>流程或设计理由找不到时才问，最多三个问题。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">先全貌，再细节</h3><p>每个设计讲清为什么需要、怎么做、带来什么。</p></li>
+    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>附上符号表，列出需要你确认的推测。</p></li>
+  </ol>
+</section>
+
+<section class="sec" id="ba">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p><del>本文提出的系统由模块 A、模块 B 和模块 C 组</del><span class="nb"><del>成。</del><span class="mk">1</span></span> <del>在模块 B 中，我们按式 (7) 计算强度残</del><span class="nb"><del>差。</del><span class="mk">2</span></span> <del>阈值 λ 设为 0.05</del><span class="nb"><del>。</del><span class="mk">3</span></span></p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p><ins>图 2 给出了系统总览。每帧扫描先用点到面残差与局部地图匹配；由这一问题的 Hessian 矩阵可以判断哪些方向退化，只在这些方向上加入强度残差；两种残差最后在一次迭代卡尔曼更新中联合求</ins><span class="nb"><ins>解。</ins><span class="mk">1</span></span></p><p><ins><strong>为什么用强度，为什么只用在退化方向上。</strong> 在笔直的隧道中，点到面残差沿轴向几乎没有梯度，惯导的任何小偏差都会让估计在这个方向上自由移动。而即使几何不变，强度仍沿轴向变化，因为接缝和标线改变了反射率。</ins><span class="mk">2</span> 但如果在所有方向上都加入强度项，带噪声的强度读数会干扰那些几何已经约束得很好的方向。因此，我们把强度残差投影到退化子空间上，见式 (7)。</p><p>当某个方向的特征值低于 λ 时，判定为退化；<ins>所有实验均取 λ = 0.05，第 V-D 节表明 λ 在 0.02 到 0.1 之间时结果变化很</ins><span class="nb"><ins>小。</ins><span class="mk">3</span></span></p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span><s>由模块 A、B、C 组成</s>　<b>先讲全貌和数据流，指向总览图</b></span></li>
+    <li><span class="mk">2</span><span><s>直接给公式</s>　<b>先讲朴素做法哪里出问题，再给设计</b></span></li>
+    <li><span class="mk">3</span><span><s>阈值设为 0.05</s>　<b>说明含义，并指向参数敏感性实验</b></span></li>
+  </ol>
+  <p class="cap">示例为说明而虚构，方法和数字都不是真实结果。投稿时按目标期刊的语言写；示例用中文是为了方便对照。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="examples">
+  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>
+  <div class="exm"><a class="ex-card" href="papers.html#A02"><span class="ex-h"><b class="s6">KISS-ICP</b><span class="ex-c">被引 786</span></span><span class="ex-v">IEEE RA-L · 2023 · 定位与状态估计</span><p>开头一段把流程列成四步，后面小节标题直接写“Step 1…Step 4”，读者始终知道自己在哪一步。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#B01"><span class="ex-h"><b class="s6">Perceptive Locomotion in the Wild</b><span class="ex-c">被引 1,479</span></span><span class="ex-v">Science Robotics · 2022 · 运动控制与操作</span><p>Overview 用三句话交代教师训练、学生蒸馏、零样本部署三个阶段并配总览图，随后先用 POMDP 形式化问题，再按三阶段顺序展开。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#C03"><span class="ex-h"><b class="s6">3D Gaussian Splatting</b><span class="ex-c">被引 13,221</span></span><span class="ex-v">ACM TOG · 2023 · 计算机视觉</span><p>用一节短“Overview”先交代输入、表示、优化、渲染四步及各自所在章节，再分章展开，读者始终知道自己在哪一步。</p><span class="ex-go">看这篇的全部要点 →</span></a></div>
+</section>
+
+<section class="sec" id="figs">
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>方法部分的示意图：先给全貌，再画清模块和数据流。</em></div>
+  <div class="fstrip"><a href="../figures.html#A11_FED2"><span class="plate"><img src="../img/A11_FED2.webp" alt="网络结构图（虚线分组）" loading="lazy"></span><span class="s6">网络结构图（虚线分组）<small>Nature Machine Intelligence · 2022</small></span></a><a href="../figures.html#A12_F3"><span class="plate"><img src="../img/A12_F3.webp" alt="原理示意图（三联极简）" loading="lazy"></span><span class="s6">原理示意图（三联极简）<small>Nature Communications · 2024</small></span></a><a href="../figures.html#B03_F1"><span class="plate"><img src="../img/B03_F1.webp" alt="模型结构图（时间展开、极简）" loading="lazy"></span><span class="s6">模型结构图（时间展开、极简）<small>Nature · 2025</small></span></a><a class="all" href="../figures.html"><span><b class="s9">16</b>张顶刊原图<br>去图表页 →</span></a></div>
+</section>
+
+<section class="sec" id="check">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>公式、参数和算法步骤与你的原稿一致，没有被改动含义。</span></label></li>
+    <li><label><input type="checkbox"><span>它写出的设计理由，确实是你当初这样设计的原因。</span></label></li>
+    <li><label><input type="checkbox"><span>所有【待补】都已填上或删掉，符号表里没有冲突。</span></label></li>
+  </ul>
+</section>
+
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>37 篇高引论文</em></div>
+  <p class="ev-intro">提示词里的规则，对应高引论文方法部分的这些统计。点任意一条，看是哪些论文做到了。</p>
+  <ul class="meters" id="meters">
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">小节标题写清这一节做什么<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 37 篇">37<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 37 篇，按被引排序。<a href="papers.html#rule=method.titles">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C02">MAE<small>CVPR</small></a><a href="papers.html#C04">DINOv2<small>TMLR</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#C05">SR3<small>IEEE TPAMI</small></a><a href="papers.html#B09">ALOHA<small>RSS</small></a><a href="papers.html#C06">PVT v2<small>CVM</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#B03">DreamerV3<small>Nature</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#A03">GVINS<small>IEEE TRO</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A04">Kimera-Multi<small>IEEE TRO</small></a><a href="papers.html#A05">AnyLoc<small>IEEE RA-L</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#B07">Racing: OC vs. RL<small>Science Robotics</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B10">Tactile–Vision Housekeeping<small>Nature Communications</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A08">DM-VIO<small>IEEE RA-L</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#C13">MiniCPM-V<small>Nature Communications</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a><a href="papers.html#B13">SINDy-RL<small>Nature Communications</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">关键设计讲清为什么这样设计<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 35 篇">35<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:94.6%"></i></span><div class="who"><p>做到的 35 篇，按被引排序。<a href="papers.html#rule=method.why">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C02">MAE<small>CVPR</small></a><a href="papers.html#C04">DINOv2<small>TMLR</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#B09">ALOHA<small>RSS</small></a><a href="papers.html#C06">PVT v2<small>CVM</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#B03">DreamerV3<small>Nature</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#A03">GVINS<small>IEEE TRO</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A04">Kimera-Multi<small>IEEE TRO</small></a><a href="papers.html#A05">AnyLoc<small>IEEE RA-L</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#B07">Racing: OC vs. RL<small>Science Robotics</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A08">DM-VIO<small>IEEE RA-L</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#C13">MiniCPM-V<small>Nature Communications</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a><a href="papers.html#B13">SINDy-RL<small>Nature Communications</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">有总览图<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 34 篇">34<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:91.9%"></i></span><div class="who"><p>做到的 34 篇，按被引排序。<a href="papers.html#rule=method.fig">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C02">MAE<small>CVPR</small></a><a href="papers.html#C04">DINOv2<small>TMLR</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#C05">SR3<small>IEEE TPAMI</small></a><a href="papers.html#B09">ALOHA<small>RSS</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#B03">DreamerV3<small>Nature</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#A03">GVINS<small>IEEE TRO</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A04">Kimera-Multi<small>IEEE TRO</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#B07">Racing: OC vs. RL<small>Science Robotics</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B10">Tactile–Vision Housekeeping<small>Nature Communications</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A08">DM-VIO<small>IEEE RA-L</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#C13">MiniCPM-V<small>Nature Communications</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a><a href="papers.html#B13">SINDy-RL<small>Nature Communications</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开头先讲全貌<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 33 篇">33<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:89.2%"></i></span><div class="who"><p>做到的 33 篇，按被引排序。<a href="papers.html#rule=method.overview">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C02">MAE<small>CVPR</small></a><a href="papers.html#C04">DINOv2<small>TMLR</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#C05">SR3<small>IEEE TPAMI</small></a><a href="papers.html#B09">ALOHA<small>RSS</small></a><a href="papers.html#C06">PVT v2<small>CVM</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#B03">DreamerV3<small>Nature</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A04">Kimera-Multi<small>IEEE TRO</small></a><a href="papers.html#A05">AnyLoc<small>IEEE RA-L</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B10">Tactile–Vision Housekeeping<small>Nature Communications</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#C13">MiniCPM-V<small>Nature Communications</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a><a href="papers.html#B13">SINDy-RL<small>Nature Communications</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">写明假设或适用条件<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 29 篇">29<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:78.4%"></i></span><div class="who"><p>做到的 29 篇，按被引排序。<a href="papers.html#rule=method.assume">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#C05">SR3<small>IEEE TPAMI</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#A03">GVINS<small>IEEE TRO</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A04">Kimera-Multi<small>IEEE TRO</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#B07">Racing: OC vs. RL<small>Science Robotics</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A08">DM-VIO<small>IEEE RA-L</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#C13">MiniCPM-V<small>Nature Communications</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">先定义问题和符号<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 26 篇">26<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:70.3%"></i></span><div class="who"><p>做到的 26 篇，按被引排序。<a href="papers.html#rule=method.notation">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C03">3D Gaussian Splatting<small>ACM TOG</small></a><a href="papers.html#C05">SR3<small>IEEE TPAMI</small></a><a href="papers.html#C06">PVT v2<small>CVM</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#A01">FAST-LIO2<small>IEEE TRO</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#B04">AnyGrasp<small>IEEE TRO</small></a><a href="papers.html#B05">Real-world Humanoid Locomotion<small>Science Robotics</small></a><a href="papers.html#A03">GVINS<small>IEEE TRO</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A05">AnyLoc<small>IEEE RA-L</small></a><a href="papers.html#B06">Perceptive Locomotion via NMPC<small>IEEE TRO</small></a><a href="papers.html#B07">Racing: OC vs. RL<small>Science Robotics</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#B11">M4 Morphobot<small>Nature Communications</small></a><a href="papers.html#A08">DM-VIO<small>IEEE RA-L</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#B12">Gait Transitions<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">超参数给全<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="37 篇里 22 篇">22<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:59.5%"></i></span><div class="who"><p>做到的 22 篇，按被引排序。<a href="papers.html#rule=method.hparams">在论文库里看 →</a></p><div class="pc"><a href="papers.html#C01">Segment Anything<small>ICCV</small></a><a href="papers.html#C02">MAE<small>CVPR</small></a><a href="papers.html#C04">DINOv2<small>TMLR</small></a><a href="papers.html#C11">MedSAM<small>Nature Communications</small></a><a href="papers.html#B09">ALOHA<small>RSS</small></a><a href="papers.html#C06">PVT v2<small>CVM</small></a><a href="papers.html#C10">Depth Anything<small>CVPR</small></a><a href="papers.html#B08">Diffusion Policy<small>RSS</small></a><a href="papers.html#B03">DreamerV3<small>Nature</small></a><a href="papers.html#C07">CoCa<small>TMLR</small></a><a href="papers.html#C09">LightGlue<small>ICCV</small></a><a href="papers.html#C08">StrongSORT<small>IEEE TMM</small></a><a href="papers.html#B01">Perceptive Locomotion in the Wild<small>Science Robotics</small></a><a href="papers.html#A09">NICE-SLAM<small>CVPR</small></a><a href="papers.html#B02">Champion-level Drone Racing<small>Nature</small></a><a href="papers.html#A10">Gaussian Splatting SLAM<small>CVPR</small></a><a href="papers.html#A02">KISS-ICP<small>IEEE RA-L</small></a><a href="papers.html#C12">Multimodal Foundation Model<small>Nature Communications</small></a><a href="papers.html#A05">AnyLoc<small>IEEE RA-L</small></a><a href="papers.html#A06">FAST-LIVO2<small>IEEE TRO</small></a><a href="papers.html#A11">Robust Positioning<small>Nature Machine Intelligence</small></a><a href="papers.html#A12">Moving Event Detection<small>Nature Communications</small></a></div></div></li>
+  </ul>
+  <button class="ev-more" id="ev-more" data-label="查看全部 7 条">查看全部 7 条</button>
+  <div class="quote">
+    <div class="big s9">59<small> / 127</small></div>
+    <p>公开评审的 127 条批评里，59 条针对方法部分，最多的是<b>方法描述不清</b>（25 条）、<b>可复现性信息不足</b>（11 条）和<b>术语或符号不清</b>（11 条）。</p>
+  </div>
+  <p class="caveat">样本来自机器人与智能系统方向，2022 到 2025 年发表。Nature 系列把方法放在文末 Methods，统计时取 Methods 一节，系统总览写在正文的也算"先讲全貌"。实现细节有 20 篇放在方法内，12 篇放在实验设置里，两种都可以。</p>
+</section>
+
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="related.html"><small>上一章</small><b class="s6">相关工作</b></a>
+  <a class="nx" href="experiments.html"><small>下一章</small><b class="s6">实验</b></a>
+</nav>
+</main>
+</div>
+<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制方法提示词</span></button><a href="#prompt">看全文</a></div>
+
+<script type="text/plain" id="p-full">
+请帮我修改或重写论文的方法部分。
+
+我的材料
+【粘贴或上传你手头的材料：现有方法部分、公式推导、算法步骤、框图、代码或参数说明，以及引言。如果你的智能体能读取文件，也可以直接写文件夹路径】
+
+投稿去向：【期刊或会议的名称；不确定可以写"会议""领域期刊""综合类期刊"之一】
+参考论文：【可选。贴一两篇目标期刊上你想模仿的论文的方法部分；没有就删掉这一行】
+
+第一步：先读材料，不要急着写
+从材料里找出五件事，每件注明出处，或标明"材料里没有"：
+1. 问题的输入、输出和目标，以及用到的符号。
+2. 整体流程：有哪几个模块，按什么顺序，数据怎么在模块之间流动。
+3. 每个关键设计：做了什么，为什么这样做（针对什么困难，换成更简单的做法会出什么问题）。
+4. 方法成立的假设和适用条件。
+5. 实现细节和超参数。
+同时检查：符号有没有前后不一致，有没有用了但没定义的符号。
+
+第二步：只问缺的
+只有当第 2、3 件事在材料里找不到时才问我，因为审稿人最常批评的就是"流程讲不清"和"不知道为什么这样设计"。最多问三个问题，一次问完，然后等我回答。每个问题只问一件事，一句话问完，能给选项就给选项。
+其余缺的内容不用问，写的时候用【待补】标出。
+
+第三步：写方法部分
+我给了现有方法部分时，在原稿基础上改：问题只在局部就只改局部，结构有问题就重排，并保留我原稿里正确的公式和术语。语言与我的材料一致。
+
+结构
+1. 开头一段先讲全貌：输入什么、输出什么、几个模块怎么串起来，并指向总览图。材料里没有总览图时，在开头标【待补：总览图】，并用三五句话说明这张图应该画什么。
+2. 接着定义问题和符号。符号只定义一次，全文一致。
+3. 每个模块一个小节，按数据流的顺序排。小节标题写这一节做什么，例如"退化方向检测"，不写"模块 A"。
+4. 每个关键设计按"为什么需要、怎么做、带来什么"的顺序写：先讲朴素做法在哪里会出问题，再给出设计，最后说它解决了什么、代价是什么。
+5. 写明方法成立的假设和适用条件。
+6. 实现细节和超参数集中放在最后一个小节，或注明放到实验设置里，要给全，让别人能复现。
+
+表达
+1. 每个重要公式后面用一句话说明它在算什么，以及各项的含义。
+2. 第一次出现的术语用一句话解释，之后叫法保持一致。
+3. 不写"显然""易得""众所周知"，推导跳步的地方补一句说明。
+4. 一句话说一件事；步骤多时用编号列出。
+
+底线
+1. 公式、算法步骤和参数只能来自我的材料，不改变它们的含义。材料里没写清的，用【待补：需要什么】标出。
+2. 材料里没有写明的实现细节和设计理由，不要自己推断成事实；你推测的理由要单独列出让我确认。
+3. 不把实验里没验证过的性质写成方法的优点。
+
+第四步：交付
+1. 方法部分全文，标出小节结构。
+2. 符号表：每个符号一行，写明含义和首次出现的位置。
+3. 改动说明，不超过五条，每条一句话。
+4. 需要我确认的地方：全部【待补】，以及你推测出来的设计理由。
+</script>
+<script type="text/plain" id="p-short">
+请帮我修改或重写论文的方法部分。先读我给的材料，弄清输入输出和符号、整体流程、每个关键设计及其理由、假设、实现细节；只有整体流程或设计理由找不到时才问我，最多三个问题。然后写：开头一段先讲全貌并指向总览图，再定义问题和符号，每个模块一个描述性小标题，每个设计按"为什么需要、怎么做、带来什么"来写，写明假设，实现细节和超参数给全。公式和参数只能来自我的材料，缺的标【待补】，推测的理由单独列出，不要编造。最后给出符号表、改动说明和需要我确认的地方。投稿去向：【名称】。材料：【粘贴】
+</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv"></b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/section.js"></script>
+</body>
+</html>

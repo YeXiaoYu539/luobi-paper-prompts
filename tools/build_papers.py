@@ -1,55 +1,17 @@
-"""生成论文库数据 content/papers/papers.json：论文元数据、可学之处、各条写法规则由哪些论文做到。
-用法: python build_papers.py <项目目录>
-读取 data/samples.csv、data/annotations/*.json（引言）、data/annotations_sections/*.json（其余章节）、
-data/review_items.csv、content/figures/figures.json。不读取、不输出任何原文文字。
+"""生成某个领域的论文库数据：论文元数据、可学之处、各条写法规则由哪些论文做到。
+用法: python build_papers.py <语料目录> <领域元数据.json> <输出 papers.json> [图表 figures.json]
+  语料目录里需要 data/samples.csv、data/annotations/*.json（引言）、data/annotations_sections/*.json（其余章节）、
+  data/review_items.csv，以及 corpus/intro/（用来计算“本文起始位置”）。
+  领域元数据：{"field", "name", "dirs": [方向...], "papers": {编号: {"dir", "name", "desc"}}}，一句话介绍是本站自写的。
+不输出任何原文文字。
 """
 import csv, glob, json, os, sys
 from collections import Counter
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
-sys.path.insert(0, os.path.join(ROOT, "tools"))
-
-# 一句话介绍（本站自写，按论文标题和公开摘要概括）
-DESC = {
-    "A01": "激光雷达-惯性里程计：直接配准原始点，用增量 k-d 树维护地图",
-    "A02": "只用点到点 ICP 的激光里程计，参数少、开箱即用",
-    "A03": "把卫星定位、相机和惯导紧耦合融合的状态估计",
-    "A04": "多机器人分布式、带语义的稠密 SLAM 系统",
-    "A05": "用通用视觉基础模型特征做跨场景视觉地点识别",
-    "A06": "激光雷达、惯导、相机三者直接法融合的里程计",
-    "A08": "用延迟边缘化改进视觉-惯性里程计的初始化与精度",
-    "A09": "用分层神经隐式表示做可扩展的稠密 SLAM",
-    "A10": "以 3D 高斯溅射为唯一地图表示的单目 SLAM",
-    "A11": "用深度学习融合雷达等传感器，实现全天候自动驾驶定位",
-    "A12": "从激光雷达点流中实时检测运动物体",
-    "B01": "四足机器人在野外靠感知与本体感觉融合稳健行走",
-    "B02": "强化学习训练的无人机在竞速中战胜人类世界冠军",
-    "B03": "DreamerV3：一套超参数掌握上百种控制任务的世界模型方法",
-    "B04": "在空间和时间上都稳健的通用抓取感知",
-    "B05": "用强化学习让人形机器人在真实世界行走",
-    "B06": "用非线性模型预测控制实现带地形感知的足式运动",
-    "B07": "在无人机竞速上对比最优控制与强化学习",
-    "B08": "把扩散模型用作机器人视觉运动策略",
-    "B09": "用低成本双臂硬件和动作分块学习精细操作",
-    "B10": "触觉与视觉融合，让机器人完成灵巧的家务操作",
-    "B11": "能把肢体改作不同用途的多模态移动机器人 M4",
-    "B12": "四足在复杂地形上学习时自发出现步态切换",
-    "B13": "用稀疏字典学习做可解释、省样本的基于模型强化学习",
-    "C01": "Segment Anything：可提示的通用图像分割模型与十亿级掩码数据集",
-    "C02": "掩码自编码器 MAE：遮住大部分图像块再重建的视觉自监督预训练",
-    "C03": "3D 高斯溅射：实时渲染的辐射场表示",
-    "C04": "DINOv2：无监督学到的通用视觉特征",
-    "C05": "用迭代去噪（扩散）做图像超分辨率",
-    "C06": "金字塔视觉 Transformer 的改进版 PVT v2",
-    "C07": "对比与生成联合训练的图文基础模型 CoCa",
-    "C08": "多目标跟踪 StrongSORT：把 DeepSORT 各环节逐一加强",
-    "C09": "LightGlue：又快又准的局部特征匹配",
-    "C10": "Depth Anything：靠大规模无标注数据训练的单目深度估计",
-    "C11": "MedSAM：把 Segment Anything 推广到医学图像分割",
-    "C12": "面向通用人工智能的多模态基础模型",
-    "C13": "能在端侧设备上部署、达到 GPT-4V 水平的多模态大模型",
-}
-DIR = {"A": "定位与状态估计", "B": "运动控制与操作", "C": "计算机视觉"}
+ROOT, META, OUT = sys.argv[1:4]
+FIGJSON = sys.argv[4] if len(sys.argv) > 4 else None
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+MT = json.load(open(META, encoding="utf-8"))
 
 
 def vtype(v):
@@ -64,7 +26,12 @@ def vshort(v):
          "IEEE/CVF International Conference on Computer Vision (ICCV)": "ICCV", "Robotics: Science and Systems": "RSS",
          "Transactions on Machine Learning Research (TMLR)": "TMLR", "ACM Transactions on Graphics": "ACM TOG",
          "IEEE Transactions on Pattern Analysis and Machine Intelligence": "IEEE TPAMI",
-         "IEEE Transactions on Multimedia": "IEEE TMM", "Computational Visual Media": "CVM"}
+         "IEEE Transactions on Multimedia": "IEEE TMM", "Computational Visual Media": "CVM",
+         "IEEE Transactions on Communications": "IEEE TCOM", "IEEE Transactions on Information Theory": "IEEE TIT",
+         "IEEE Transactions on Power Systems": "IEEE TPWRS", "IEEE Transactions on Power Electronics": "IEEE TPEL",
+         "Proceedings of the VLDB Endowment": "PVLDB", "Computer Methods in Applied Mechanics and Engineering": "CMAME",
+         "Energy & Environmental Science": "EES", "Hydrology and earth system sciences": "HESS",
+         "Environmental Science & Technology": "ES&T", "Applied Thermal Engineering": "Appl. Therm. Eng."}
     return m.get(v, v)
 
 
@@ -78,8 +45,8 @@ for p in sorted(glob.glob(os.path.join(ROOT, "data", "annotations", "*.json"))):
 from summarize_annotations import load as load_intro          # 计算“本文起始位置%”
 POS = {r["编号"]: r["本文起始位置%"] for r in load_intro(ROOT)}
 REV = Counter(r["编号"] for r in csv.DictReader(open(os.path.join(ROOT, "data", "review_items.csv"), encoding="utf-8-sig")))
-FIGS = Counter(f["id"].split("_")[0] for f in json.load(open(os.path.join(ROOT, "content", "figures", "figures.json"), encoding="utf-8")))
-IDS = sorted(A)
+FIGS = Counter(f["id"].split("_")[0] for f in json.load(open(FIGJSON, encoding="utf-8"))) if FIGJSON else Counter()
+IDS = sorted(k for k in A if k in MT["papers"])
 
 
 def has(sec, k):
@@ -158,7 +125,7 @@ for k in IDS:
         good.append([sec, txt] if txt else ["", x])
     papers.append({
         "id": k, "short": s["简称"], "title": s["标题"], "author": s["第一作者"], "venue": s["发表处"], "vshort": vshort(s["发表处"]),
-        "vtype": vtype(s["发表处"]), "year": int(s["年份"]), "cites": int(s["引用量"]), "dir": DIR[k[0]], "desc": DESC[k],
+        "vtype": vtype(s["发表处"]), "year": int(s["年份"]), "cites": int(s["引用量"]), "dir": MT["papers"][k]["dir"], "desc": MT["papers"][k]["desc"], "name": MT["papers"][k]["name"],
         "doi": s["DOI"], "arxiv": s["arXiv"], "review": s["评审文件地址"] or None, "review_items": REV.get(k, 0),
         "figs": FIGS.get(k, 0), "learn": learn, "good": good,
     })
@@ -166,8 +133,8 @@ c = sorted(p["cites"] for p in papers)
 summary = {"n": len(papers), "cites_sum": sum(c), "cites_median": c[len(c) // 2], "cites_date": "2026-12-08", "cites_source": "OpenAlex",
            "reviews_files": sum(1 for p in papers if p["review"]), "reviews_with_items": sum(1 for p in papers if p["review_items"]),
            "review_items": sum(REV.values()), "vtype": Counter(p["vtype"] for p in papers), "dir": Counter(p["dir"] for p in papers)}
-dst = os.path.join(ROOT, "content", "papers")
-os.makedirs(dst, exist_ok=True)
-json.dump({"summary": summary, "papers": papers, "rules": rules}, open(os.path.join(dst, "papers.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+summary["field"], summary["field_name"], summary["dirs"] = MT["field"], MT["name"], MT["dirs"]
+os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
+json.dump({"summary": summary, "papers": papers, "rules": rules}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for key, r in rules.items(): print("%-22s %2d/%d" % (key, len(r["yes"]), r["n"]))
 print(summary)

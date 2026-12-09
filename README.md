@@ -1,13 +1,15 @@
 # 落笔 · 论文提示词手册（试点阶段）
 
 目标：做一个按论文章节组织的"提示词手册"网站，帮助科研新手用自己的智能体把论文写好、把图画好。
-当前阶段：已从 37 篇高引论文和 9 份公开评审中提炼出摘要、引言、相关工作、方法、实验、结论六个部分的写作规律，每部分起草了一个提示词，并做了图表页（第一批 16 张图样）和论文库。网站样张共九页：首页、六个写作章节页、图表、论文库；页眉有研究领域菜单（目前只有机器人与计算机视觉，其余领域标为筹备中）。下一步是用真实稿件测试。
+当前阶段：已从 37 篇高引论文和 9 份公开评审中提炼出摘要、引言、相关工作、方法、实验、结论六个部分的写作规律，每部分起草了一个提示词，并做了图表页（第一批 16 张图样）和论文库。网站有两个领域：**工科通用**（默认，44 篇高引论文，覆盖 14 个工科方向，11 份公开评审）和**机器人与计算机视觉**（37 篇，9 份公开评审）。每个领域有首页、六个写作章节页和论文库，图表页两个领域共用；页眉的领域菜单可以切换，切换时停在同一章。下一步是用真实稿件测试。
 
 ## 网站
 
 网站发布在 GitHub Pages：推送到 `main` 分支后，`.github/workflows/pages.yml` 会把 `prototype/` 里的页面、样式、图片和字体发布出去（不含 `prototype/src/` 和截图）。本地预览直接双击 `prototype/index.html`。
 
 目前是测试版：提示词还没有用真实稿件测试；论文库里的一句话介绍和可学之处由智能体整理，还没有逐条人工核对。发现问题欢迎提 issue。
+
+工科通用的论文原文没有放进 `corpus/`（共约 190 MB），需要时用 `tools/eng/build_corpus_general.py` 重新下载；其中 4 篇 Elsevier 论文出版方拒绝自动下载，已换成同领域的其他论文，部分论文只拿到预印本或作者稿，`data/eng/samples.csv` 里写明了版本。
 
 ## 许可
 
@@ -17,8 +19,11 @@
 
 | 路径 | 内容 | 能否公开 |
 |---|---|---|
-| `content/paper/<章节>.md` | 六个章节页的内容：`abstract` 摘要、`intro` 引言、`related` 相关工作、`method` 方法、`experiments` 实验、`conclusion` 结论。每页一个"修改与重写"提示词、它会做什么、核对清单、写法依据、前后对比（中文示例；旧的英文示例在 `content/paper/_archive/英文示例版/`）；页面用的数据写在 ```page、```meters、```notes 等代码块里，```meters 每行第 4 列是规则键 | 可以 |
-| `content/papers/papers.json` | 论文库数据：37 篇论文的出处、被引、一句话介绍、可学之处，以及每条写法规则由哪些论文做到（由 `tools/build_papers.py` 从标注生成） | 可以 |
+| `content/fields/<领域>/paper/<章节>.md` | 六个章节页的内容：`abstract` 摘要、`intro` 引言、`related` 相关工作、`method` 方法、`experiments` 实验、`conclusion` 结论。每页一个"修改与重写"提示词、它会做什么、核对清单、写法依据、前后对比（中文示例；旧的英文示例在 `content/fields/rcv/paper/_archive/英文示例版/`）。领域 `eng` 是工科通用，`rcv` 是机器人与计算机视觉；页面用的数据写在 ```page、```meters、```notes 等代码块里，```meters 每行第 4 列是规则键 | 可以 |
+| `content/fields/<领域>/papers.json`、`meta.json` | 论文库数据：每篇论文的出处、被引、一句话介绍、可学之处，以及每条写法规则由哪些论文做到（由 `tools/build_papers.py` 从标注和 `meta.json` 生成）；`meta.json` 是本站自写的方向、显示名和一句话介绍 | 可以 |
+| `content/site.json` | 领域列表、筹备中的领域、作者和社交账号、浏览量统计 | 可以 |
+| `data/eng/` | 工科通用新增的 37 篇：样本表、引言和章节标注、评审批评整理，以及合并复用的 7 篇后算出的统计（`*_stats.md`、`review_items.csv`） | 可以 |
+| `tools/eng/` | 工科通用的选样（`oa_fields.py`、`selection.json`）、下载（`build_corpus_general.py`、`retry.py`）和合并语料（`merge.py`）脚本 | 可以 |
 | `content/_archive/` | 被替换掉的旧版本（八个分步提示词） | 可以 |
 | `findings/intro_findings.md` | 从语料里总结出的引言写作规律和开关设计 | 可以 |
 | `findings/smoke_test_intro.md`、`findings/smoke_test_sections.md` | 引言和其余五个部分提示词的试跑记录 | 可以 |
@@ -33,7 +38,7 @@
 | `data/review_notes/` | 9 份评审文件的批评整理（自写概括，不含原文） | 可以 |
 | `data/review_items.csv`、`data/review_stats.md` | 评审批评逐条清单和统计 | 可以 |
 | `data/extract_report.csv` | 文字提取报告 | 可以 |
-| `prototype/index.html` | 网站样张：首页。双击即可在浏览器打开，从这里进入其余各页 | 可以 |
+| `prototype/index.html`、`prototype/rcv/` | 网站样张：根目录是工科通用，`rcv/` 是机器人与计算机视觉。首页 `index.html`。双击即可在浏览器打开，从这里进入其余各页 | 可以 |
 | `prototype/abstract.html` 等六页 | 写作章节页：摘要、引言、相关工作、方法、实验、结论。写法依据的每一条都能点开看是哪些论文做到 | 可以 |
 | `prototype/papers.html` | 论文库：37 篇论文的出处、被引、可学之处，可按方向、发表类型和写法规则筛选 | 可以 |
 | `prototype/figures.html` | 网站样张：图表页。图片墙 + 详情，可复制图片、提示词、配色；图片已内嵌，双击即可打开 | 可以 |
@@ -73,6 +78,8 @@ python tools/summarize_sections.py .       # 生成五个部分的汇总表和�
 样张的标题字体是思源宋体的裁剪版。重新生成需要 `pip install fonttools brotli`，并自行下载思源宋体 CN 的 SemiBold 和 Heavy 两个字重：
 
 ```
-python tools/build_papers.py .                                     # 生成论文库数据 content/papers/papers.json
-python tools/build_site.py . prototype/src <思源宋体所在目录>      # 生成全部九页，另需 pip install pillow
+python tools/build_papers.py . content/fields/rcv/meta.json content/fields/rcv/papers.json content/figures/figures.json
+python tools/eng/merge.py .                                         # 工科通用：先组装合并语料（需要本地 corpus/eng）
+python tools/build_papers.py corpus/eng_merged content/fields/eng/meta.json content/fields/eng/papers.json content/figures/figures.json
+python tools/build_site.py . prototype/src <思源宋体所在目录>      # 生成两个领域的全部页面，另需 pip install pillow
 ```

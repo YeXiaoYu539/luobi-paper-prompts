@@ -1,0 +1,372 @@
+[
+ {
+  "code": "ME01",
+  "field": "机械与制造",
+  "short": "LPBF-Keyhole-NC",
+  "wid": "W4220985046",
+  "title": "Keyhole fluctuation and pore formation mechanisms during laser powder bed fusion additive manufacturing",
+  "venue": "Nature Communications",
+  "cites": 589,
+  "doi": "https://doi.org/10.1038/s41467-022-28694-x"
+ },
+ {
+  "code": "ME02",
+  "field": "机械与制造",
+  "short": "Shape-Memory-Polymer-Nature",
+  "wid": "W4386707773",
+  "title": "Shape memory polymer with programmable recovery onset",
+  "venue": "Nature",
+  "cites": 447,
+  "doi": "https://doi.org/10.1038/s41586-023-06520-8"
+ },
+ {
+  "code": "ME03",
+  "field": "机械与制造",
+  "short": "3D-Printed-Heat-Exchanger",
+  "wid": "W4220984747",
+  "title": "High performance, microarchitected, compact heat exchanger enabled by 3D printing",
+  "venue": "Applied Thermal Engineering",
+  "cites": 360,
+  "doi": "https://doi.org/10.1016/j.applthermaleng.2022.118339"
+ },
+ {
+  "code": "EE01",
+  "field": "电气与电力",
+  "short": "Grid-Forming-Duality",
+  "wid": "W4213074684",
+  "title": "Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory",
+  "venue": "IEEE Transactions on Power Systems",
+  "cites": 887,
+  "doi": "https://doi.org/10.1109/tpwrs.2022.3151851"
+ },
+ {
+  "code": "EE02",
+  "field": "电气与电力",
+  "short": "PINN-Converter-Parameters",
+  "wid": "W4293145842",
+  "title": "Parameter Estimation of Power Electronic Converters With Physics-Informed Machine Learning",
+  "venue": "IEEE Transactions on Power Electronics",
+  "cites": 196,
+  "doi": "https://doi.org/10.1109/tpel.2022.3176468"
+ },
+ {
+  "code": "EE03",
+  "field": "电气与电力",
+  "short": "SHJ-Solar-Cell-NE",
+  "wid": "W4382626639",
+  "title": "Silicon heterojunction solar cells with up to 26.81% efficiency achieved by electrically optimized nanocrystalline-silicon hole contact layers",
+  "venue": "Nature Energy",
+  "cites": 814,
+  "doi": "https://doi.org/10.1038/s41560-023-01255-2"
+ },
+ {
+  "code": "ED01",
+  "field": "电子与半导体",
+  "short": "CIM-RRAM-Chip-Nature",
+  "wid": "W4292121737",
+  "title": "A compute-in-memory chip based on resistive random-access memory",
+  "venue": "Nature",
+  "cites": 1236,
+  "doi": "https://doi.org/10.1038/s41586-022-04992-8"
+ },
+ {
+  "code": "ED02",
+  "field": "电子与半导体",
+  "short": "Ga2O3-Power-Diodes-NC",
+  "wid": "W4284881561",
+  "title": "Ultra-wide bandgap semiconductor Ga2O3 power diodes",
+  "venue": "Nature Communications",
+  "cites": 751,
+  "doi": "https://doi.org/10.1038/s41467-022-31664-y"
+ },
+ {
+  "code": "ED03",
+  "field": "电子与半导体",
+  "short": "Metasurface-DNN-NE",
+  "wid": "W4212835306",
+  "title": "A programmable diffractive deep neural network based on a digital-coding metasurface array",
+  "venue": "Nature Electronics",
+  "cites": 776,
+  "doi": "https://doi.org/10.1038/s41928-022-00719-9"
+ },
+ {
+  "code": "CT01",
+  "field": "通信与信号",
+  "short": "Active-RIS",
+  "wid": "W4313001863",
+  "title": "Active RIS vs. Passive RIS: Which Will Prevail in 6G?",
+  "venue": "IEEE Transactions on Communications",
+  "cites": 1444,
+  "doi": "https://doi.org/10.1109/tcomm.2022.3231893"
+ },
+ {
+  "code": "CT02",
+  "field": "通信与信号",
+  "short": "XL-MIMO-Channel-Estimation",
+  "wid": "W4226370247",
+  "title": "Channel Estimation for Extremely Large-Scale MIMO: Far-Field or Near-Field?",
+  "venue": "IEEE Transactions on Communications",
+  "cites": 1158,
+  "doi": "https://doi.org/10.1109/tcomm.2022.3146400"
+ },
+ {
+  "code": "CT03",
+  "field": "通信与信号",
+  "short": "ISAC-Tradeoff",
+  "wid": "W4379983385",
+  "title": "On the Fundamental Tradeoff of Integrated Sensing and Communications Under Gaussian Channels",
+  "venue": "IEEE Transactions on Information Theory",
+  "cites": 548,
+  "doi": "https://doi.org/10.1109/tit.2023.3284449"
+ },
+ {
+  "code": "AI01",
+  "field": "人工智能",
+  "short": "DeepSeek-R1-Nature",
+  "wid": "W4414281281",
+  "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+  "venue": "Nature",
+  "cites": 20334,
+  "doi": "https://doi.org/10.1038/s41586-025-09422-z"
+ },
+ {
+  "code": "AI02",
+  "field": "人工智能",
+  "short": "Semantic-Entropy-Nature",
+  "wid": "W4399803256",
+  "title": "Detecting hallucinations in large language models using semantic entropy",
+  "venue": "Nature",
+  "cites": 2799,
+  "doi": "https://doi.org/10.1038/s41586-024-07421-0"
+ },
+ {
+  "code": "AI03",
+  "field": "人工智能",
+  "short": "TabPFN-Nature",
+  "wid": "W4406170795",
+  "title": "Accurate predictions on small data with a tabular foundation model",
+  "venue": "Nature",
+  "cites": 2536,
+  "doi": "https://doi.org/10.1038/s41586-024-08328-6"
+ },
+ {
+  "code": "CE01",
+  "field": "土木与交通",
+  "short": "Civil-Digital-Twin",
+  "wid": "W4388549655",
+  "title": "A digital twin framework for civil engineering structures",
+  "venue": "Computer Methods in Applied Mechanics and Engineering",
+  "cites": 290,
+  "doi": "https://doi.org/10.1016/j.cma.2023.116584"
+ },
+ {
+  "code": "CE02",
+  "field": "土木与交通",
+  "short": "Cement-Substitution-NC",
+  "wid": "W4298042776",
+  "title": "Cement substitution with secondary materials can reduce annual global CO2 emissions by up to 1.3 gigatons",
+  "venue": "Nature Communications",
+  "cites": 539,
+  "doi": "https://doi.org/10.1038/s41467-022-33289-7"
+ },
+ {
+  "code": "CE03",
+  "field": "土木与交通",
+  "short": "D2STGNN-Traffic",
+  "wid": "W4312703862",
+  "title": "Decoupled dynamic spatial-temporal graph neural network for traffic forecasting",
+  "venue": "Proceedings of the VLDB Endowment",
+  "cites": 652,
+  "doi": "https://doi.org/10.14778/3551793.3551827"
+ },
+ {
+  "code": "CE04",
+  "field": "土木与交通",
+  "short": "15-Minute-City-NHB",
+  "wid": "W4391533253",
+  "title": "The 15-minute city quantified using human mobility data",
+  "venue": "Nature Human Behaviour",
+  "cites": 247,
+  "doi": "https://doi.org/10.1038/s41562-023-01770-y"
+ },
+ {
+  "code": "AE01",
+  "field": "航空航天",
+  "short": "Aviation-Net-Zero-NS",
+  "wid": "W4318486551",
+  "title": "Pathways to net-zero emissions from aviation",
+  "venue": "Nature Sustainability",
+  "cites": 584,
+  "doi": "https://doi.org/10.1038/s41893-022-01046-9"
+ },
+ {
+  "code": "AE02",
+  "field": "航空航天",
+  "short": "GRX810-Alloy-Nature",
+  "wid": "W4366453627",
+  "title": "A 3D printable alloy designed for extreme environments",
+  "venue": "Nature",
+  "cites": 302,
+  "doi": "https://doi.org/10.1038/s41586-023-05893-0"
+ },
+ {
+  "code": "AE03",
+  "field": "航空航天",
+  "short": "Neural-Fly-SciRobotics",
+  "wid": "W4229014698",
+  "title": "Neural-Fly enables rapid learning for agile flight in strong winds",
+  "venue": "Science Robotics",
+  "cites": 488,
+  "doi": "https://doi.org/10.1126/scirobotics.abm6597"
+ },
+ {
+  "code": "BM01",
+  "field": "生物医学工程",
+  "short": "Wearable-Cardiac-Ultrasound-Nature",
+  "wid": "W4317951947",
+  "title": "A wearable cardiac ultrasound imager",
+  "venue": "Nature",
+  "cites": 755,
+  "doi": "https://doi.org/10.1038/s41586-022-05498-z"
+ },
+ {
+  "code": "BM02",
+  "field": "生物医学工程",
+  "short": "Haptic-Rings-NC",
+  "wid": "W4294677009",
+  "title": "Augmented tactile-perception and haptic-feedback rings as human-machine interfaces aiming for immersive interactions",
+  "venue": "Nature Communications",
+  "cites": 640,
+  "doi": "https://doi.org/10.1038/s41467-022-32745-8"
+ },
+ {
+  "code": "BM03",
+  "field": "生物医学工程",
+  "short": "Exoskeleton-Personalization-Nature",
+  "wid": "W4304777328",
+  "title": "Personalizing exoskeleton assistance while walking in the real world",
+  "venue": "Nature",
+  "cites": 426,
+  "doi": "https://doi.org/10.1038/s41586-022-05191-1"
+ },
+ {
+  "code": "EN01",
+  "field": "能源",
+  "short": "NiFe-Lattice-Oxygen-NC",
+  "wid": "W4224218813",
+  "title": "Activating lattice oxygen in NiFe-based (oxy)hydroxide for water electrolysis",
+  "venue": "Nature Communications",
+  "cites": 772,
+  "doi": "https://doi.org/10.1038/s41467-022-29875-4"
+ },
+ {
+  "code": "EN02",
+  "field": "能源",
+  "short": "Hard-Carbon-Sodium-NC",
+  "wid": "W4387098915",
+  "title": "Revealing the closed pore formation of waste wood-derived hard carbon for advanced sodium-ion battery",
+  "venue": "Nature Communications",
+  "cites": 991,
+  "doi": "https://doi.org/10.1038/s41467-023-39637-5"
+ },
+ {
+  "code": "EN03",
+  "field": "能源",
+  "short": "Electrolysis-Techno-Economic",
+  "wid": "W4286357414",
+  "title": "Large-scale hydrogen production via water electrolysis: a techno-economic and environmental assessment",
+  "venue": "Energy & Environmental Science",
+  "cites": 814,
+  "doi": "https://doi.org/10.1039/d2ee01023b"
+ },
+ {
+  "code": "MS01",
+  "field": "材料",
+  "short": "NequIP-NC",
+  "wid": "W4225405705",
+  "title": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials",
+  "venue": "Nature Communications",
+  "cites": 3325,
+  "doi": "https://doi.org/10.1038/s41467-022-29939-5"
+ },
+ {
+  "code": "MS02",
+  "field": "材料",
+  "short": "GNoME-Nature",
+  "wid": "W4389132751",
+  "title": "Scaling deep learning for materials discovery",
+  "venue": "Nature",
+  "cites": 2571,
+  "doi": "https://doi.org/10.1038/s41586-023-06735-9"
+ },
+ {
+  "code": "MS03",
+  "field": "材料",
+  "short": "HEA-Discovery-Science",
+  "wid": "W4302425308",
+  "title": "Machine learning–enabled high-entropy alloy discovery",
+  "venue": "Science",
+  "cites": 872,
+  "doi": "https://doi.org/10.1126/science.abo4940"
+ },
+ {
+  "code": "CH01",
+  "field": "化学工程",
+  "short": "CuCo-Tandem-Nitrate-NC",
+  "wid": "W4214848606",
+  "title": "Splicing the active phases of copper/cobalt-based catalysts achieves high-rate tandem electroreduction of nitrate to ammonia",
+  "venue": "Nature Communications",
+  "cites": 1020,
+  "doi": "https://doi.org/10.1038/s41467-022-28728-4"
+ },
+ {
+  "code": "CH02",
+  "field": "化学工程",
+  "short": "Lignin-Adhesive-Nature",
+  "wid": "W4385667805",
+  "title": "Bonding wood with uncondensed lignins as adhesives",
+  "venue": "Nature",
+  "cites": 599,
+  "doi": "https://doi.org/10.1038/s41586-023-06507-5"
+ },
+ {
+  "code": "CH03",
+  "field": "化学工程",
+  "short": "Ru-TiO2-MSI-NC",
+  "wid": "W4205441691",
+  "title": "Interfacial compatibility critically controls Ru/TiO2 metal-support interaction modes in CO2 hydrogenation",
+  "venue": "Nature Communications",
+  "cites": 469,
+  "doi": "https://doi.org/10.1038/s41467-021-27910-4"
+ },
+ {
+  "code": "EV01",
+  "field": "环境工程",
+  "short": "Flood-Prediction-Nature",
+  "wid": "W4392984771",
+  "title": "Global prediction of extreme floods in ungauged watersheds",
+  "venue": "Nature",
+  "cites": 726,
+  "doi": "https://doi.org/10.1038/s41586-024-07145-1"
+ },
+ {
+  "code": "EV02",
+  "field": "环境工程",
+  "short": "Rainfall-Runoff-Extremes",
+  "wid": "W4283811973",
+  "title": "Deep learning rainfall–runoff predictions of extreme events",
+  "venue": "Hydrology and earth system sciences",
+  "cites": 544,
+  "doi": "https://doi.org/10.5194/hess-26-3377-2022"
+ },
+ {
+  "code": "EV03",
+  "field": "环境工程",
+  "short": "NO2-Surveillance-China",
+  "wid": "W4283702811",
+  "title": "Ground-Level NO 2 Surveillance from Space Across China for High Resolution Using Interpretable Spatiotemporally Weighted Artificial Intelligence",
+  "venue": "Environmental Science & Technology",
+  "cites": 419,
+  "doi": "https://doi.org/10.1021/acs.est.2c03834"
+ }
+]

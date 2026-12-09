@@ -1,0 +1,196 @@
+{
+ "field": "rcv",
+ "name": "机器人与计算机视觉",
+ "dirs": [
+  "定位与状态估计",
+  "运动控制与操作",
+  "计算机视觉"
+ ],
+ "papers": {
+  "A01": {
+   "dir": "定位与状态估计",
+   "name": "FAST-LIO2",
+   "desc": "激光雷达-惯性里程计：直接配准原始点，用增量 k-d 树维护地图"
+  },
+  "A02": {
+   "dir": "定位与状态估计",
+   "name": "KISS-ICP",
+   "desc": "只用点到点 ICP 的激光里程计，参数少、开箱即用"
+  },
+  "A03": {
+   "dir": "定位与状态估计",
+   "name": "GVINS",
+   "desc": "把卫星定位、相机和惯导紧耦合融合的状态估计"
+  },
+  "A04": {
+   "dir": "定位与状态估计",
+   "name": "Kimera-Multi",
+   "desc": "多机器人分布式、带语义的稠密 SLAM 系统"
+  },
+  "A05": {
+   "dir": "定位与状态估计",
+   "name": "AnyLoc",
+   "desc": "用通用视觉基础模型特征做跨场景视觉地点识别"
+  },
+  "A06": {
+   "dir": "定位与状态估计",
+   "name": "FAST-LIVO2",
+   "desc": "激光雷达、惯导、相机三者直接法融合的里程计"
+  },
+  "A08": {
+   "dir": "定位与状态估计",
+   "name": "DM-VIO",
+   "desc": "用延迟边缘化改进视觉-惯性里程计的初始化与精度"
+  },
+  "A09": {
+   "dir": "定位与状态估计",
+   "name": "NICE-SLAM",
+   "desc": "用分层神经隐式表示做可扩展的稠密 SLAM"
+  },
+  "A10": {
+   "dir": "定位与状态估计",
+   "name": "Gaussian Splatting SLAM",
+   "desc": "以 3D 高斯溅射为唯一地图表示的单目 SLAM"
+  },
+  "A11": {
+   "dir": "定位与状态估计",
+   "name": "Robust Positioning",
+   "desc": "用深度学习融合雷达等传感器，实现全天候自动驾驶定位"
+  },
+  "A12": {
+   "dir": "定位与状态估计",
+   "name": "Moving Event Detection",
+   "desc": "从激光雷达点流中实时检测运动物体"
+  },
+  "B01": {
+   "dir": "运动控制与操作",
+   "name": "Perceptive Locomotion in the Wild",
+   "desc": "四足机器人在野外靠感知与本体感觉融合稳健行走"
+  },
+  "B02": {
+   "dir": "运动控制与操作",
+   "name": "Champion-level Drone Racing",
+   "desc": "强化学习训练的无人机在竞速中战胜人类世界冠军"
+  },
+  "B03": {
+   "dir": "运动控制与操作",
+   "name": "DreamerV3",
+   "desc": "DreamerV3：一套超参数掌握上百种控制任务的世界模型方法"
+  },
+  "B04": {
+   "dir": "运动控制与操作",
+   "name": "AnyGrasp",
+   "desc": "在空间和时间上都稳健的通用抓取感知"
+  },
+  "B05": {
+   "dir": "运动控制与操作",
+   "name": "Real-world Humanoid Locomotion",
+   "desc": "用强化学习让人形机器人在真实世界行走"
+  },
+  "B06": {
+   "dir": "运动控制与操作",
+   "name": "Perceptive Locomotion via NMPC",
+   "desc": "用非线性模型预测控制实现带地形感知的足式运动"
+  },
+  "B07": {
+   "dir": "运动控制与操作",
+   "name": "Racing: OC vs. RL",
+   "desc": "在无人机竞速上对比最优控制与强化学习"
+  },
+  "B08": {
+   "dir": "运动控制与操作",
+   "name": "Diffusion Policy",
+   "desc": "把扩散模型用作机器人视觉运动策略"
+  },
+  "B09": {
+   "dir": "运动控制与操作",
+   "name": "ALOHA",
+   "desc": "用低成本双臂硬件和动作分块学习精细操作"
+  },
+  "B10": {
+   "dir": "运动控制与操作",
+   "name": "Tactile–Vision Housekeeping",
+   "desc": "触觉与视觉融合，让机器人完成灵巧的家务操作"
+  },
+  "B11": {
+   "dir": "运动控制与操作",
+   "name": "M4 Morphobot",
+   "desc": "能把肢体改作不同用途的多模态移动机器人 M4"
+  },
+  "B12": {
+   "dir": "运动控制与操作",
+   "name": "Gait Transitions",
+   "desc": "四足在复杂地形上学习时自发出现步态切换"
+  },
+  "B13": {
+   "dir": "运动控制与操作",
+   "name": "SINDy-RL",
+   "desc": "用稀疏字典学习做可解释、省样本的基于模型强化学习"
+  },
+  "C01": {
+   "dir": "计算机视觉",
+   "name": "Segment Anything",
+   "desc": "Segment Anything：可提示的通用图像分割模型与十亿级掩码数据集"
+  },
+  "C02": {
+   "dir": "计算机视觉",
+   "name": "MAE",
+   "desc": "掩码自编码器 MAE：遮住大部分图像块再重建的视觉自监督预训练"
+  },
+  "C03": {
+   "dir": "计算机视觉",
+   "name": "3D Gaussian Splatting",
+   "desc": "3D 高斯溅射：实时渲染的辐射场表示"
+  },
+  "C04": {
+   "dir": "计算机视觉",
+   "name": "DINOv2",
+   "desc": "DINOv2：无监督学到的通用视觉特征"
+  },
+  "C05": {
+   "dir": "计算机视觉",
+   "name": "SR3",
+   "desc": "用迭代去噪（扩散）做图像超分辨率"
+  },
+  "C06": {
+   "dir": "计算机视觉",
+   "name": "PVT v2",
+   "desc": "金字塔视觉 Transformer 的改进版 PVT v2"
+  },
+  "C07": {
+   "dir": "计算机视觉",
+   "name": "CoCa",
+   "desc": "对比与生成联合训练的图文基础模型 CoCa"
+  },
+  "C08": {
+   "dir": "计算机视觉",
+   "name": "StrongSORT",
+   "desc": "多目标跟踪 StrongSORT：把 DeepSORT 各环节逐一加强"
+  },
+  "C09": {
+   "dir": "计算机视觉",
+   "name": "LightGlue",
+   "desc": "LightGlue：又快又准的局部特征匹配"
+  },
+  "C10": {
+   "dir": "计算机视觉",
+   "name": "Depth Anything",
+   "desc": "Depth Anything：靠大规模无标注数据训练的单目深度估计"
+  },
+  "C11": {
+   "dir": "计算机视觉",
+   "name": "MedSAM",
+   "desc": "MedSAM：把 Segment Anything 推广到医学图像分割"
+  },
+  "C12": {
+   "dir": "计算机视觉",
+   "name": "Multimodal Foundation Model",
+   "desc": "面向通用人工智能的多模态基础模型"
+  },
+  "C13": {
+   "dir": "计算机视觉",
+   "name": "MiniCPM-V",
+   "desc": "能在端侧设备上部署、达到 GPT-4V 水平的多模态大模型"
+  }
+ }
+}

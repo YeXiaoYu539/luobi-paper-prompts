@@ -1,0 +1,242 @@
+{
+ "field": "eng",
+ "name": "工科通用",
+ "dirs": [
+  "机械与制造",
+  "电气与电力",
+  "电子与半导体",
+  "通信与信号",
+  "人工智能",
+  "计算机视觉",
+  "控制与机器人",
+  "土木与交通",
+  "航空航天",
+  "生物医学工程",
+  "能源",
+  "材料",
+  "化学工程",
+  "环境工程"
+ ],
+ "papers": {
+  "ME01": {
+   "dir": "机械与制造",
+   "name": "LPBF Keyhole Pores",
+   "desc": "激光粉末床熔融增材制造中，匙孔波动与气孔形成机理的高速原位观测"
+  },
+  "ME02": {
+   "dir": "机械与制造",
+   "name": "Programmable Shape Memory Polymer",
+   "desc": "回复起始温度可以编程设定的形状记忆聚合物"
+  },
+  "ME03": {
+   "dir": "机械与制造",
+   "name": "3D-Printed Heat Exchanger",
+   "desc": "3D 打印微结构紧凑换热器，兼顾高换热和低压降"
+  },
+  "EE01": {
+   "dir": "电气与电力",
+   "name": "Grid-Forming Duality",
+   "desc": "构网型与跟网型逆变器之间的对偶理论"
+  },
+  "EE02": {
+   "dir": "电气与电力",
+   "name": "Physics-Informed Converter ID",
+   "desc": "用物理信息机器学习估计电力电子变换器的参数"
+  },
+  "EE03": {
+   "dir": "电气与电力",
+   "name": "26.81% SHJ Solar Cell",
+   "desc": "效率达到 26.81% 的硅异质结太阳电池"
+  },
+  "ED01": {
+   "dir": "电子与半导体",
+   "name": "RRAM Compute-in-Memory Chip",
+   "desc": "基于阻变存储器的存内计算芯片"
+  },
+  "ED02": {
+   "dir": "电子与半导体",
+   "name": "Ga2O3 Power Diodes",
+   "desc": "超宽禁带氧化镓功率二极管"
+  },
+  "ED03": {
+   "dir": "电子与半导体",
+   "name": "Metasurface Diffractive DNN",
+   "desc": "基于数字编码超表面的可编程衍射神经网络"
+  },
+  "CT01": {
+   "dir": "通信与信号",
+   "name": "Active RIS",
+   "desc": "有源与无源智能反射面（RIS）在 6G 中谁更有优势"
+  },
+  "CT02": {
+   "dir": "通信与信号",
+   "name": "XL-MIMO Channel Estimation",
+   "desc": "超大规模 MIMO 信道估计：远场还是近场"
+  },
+  "CT03": {
+   "dir": "通信与信号",
+   "name": "ISAC Fundamental Tradeoff",
+   "desc": "高斯信道下通信感知一体化的基本折中"
+  },
+  "AI01": {
+   "dir": "人工智能",
+   "name": "DeepSeek-R1",
+   "desc": "DeepSeek-R1：用强化学习激发大模型的推理能力"
+  },
+  "AI02": {
+   "dir": "人工智能",
+   "name": "Semantic Entropy",
+   "desc": "用语义熵检测大语言模型的幻觉"
+  },
+  "AI03": {
+   "dir": "人工智能",
+   "name": "TabPFN",
+   "desc": "TabPFN：面向小样本表格数据的基础模型"
+  },
+  "CE01": {
+   "dir": "土木与交通",
+   "name": "Civil Digital Twin",
+   "desc": "土木工程结构的数字孪生框架"
+  },
+  "CE02": {
+   "dir": "土木与交通",
+   "name": "Cement Substitution",
+   "desc": "用二次材料替代水泥，测算全球每年可减少的碳排放"
+  },
+  "CE03": {
+   "dir": "土木与交通",
+   "name": "D2STGNN Traffic Forecasting",
+   "desc": "解耦动态时空图神经网络，用于交通流预测"
+  },
+  "CE04": {
+   "dir": "土木与交通",
+   "name": "15-Minute City",
+   "desc": "用人口移动数据量化“15 分钟城市”"
+  },
+  "AE01": {
+   "dir": "航空航天",
+   "name": "Net-Zero Aviation",
+   "desc": "航空业实现净零排放的路径评估"
+  },
+  "AE02": {
+   "dir": "航空航天",
+   "name": "GRX-810 Alloy",
+   "desc": "NASA 面向极端高温环境设计的可 3D 打印合金"
+  },
+  "AE03": {
+   "dir": "航空航天",
+   "name": "Neural-Fly",
+   "desc": "Neural-Fly：强风中快速在线学习的敏捷飞行控制"
+  },
+  "BM01": {
+   "dir": "生物医学工程",
+   "name": "Wearable Cardiac Ultrasound",
+   "desc": "可穿戴的心脏超声成像仪"
+  },
+  "BM02": {
+   "dir": "生物医学工程",
+   "name": "Haptic Rings",
+   "desc": "兼具触觉感知与反馈的智能指环人机接口"
+  },
+  "BM03": {
+   "dir": "生物医学工程",
+   "name": "Exoskeleton Personalization",
+   "desc": "在真实行走中为个人优化外骨骼助力"
+  },
+  "EN01": {
+   "dir": "能源",
+   "name": "NiFe Lattice Oxygen",
+   "desc": "激活镍铁（羟基）氧化物的晶格氧，用于电解水析氧"
+  },
+  "EN02": {
+   "dir": "能源",
+   "name": "Hard Carbon for Na-ion",
+   "desc": "废木材硬碳的闭孔形成机理，用于钠离子电池"
+  },
+  "EN03": {
+   "dir": "能源",
+   "name": "Electrolysis Techno-Economics",
+   "desc": "大规模电解水制氢的技术经济与环境评估"
+  },
+  "MS01": {
+   "dir": "材料",
+   "name": "NequIP",
+   "desc": "NequIP：E(3) 等变图神经网络原子间势"
+  },
+  "MS02": {
+   "dir": "材料",
+   "name": "GNoME",
+   "desc": "GNoME：用深度学习规模化发现新的晶体材料"
+  },
+  "MS03": {
+   "dir": "材料",
+   "name": "ML High-Entropy Alloys",
+   "desc": "机器学习辅助发现高熵合金"
+  },
+  "CH01": {
+   "dir": "化学工程",
+   "name": "Cu/Co Tandem Nitrate Reduction",
+   "desc": "拼接铜、钴催化剂的活性相，实现硝酸根高速串联电还原制氨"
+  },
+  "CH02": {
+   "dir": "化学工程",
+   "name": "Lignin Wood Adhesive",
+   "desc": "用未缩合木质素做木材胶黏剂"
+  },
+  "CH03": {
+   "dir": "化学工程",
+   "name": "Ru/TiO2 Metal–Support",
+   "desc": "Ru/TiO2 界面相容性决定金属与载体的相互作用模式"
+  },
+  "EV01": {
+   "dir": "环境工程",
+   "name": "Global Flood Prediction",
+   "desc": "在没有水文站的流域预测全球极端洪水"
+  },
+  "EV02": {
+   "dir": "环境工程",
+   "name": "Rainfall–Runoff Extremes",
+   "desc": "深度学习降雨径流模型对极端事件的预测能力"
+  },
+  "EV03": {
+   "dir": "环境工程",
+   "name": "NO2 from Space",
+   "desc": "可解释时空加权人工智能，从卫星数据反演中国近地面 NO2"
+  },
+  "A01": {
+   "dir": "控制与机器人",
+   "name": "FAST-LIO2",
+   "desc": "激光雷达-惯性里程计：直接配准原始点，用增量 k-d 树维护地图"
+  },
+  "B01": {
+   "dir": "控制与机器人",
+   "name": "Perceptive Locomotion in the Wild",
+   "desc": "四足机器人在野外靠感知与本体感觉融合稳健行走"
+  },
+  "B02": {
+   "dir": "控制与机器人",
+   "name": "Champion-level Drone Racing",
+   "desc": "强化学习训练的无人机在竞速中战胜人类世界冠军"
+  },
+  "B08": {
+   "dir": "控制与机器人",
+   "name": "Diffusion Policy",
+   "desc": "把扩散模型用作机器人视觉运动策略"
+  },
+  "C01": {
+   "dir": "计算机视觉",
+   "name": "Segment Anything",
+   "desc": "Segment Anything：可提示的通用图像分割模型与十亿级掩码数据集"
+  },
+  "C03": {
+   "dir": "计算机视觉",
+   "name": "3D Gaussian Splatting",
+   "desc": "3D 高斯溅射：实时渲染的辐射场表示"
+  },
+  "C10": {
+   "dir": "计算机视觉",
+   "name": "Depth Anything",
+   "desc": "Depth Anything：靠大规模无标注数据训练的单目深度估计"
+  }
+ }
+}

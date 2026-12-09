@@ -21,12 +21,13 @@
     <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
   </a>
   <details class="field">
-    <summary aria-label="切换研究领域">机器人与计算机视觉<small>{{N_PAPERS}} 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <summary aria-label="切换研究领域">{{FIELD_NAME}}<small>{{N_PAPERS}} 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
     <div class="fmenu">
       <h5>研究领域</h5>
-      <a href="index.html" aria-current="true"><b>机器人与计算机视觉</b><small>{{N_PAPERS}} 篇论文</small></a>
+{{FIELD_ITEMS}}
+      <h5>筹备中</h5>
 {{FIELDS_SOON}}
-      <p>每个领域单独挑选高引论文、单独统计，写作规则和图表都按领域给出。</p>
+      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
     </div>
   </details>
   <nav class="mainnav" aria-label="主导航">
