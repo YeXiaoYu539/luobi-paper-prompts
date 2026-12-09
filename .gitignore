@@ -6,3 +6,4 @@ prototype/screenshots/_archive/
 _deploy_parts/
 _deploy.tar
 *.tar
+prototype/screenshots/_tmp/
