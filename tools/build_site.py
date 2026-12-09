@@ -26,6 +26,8 @@ FIGSTRIP = {"intro": ("引言常配一张总览图放在首页，让读者先看
 HOME_WALL = [["B02_F2", "B03_F5", "A12_F3"], ["B13_F1", "A12_F6", "B12_F2"], ["B12_F3", "B03_F1"]]
 CAT_COVER = {"示意图": "A11_F1", "数据图": "B02_FED2", "组合图": "B13_F2"}
 CAT_DESC = {"示意图": "方法总览、网络结构、原理", "数据图": "柱状、折线、散点、轨迹", "组合图": "示意与数据排在一张图里"}
+TAGLINE = {"abstract": "问题、做法、结果，一段说清", "intro": "缺口写具体，贡献对得上", "related": "分类讲清，差距点明",
+           "method": "先给全貌，再讲为什么", "experiments": "一个实验对一条主张", "conclusion": "局限写具体，不抄摘要"}
 # 论文显示名（默认用简称）
 NAME = {"A10": "Gaussian Splatting SLAM", "A11": "Robust Positioning", "A12": "Moving Event Detection",
         "B01": "Perceptive Locomotion in the Wild", "B02": "Champion-level Drone Racing", "B03": "DreamerV3",
@@ -58,26 +60,17 @@ def socials(cls="soc"):
     return "".join(out)
 
 
+def social_top():
+    """页眉右侧的小图标：只放抖音。"""
+    return "".join('  <a class="theme dy" href="%s" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音">%s</a>' % (E(l["url"]), DY_ICON)
+                   for l in SITE.get("links", []) if l.get("url") and l["platform"] == "抖音")
+
+
 def footer():
-    au = SITE.get("author", {})
     return """<footer class="foot">
-  <div class="fcol">
-    <p class="motto s6">帮你把稿子改好，不替你写。</p>
-    <p>落笔是开源的论文提示词手册，目前是测试版。写作规则来自对公开论文和评审的归纳，原文不在本站分发；论文库只列出处和本站整理的要点。</p>
-  </div>
-  <div class="fcol">
-    <h5>作者</h5>
-    <p><b>%s</b></p>
-    <p>2023 年起深度使用 AI 工具，分享好用的工具和真实用法。<a href="index.html#about">关于作者 →</a></p>
-    <div class="socs">%s</div>
-  </div>
-  <div class="fcol">
-    <h5>统计与许可</h5>
-    <p class="cnt" id="busuanzi_container_site_pv" style="display:none">本站访问 <b id="busuanzi_value_site_pv"></b> 次 · 访客 <b id="busuanzi_value_site_uv"></b> 人</p>
-    <p>内容 CC BY 4.0，代码 MIT。图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者。标题字体为思源宋体（SIL OFL 1.1）的裁剪版。<span class="gh" hidden>源码与反馈：<a id="gh-link" href="#">GitHub</a>。</span></p>
-    <p class="fine">浏览量由第三方服务“不蒜子”统计，它会获得访问者的 IP 地址。</p>
-  </div>
-</footer>""" % (E(au.get("headline", "")), socials())
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs">%s</span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv"></b> 次</span></div>
+</footer>""" % socials()
 
 
 def shell(tpl, title, desc, body, nav, n_papers, after="", scripts=(), attrs=""):
@@ -86,7 +79,7 @@ def shell(tpl, title, desc, body, nav, n_papers, after="", scripts=(), attrs="")
     out = tpl
     for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "N_PAPERS": str(n_papers), "FIELDS_SOON": soon,
                  "ON_WRITE": on("write"), "ON_FIG": " on" if nav == "fig" else "", "ON_PAPERS": on("papers"),
-                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOTER": footer()}.items():
+                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOTER": footer(), "SOCIAL_TOP": social_top()}.items():
         out = out.replace("{{%s}}" % k, v)
     return out
 
@@ -270,10 +263,10 @@ def build_home(D, figs, metas):
     wall = "".join('<div class="wc">%s</div>' % "".join(
         '<a href="figures.html#%s" title="%s"><img src="img/%s.webp" alt="%s" width="%d" height="%d"></a>' % (i, E(F[i]["名称"]), i, E(F[i]["名称"]), F[i]["w"], F[i]["h"]) for i in col) for col in HOME_WALL)
     top = sorted(papers, key=lambda p: -p["cites"])
-    famous = top[:6] + [p for p in top[6:] if p["vtype"] == "综合类期刊" and p["cites"] >= 1000]
+    famous = top[:6]
     fam = "".join('<a href="papers.html#%s">%s<small>%s</small></a>' % (p["id"], E(name(p)), format(p["cites"], ",")) for p in famous)
-    chs = "".join('<a class="ch" href="%s.html"><span class="n s9">%s</span><b class="s6">%s</b><p>%s</p><small>%s</small></a>' % (
-        cid, no, nm, E(metas[cid]["home"]), metas[cid]["stat"]) for no, cid, nm, _, _ in CHAPTERS)
+    chs = "".join('<a class="ch" href="%s.html"><span class="n s9">%s</span><b class="s6">%s</b><p>%s</p></a>' % (
+        cid, no, nm, TAGLINE[cid]) for no, cid, nm, _, _ in CHAPTERS)
     cats = "".join('<a class="cat" href="figures.html#cat=%s"><img src="img/%s.webp" alt="" loading="lazy"><span class="ct"><b class="s6">%s</b><small>%d 张 · %s</small></span></a>' % (
         c, CAT_COVER[c], c, sum(1 for f in figs if f["大类"] == c), CAT_DESC[c]) for c in ["示意图", "数据图", "组合图"])
     return '''<main>
@@ -312,7 +305,7 @@ def build_home(D, figs, metas):
   <div class="cats">%s</div>
 </section>
 ''' % (S["n"], len(figs), wall, S["n"], S["n"], wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
-              S["review_items"], S["reviews_with_items"], venue_tags(papers, 6), fam, chs, len(figs), cats) + author_block()
+              S["review_items"], S["reviews_with_items"], venue_tags(papers, 6), fam, chs, len(figs), cats) + "</main>"
 
 
 def author_block():

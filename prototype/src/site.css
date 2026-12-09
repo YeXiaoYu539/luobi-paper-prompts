@@ -575,3 +575,28 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 .foot a{color:var(--red-ink)}
 @media (max-width:600px){.au{align-items:start;gap:12px 14px;padding:20px}.au-av{width:52px;height:52px;font-size:28px}.au-tx b{font-size:17px}}
 .meta span#busuanzi_container_page_pv::before{display:inline-block;vertical-align:middle;margin:0 8px 2px 0}
+
+/* 页脚精简为两行（覆盖上面的三栏样式） */
+.foot{display:block;margin-top:64px;padding:26px 0 48px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--ink3);line-height:1.8}
+.foot .f1{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.foot .motto{margin:0;font-size:16px;color:var(--ink);letter-spacing:.1em}
+.foot .f2{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:10px}
+.foot .f2>span+span::before{content:"·";margin:0 10px;color:var(--rule)}
+.foot .f2 b{color:var(--ink2);font-weight:600;font-variant-numeric:tabular-nums}
+.foot .f2 a{color:var(--ink2);border-bottom:1px solid var(--rule)}
+.foot .f2 a:hover{color:var(--red-ink)}
+@media (min-width:860px){.foot{display:block}}
+/* 首页章节卡片更简洁 */
+.ch{grid-template-columns:auto 1fr;align-items:center;padding:16px 18px}
+.ch .n{grid-row:span 2;font-size:26px}
+.ch b{font-size:19px}
+.ch p{margin:2px 0 0;font-size:13.5px;color:var(--ink3)}
+.famous{font-size:13.5px}
+/* 抖音：页眉小图标 + 页脚按钮 */
+.theme.dy{color:var(--ink2)}
+.theme.dy:hover{color:#fff;background:#161823;border-color:#161823}
+.theme.dy svg{width:16px;height:16px}
+@media (max-width:520px){.theme.dy{margin-left:-6px}}
+.foot .soc{padding:6px 14px 6px 11px;font-size:12.5px;background:#161823;color:#fff}
+.foot .soc svg{color:#25F4EE;filter:drop-shadow(1px 1px 0 #FE2C55)}
+.foot .soc:hover{background:var(--red)}

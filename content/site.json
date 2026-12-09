@@ -4,10 +4,18 @@
     "name": "",
     "headline": "中山大学工科博士 · 科研院所高级工程师",
     "bio": "29 岁，2023 年起深度使用 AI 工具：ChatGPT、Claude、DeepSeek，关注大模型部署与人机协同增效。分享好用的 AI 工具，实拍怎么用，聊聊用起来怎么样。",
-    "tags": ["中山大学 工科博士", "科研院所 高级工程师", "2023 年起深度使用 AI"]
+    "tags": [
+      "中山大学 工科博士",
+      "科研院所 高级工程师",
+      "2023 年起深度使用 AI"
+    ]
   },
   "links": [
-    {"platform": "抖音", "url": "", "cta": "去抖音看实拍"}
+    {
+      "platform": "抖音",
+      "url": "https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_",
+      "cta": "抖音 · 看 AI 工具实拍"
+    }
   ],
   "counter": "busuanzi"
 }
