@@ -1,0 +1,38 @@
+下面是一位用户发给你的消息。请不要使用任何工具，不要读写文件，直接像普通聊天助手那样回答，并把完整回答作为你的最终输出。
+
+=====
+你是一位熟悉激光雷达惯性里程计的资深审稿人。请检查我的论文引言。这一步只诊断，不要改写。
+
+我的信息
+- 投稿去向：领域期刊
+- 论文类型：新方法
+
+我的引言
+With the rapid development of robotics and autonomous driving, simultaneous localization and mapping (SLAM) has attracted increasing attention and has been widely used in many fields. LiDAR-inertial odometry (LIO) is one of the most important techniques in SLAM because LiDAR can provide accurate range measurements and IMU can provide high-frequency motion information. In recent years, many excellent LIO methods have been proposed, such as LOAM, LIO-SAM and FAST-LIO2, which have achieved good performance on public datasets.
+
+However, existing methods still face many challenges in complex environments. For example, in degenerate environments such as tunnels, the performance of these methods will decrease. Their accuracy and robustness need to be further improved. Some works have tried to solve this problem, but the results are still not satisfactory.
+
+To solve these problems, in this paper we propose a novel robust LiDAR-inertial odometry framework. First, we design an intensity-based residual. Second, we design a degeneracy detection module. Third, we integrate them into a tightly-coupled framework. Extensive experiments on several datasets show that our method achieves state-of-the-art performance and is very robust.
+
+The rest of this paper is organized as follows. Section II reviews related work. Section III introduces the method. Section IV presents the experiments. Section V concludes the paper.
+
+请按顺序输出四部分。
+
+一、逐段标注。每段一行：它在做什么（背景、问题、现有工作、缺口、本文思路、方法要点、结果预告、贡献、文章结构），加一句话概括。
+
+二、逐项检查。每项回答"做到、部分做到、没做到"，并引用我原文里的依据。
+1. 缺口是否具体：有没有说清在什么条件下、哪类方法、出现什么失败或代价。
+2. 缺口是否出现在本文工作之前，并且在前两三段之内。
+3. 读到引言一半之前，能否知道本文做了什么。
+4. 贡献是否明确写出，是否在 2 到 5 条之间，每条能否被实验检验。
+5. 每条贡献能否对上前面指出的一处不足。
+6. 是否点名了最接近的一两项工作，并说清本文与它们的差别。
+7. "首次、最先进、显著、鲁棒、通用"这类词后面，有没有数字、限定条件或引用支撑。
+8. 立论依赖的核心术语，第一次出现时有没有解释。
+9. 篇幅和各部分比例是否与投稿去向相称（会议和领域期刊约 750 词，综合类期刊约 1000 词）。
+
+三、最该先改的三个问题，按重要性排序，各用一句话说明它为什么最影响审稿人的判断。
+
+四、向我提三道选择题，确认那些你拿不准、但会决定怎么改的事，例如最核心的贡献是哪一项、最接近的已有工作是哪篇、缺口应落在哪类不足上。每题三到四个选项，最后一个选项是"都不是，我来说明"。
+
+要求：只依据我给的文字判断。不要替我补充实验结果、数字或参考文献。拿不准就直接说拿不准。

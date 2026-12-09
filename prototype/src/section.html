@@ -1,0 +1,67 @@
+<div class="grid">
+<aside class="rail" aria-label="写作章节">
+  <div class="rail-in">
+    <h4>写作 · 六章</h4>
+    {{RAIL}}
+    {{RAILFIG}}
+  </div>
+</aside>
+
+<main>
+{{HERO}}
+
+<section class="card" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="full" aria-pressed="true">完整版</button>
+      <button data-mode="short" aria-pressed="false">一句话版</button>
+    </div>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>{{STEPS_EN}}</i></div>
+  {{STEPS}}
+</section>
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">{{MS}}</div>
+</section>
+
+{{EXEMPLARS}}
+
+{{FIGSTRIP}}
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  {{CHECKS}}
+</section>
+
+{{EVIDENCE}}
+
+{{PN}}
+</main>
+</div>

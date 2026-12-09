@@ -1,0 +1,31 @@
+<div class="viewer" id="viewer" hidden>
+  <div class="vback" data-close></div>
+  <article class="vbox" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="v-name">
+    <div class="vbar">
+      <span class="vidx s6" id="v-idx"></span>
+      <button class="vnav" data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="vnav" data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="vnav" data-close aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="vgrid">
+      <figure class="vplate"><img id="v-img" alt=""><figcaption id="v-src"></figcaption></figure>
+      <div class="vside">
+        <div class="kicker" id="v-cat"></div>
+        <h2 class="s6" id="v-name"></h2>
+        <div class="acts">
+          <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+          <button class="act" data-copy="img"><b class="s6">1</b><span class="s6">复制图片</span><small>给智能体看风格</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
+          <button class="act" data-copy="prompt"><b class="s6">2</b><span class="s6">复制提示词</span><small>告诉它怎么做</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
+          <button class="act" data-copy="pal"><b class="s6">3</b><span class="s6">复制配色</span><small>确切的色值</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
+        </div>
+        <p class="hint" id="hint" role="status">按顺序复制，分三次粘贴到你的智能体，再附上你的内容。</p>
+        <h3 class="vh">配色</h3>
+        <ul class="chips" id="v-pal"></ul>
+        <h3 class="vh">风格要点</h3>
+        <ul class="pts" id="v-style"></ul>
+        <details class="pv"><summary>查看提示词全文</summary><div class="paper" id="v-prompt"></div></details>
+      </div>
+    </div>
+  </article>
+</div>
+<script type="application/json" id="data">{{DATA}}</script>

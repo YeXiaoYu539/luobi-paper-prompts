@@ -1,0 +1,8 @@
+corpus/
+.venv/
+__pycache__/
+figures/初筛候选/
+prototype/screenshots/_archive/
+_deploy_parts/
+_deploy.tar
+*.tar

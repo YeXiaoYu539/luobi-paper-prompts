@@ -1,0 +1,77 @@
+请帮我修改或重写论文的相关工作部分。
+
+我的材料
+【现有引言】
+With the rapid development of robotics and autonomous driving, simultaneous localization and mapping (SLAM) has attracted increasing attention and has been widely used in many fields. LiDAR-inertial odometry (LIO) is one of the most important techniques in SLAM because LiDAR can provide accurate range measurements and IMU can provide high-frequency motion information. In recent years, many excellent LIO methods have been proposed, such as LOAM, LIO-SAM and FAST-LIO2, which have achieved good performance on public datasets.
+
+However, existing methods still face many challenges in complex environments. For example, in degenerate environments such as tunnels, the performance of these methods will decrease. Their accuracy and robustness need to be further improved. Some works have tried to solve this problem, but the results are still not satisfactory.
+
+To solve these problems, in this paper we propose a novel robust LiDAR-inertial odometry framework. First, we design an intensity-based residual. Second, we design a degeneracy detection module. Third, we integrate them into a tightly-coupled framework. Extensive experiments on several datasets show that our method achieves state-of-the-art performance and is very robust.
+
+The rest of this paper is organized as follows. Section II reviews related work. Section III introduces the method. Section IV presents the experiments. Section V concludes the paper.
+
+【摘要草稿】
+LiDAR-inertial odometry degrades in tunnels because geometry does not constrain motion along the tunnel axis. We propose to use LiDAR reflectance intensity as an additional constraint. An intensity residual is added to a tightly-coupled iterated Kalman filter and is enabled only in directions detected as degenerate. Experiments in three tunnels (4.2 km in total) show that axial drift is reduced from 1.9% to 0.3% of travelled distance.
+
+【方法笔记（中文，自己记的）】
+- 场景：隧道、长走廊巡检机器人，没有 GNSS，沿前进方向墙面几何几乎不变。
+- 点到面匹配只靠法向量提供约束。直隧道里几乎没有法向量朝轴线方向，所以轴线方向没约束，估计会前后滑，但优化器还是显示收敛。
+- 退化检测：对点到面残差的海森矩阵做特征值分解，最小特征值低于阈值的方向判为退化。
+- 强度残差：墙面的接缝、标线、污渍让反射强度沿轴线变化。把当前帧的点投到强度地图上，取强度差作为残差。强度先按距离和入射角做了校正。
+- 只在退化方向上启用强度残差（把残差的雅可比投影到退化子空间），普通场景下系统行为不变。
+- 框架是在 FAST-LIO2 基础上改的，紧耦合迭代卡尔曼滤波。
+
+【文献笔记】
+- 最接近的是 Zhang 等人 2016 年 ICRA 的 solution remapping（"On degeneracy of optimization-based state estimation problems"）：检测到退化后不更新退化方向。好处是不会做错误修正，问题是那个方向只剩 IMU 递推，误差涨得很快。
+- LOAM、LIO-SAM、FAST-LIO2 都没有专门处理退化。
+
+【实验结果】
+| 序列 | 长度 | 基线（同一系统去掉强度残差）轴向漂移 | 本文 |
+| 隧道 A | 1.1 km | 2.3% | 0.4% |
+| 隧道 B | 1.8 km | 1.6% | 0.2% |
+| 隧道 C | 1.3 km | 1.9% | 0.3% |
+| 合计 | 4.2 km | 1.9% | 0.3% |
+普通室外场景（校园 2.0 km）：两者都是 0.4%，没有变化。
+只用了一款激光雷达。新刷白墙那段没有改善。和别的开源方法还没比。
+
+投稿去向：领域期刊（IEEE Robotics and Automation Letters）
+
+第一步：先读材料，不要急着写
+从材料里找出五件事，每件注明出处，或标明"材料里没有"：
+1. 本文要解决的问题，和本文的做法。
+2. 材料里有哪些文献，每篇做了什么。只用材料里写到的内容。
+3. 这些文献可以按什么分成两到四类：按方法思路，或按要解决的子问题。
+4. 最接近本文的一两项工作，以及本文和它们的差别。
+5. 每一类和本文问题之间的差距。
+同时检查：有没有文献只出现在列表里、材料里却没写它做了什么。
+
+第二步：只问缺的
+只有当以下情况出现时才问我：材料里没有文献；看不出本文的做法；找不到最接近的工作。最多问三个问题，一次问完，然后等我回答。每个问题只问一件事，一句话问完，能给选项就给选项。
+其余缺的内容不用问，写的时候用【待补】标出。
+
+第三步：写相关工作
+我给了现有相关工作时，在原稿基础上改：只是逐篇罗列的，重新按类别组织；保留我原稿里正确的内容和术语。语言与我的材料一致。
+
+结构
+1. 按方法思路或子问题分成两到四类，每类一段，类别多时每类加一个小标题。不逐篇罗列"某某等人提出了……"。
+2. 每类第一句概括这类办法的共同思路，接着点几篇代表工作，说它们做到了什么。
+3. 每类的最后一两句说明它和本文问题的差距，或本文与它的不同。
+4. 最接近本文的一两项工作要点名，用一两句话说清差别。
+5. 放在哪里：会议和领域期刊单独成节，放在引言之后；综合类期刊通常不单独成节，融进引言。给了参考论文时以参考论文为准。
+6. 篇幅约 600 词、30 篇左右的引用，按材料里的文献数量增减。讲清差距即可，不写成综述，篇幅不要压过本文的贡献。
+
+表达
+1. 先承认别人做到了什么，再讲差距，并讲到原因。不贬低别人的工作。
+2. 句子以做法为主语（"基于优化的方法……"），少用"某某等人提出"开头。
+3. 讲差距要具体：在什么条件下、缺了什么，不写"仍有不足""有待提高"。
+4. 本文的叫法、类别名称与引言保持一致。
+
+底线
+1. 只引用我材料里的文献，不添加材料之外的文献。需要补文献的地方用【引用：哪类文献】标出。
+2. 文献做了什么，只能来自我的材料。材料里只有标题、没写内容的文献，写成【待补：这篇文献的做法】，不要根据标题猜。
+3. 不夸大本文和别人的差别。不写"尚无人研究"，除非我的材料里明确说过；不断言别人的方法做不到某件事，除非材料里有依据。
+
+第四步：交付
+1. 相关工作全文，末尾注明总词数和引用的文献数。
+2. 分类说明：分了哪几类，每类包含哪些文献。
+3. 需要我确认的地方：全部【待补】和【引用】，以及你推断出来的分类和差别。

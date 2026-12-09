@@ -1,0 +1,65 @@
+下面是一位用户发给你的消息。请不要使用任何工具，不要读写文件，直接像普通聊天助手那样回答，并把完整回答作为你的最终输出。
+
+=====
+请帮我修改或重写论文的引言。
+
+我的材料
+【现有引言】
+With the rapid development of robotics and autonomous driving, simultaneous localization and mapping (SLAM) has attracted increasing attention and has been widely used in many fields. LiDAR-inertial odometry (LIO) is one of the most important techniques in SLAM because LiDAR can provide accurate range measurements and IMU can provide high-frequency motion information. In recent years, many excellent LIO methods have been proposed, such as LOAM, LIO-SAM and FAST-LIO2, which have achieved good performance on public datasets.
+
+However, existing methods still face many challenges in complex environments. For example, in degenerate environments such as tunnels, the performance of these methods will decrease. Their accuracy and robustness need to be further improved. Some works have tried to solve this problem, but the results are still not satisfactory.
+
+To solve these problems, in this paper we propose a novel robust LiDAR-inertial odometry framework. First, we design an intensity-based residual. Second, we design a degeneracy detection module. Third, we integrate them into a tightly-coupled framework. Extensive experiments on several datasets show that our method achieves state-of-the-art performance and is very robust.
+
+The rest of this paper is organized as follows. Section II reviews related work. Section III introduces the method. Section IV presents the experiments. Section V concludes the paper.
+
+投稿去向：IEEE Robotics and Automation Letters（领域期刊）
+
+第一步：先读材料，不要急着写
+从材料里找出六件事，每件注明出处，或标明"材料里没有"：
+1. 研究的问题和场景。
+2. 现有办法分哪几类。
+3. 现有办法的具体不足：哪类办法、在什么条件下、出现什么失败或代价、原因是什么。
+4. 最接近本文的一两项工作，以及本文与它们的差别。
+5. 本文的做法和两三个关键设计。
+6. 最能说明问题的结果：数字、验证条件、比较对象。
+同时判断论文类型：新方法、系统、在已有工作上改进、对比分析。
+
+第二步：只问缺的
+只有当第 3、4、5 件事在材料里找不到时才问我，因为它们决定引言怎么写。最多问三个问题，一次问完，能给选项就给选项，然后等我回答。
+其余缺的内容不用问，写的时候用【待补】标出。六件事都能找到就不要提问，直接进入第三步。
+
+第三步：写引言
+我给了现有引言时，在原稿基础上改：问题只在局部就只改局部，结构有问题就重排，并保留我原稿里正确的内容和术语。没有现有引言就从头写。语言与我的材料一致。
+
+结构
+1. 开头两三句交代具体的问题和场景。不从"随着某某的快速发展"写起。
+2. 前两段之内讲到现有办法的具体不足，写出条件、失败或代价、原因。
+3. 现有工作按类别写，每类说明做到了什么、离本文的问题差在哪。不逐篇罗列。
+4. 点名最接近的一两项工作，用一两句话说清差别。
+5. 讲完不足的那一段末尾，就用一两句话说出本文的做法，细节放到后面展开。
+6. 每个关键设计后面跟一句理由，说明它针对哪一点不足。
+7. 贡献写 2 到 5 条，3 条为宜。每条能被实验检验，并能对上前面的一处不足。
+8. 按投稿去向调整：
+   - 会议：约 750 词，现有工作从简，可以多讲方法要点。
+   - 领域期刊：约 750 词，贡献用列表。
+   - 综合类期刊：约 1000 词，背景要让外行读懂意义，现有工作融进引言，贡献写在段落里。
+   不写"本文其余部分安排如下"，除非参考论文里有。给了参考论文时，篇幅、段落安排和贡献的写法以参考论文为准。
+
+表达
+1. 批评现有工作时先承认它做到了什么，再讲不足，并且讲到原因。
+2. 用数字和条件代替形容词。"首次、最先进、显著、鲁棒、通用"只有在材料里有依据时才用，并写明条件。
+3. 立论依赖的术语第一次出现时用一句话解释，之后叫法保持一致。
+4. 是改进型工作就直说新增了什么，不包装成全新的范式。
+5. 一句话说一件事，不堆砌修饰语。
+
+底线
+1. 数字、数据集、实验结果和参考文献只能来自我的材料。材料里没有而引言需要的，用【待补：需要什么】标出；需要引用的地方用【引用：哪类文献】标出。不要编造。
+2. 标了【待补】的内容不能写成贡献或结论。
+3. 材料里没有写明的实现细节，不要自己推断。
+4. 不改变我原稿的技术含义。
+
+第四步：交付
+1. 引言全文，末尾注明总词数。
+2. 改动说明，不超过五条，每条一句话。
+3. 需要我确认的地方：全部【待补】和【引用】，以及你根据材料推断出来、而不是材料里明说的内容。

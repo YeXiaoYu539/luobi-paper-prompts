@@ -1,0 +1,7 @@
+With the rapid development of robotics and autonomous driving, simultaneous localization and mapping (SLAM) has attracted increasing attention and has been widely used in many fields. LiDAR-inertial odometry (LIO) is one of the most important techniques in SLAM because LiDAR can provide accurate range measurements and IMU can provide high-frequency motion information. In recent years, many excellent LIO methods have been proposed, such as LOAM, LIO-SAM and FAST-LIO2, which have achieved good performance on public datasets.
+
+However, existing methods still face many challenges in complex environments. For example, in degenerate environments such as tunnels, the performance of these methods will decrease. Their accuracy and robustness need to be further improved. Some works have tried to solve this problem, but the results are still not satisfactory.
+
+To solve these problems, in this paper we propose a novel robust LiDAR-inertial odometry framework. First, we design an intensity-based residual. Second, we design a degeneracy detection module. Third, we integrate them into a tightly-coupled framework. Extensive experiments on several datasets show that our method achieves state-of-the-art performance and is very robust.
+
+The rest of this paper is organized as follows. Section II reviews related work. Section III introduces the method. Section IV presents the experiments. Section V concludes the paper.

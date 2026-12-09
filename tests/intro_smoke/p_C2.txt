@@ -1,0 +1,49 @@
+下面是一位用户发给你的消息。请不要使用任何工具，不要读写文件，直接像普通聊天助手那样回答，并把完整回答作为你的最终输出。
+
+=====
+请根据下面的事实清单重写我的引言。
+
+我的信息
+- 投稿去向：领域期刊
+- 论文类型：新方法
+- 写作语言：英文
+
+引言事实清单
+1. 问题与场景：隧道、长走廊里的巡检机器人，没有卫星定位，沿前进方向墙面几何几乎不变。
+2. 现有办法：激光雷达惯性里程计，靠点到面的扫描匹配；一类是不处理退化的常规方法，一类是能检测退化的方法。
+3. 具体的不足：直隧道里几乎没有法向量朝向轴线方向，匹配在这个方向上没有约束，估计会沿轴线前后滑动，而优化器仍显示收敛。检测退化的方法发现后会停止更新该方向，避免了错误修正，但这个方向只剩惯性测量单元在推算，位置误差随时间快速增长。
+4. 最接近的工作：待补（知道有一类"检测到退化后停止更新退化方向"的方法，具体论文还没查清）。
+5. 本文的做法：核心想法是墙面的反射强度沿轴线是变化的（接缝、标线、污渍），可以补上几何缺失的约束。设计一：强度残差。设计二：只在被判定为退化的方向上启用强度残差，这样普通场景下的行为不变。
+6. 证据：在三条隧道共 4.2 公里的自采数据上，沿轴线的漂移从行驶距离的 1.9% 降到 0.3%，对比对象是不加强度残差的同一系统。与其他公开方法的对比：待补。
+7. 边界：墙面反射强度均匀（例如新刷的白墙）时无效；只在自己的一款激光雷达上测过。
+
+原引言
+With the rapid development of robotics and autonomous driving, simultaneous localization and mapping (SLAM) has attracted increasing attention and has been widely used in many fields. LiDAR-inertial odometry (LIO) is one of the most important techniques in SLAM because LiDAR can provide accurate range measurements and IMU can provide high-frequency motion information. In recent years, many excellent LIO methods have been proposed, such as LOAM, LIO-SAM and FAST-LIO2, which have achieved good performance on public datasets.
+
+However, existing methods still face many challenges in complex environments. For example, in degenerate environments such as tunnels, the performance of these methods will decrease. Their accuracy and robustness need to be further improved. Some works have tried to solve this problem, but the results are still not satisfactory.
+
+To solve these problems, in this paper we propose a novel robust LiDAR-inertial odometry framework. First, we design an intensity-based residual. Second, we design a degeneracy detection module. Third, we integrate them into a tightly-coupled framework. Extensive experiments on several datasets show that our method achieves state-of-the-art performance and is very robust.
+
+The rest of this paper is organized as follows. Section II reviews related work. Section III introduces the method. Section IV presents the experiments. Section V concludes the paper.
+
+结构要求
+1. 开头两三句交代问题和场景，不要从"随着某某的快速发展"写起。
+2. 第二段之前讲到现有办法的具体不足，写出条件、失败或代价、原因。
+3. 综述现有工作时按类别写，每类说明能做到什么、离本文的问题差在哪。不要逐篇罗列。
+4. 点名最接近的一两项工作，用一两句话说清本文与它们的差别。
+5. 本文做了什么要尽早出现：会议在前五分之一，领域期刊在前三分之一，综合类期刊不晚于一半。做法是在讲完具体不足的那一段末尾，先用一两句话说出本文的做法，细节放到后面展开。
+6. 每个关键设计后面跟一句理由，说明它针对哪一点不足。
+7. 贡献写 2 到 5 条，每条都能被实验检验，并能对上前面的一处不足。领域期刊用列表，综合类期刊写在段落里，会议两者都可。
+8. 篇幅：会议和领域期刊约 750 词，综合类期刊约 1000 词。除非本刊惯例清单要求，不写"本文其余部分安排如下"。
+
+内容要求
+1. 只使用事实清单和原引言里的事实。不要新增实验结果、数字、数据集名称或参考文献。
+2. 需要而清单里没有的内容，用【待补：需要什么】标出。需要引用的地方用【引用：哪类文献】标出，不要编造文献。
+3. "首次、最先进、显著"这类词，只有在清单里有依据时才用，并带上数字或限定条件。
+4. 核心术语第一次出现时用一句话解释。
+5. 标了【待补】的内容不能写成贡献或结论。贡献只写清单里已有证据的。
+6. 清单里没有写明的实现细节，不要自己推断它是怎么做的，标【待补】。
+7. 清单里的适用边界用来给说法加限定（例如写明在什么场景下验证），不要在引言里单独写一段局限，局限留给讨论部分。
+
+输出
+先给出重写后的引言，并在末尾注明总词数，以及本文的工作首次出现在第几段。然后列一张修改说明表：改了哪里、为什么改、对应上面哪条要求。最后列出全部【待补】和【引用】，方便我逐个填写。

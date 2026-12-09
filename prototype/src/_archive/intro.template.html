@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引言 · 落笔 论文提示词手册</title>
+<meta name="description" content="把提示词连同你的材料一起交给智能体：它先读材料，缺关键信息才问你，然后改好或写好论文引言。">
+<style>
+@font-face{font-family:"Luobi Song";font-weight:600;font-display:swap;src:url("fonts/luobi-song-600.woff2") format("woff2")}
+@font-face{font-family:"Luobi Song";font-weight:900;font-display:swap;src:url("fonts/luobi-song-900.woff2") format("woff2")}
+
+:root{
+  --paper:#F4EFE6; --sheet:#FBF8F2; --ink:#1C1A17; --ink2:#5A544B; --ink3:#8C8478;
+  --rule:#DDD5C7; --rule2:#E9E2D6; --red:#C8372D; --red-ink:#A92C23; --red-wash:#F3DCD5; --red-faint:#F8EAE4;
+  --shadow:0 1px 0 rgba(28,26,23,.04),0 18px 40px -24px rgba(28,26,23,.28);
+  --serif:"Luobi Song","Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong",serif;
+  --sans:-apple-system,"PingFang SC","HarmonyOS Sans SC","MiSans","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
+  --latin:Georgia,"Times New Roman",serif;
+  --grain:.5;
+}
+:root[data-theme="dark"]{
+  --paper:#15130F; --sheet:#1E1B16; --ink:#ECE5D8; --ink2:#B3AA9B; --ink3:#857D70;
+  --rule:#37322A; --rule2:#2A2620; --red:#E0533F; --red-ink:#EE7765; --red-wash:#4A2A23; --red-faint:#2C1E1A;
+  --shadow:0 1px 0 rgba(0,0,0,.3),0 18px 40px -24px rgba(0,0,0,.8);
+  --grain:.35;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#15130F; --sheet:#1E1B16; --ink:#ECE5D8; --ink2:#B3AA9B; --ink3:#857D70;
+    --rule:#37322A; --rule2:#2A2620; --red:#E0533F; --red-ink:#EE7765; --red-wash:#4A2A23; --red-faint:#2C1E1A;
+    --shadow:0 1px 0 rgba(0,0,0,.3),0 18px 40px -24px rgba(0,0,0,.8);
+    --grain:.35;
+  }
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:var(--grain);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .24  0 0 0 .11 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
+.s6{font-family:var(--serif);font-weight:600}
+.s9{font-family:var(--serif);font-weight:900}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* 页眉 */
+.top{display:flex;align-items:center;justify-content:space-between;padding:20px 0 18px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:12px}
+.seal{width:38px;height:38px;background:var(--red);color:#FBF3EA;display:grid;place-items:center;border-radius:3px;
+  font-size:15px;line-height:1.02;letter-spacing:0;text-align:center;box-shadow:inset 0 0 0 1.5px var(--red),inset 0 0 0 3px rgba(251,243,234,.55)}
+.brand b{font-size:22px;letter-spacing:.12em;line-height:1}
+.brand small{display:block;font-size:11.5px;color:var(--ink3);letter-spacing:.28em;margin-top:5px}
+.top nav{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--ink2)}
+.top nav a:hover{color:var(--red-ink)}
+.theme{width:34px;height:34px;border:1px solid var(--rule);border-radius:50%;display:grid;place-items:center;color:var(--ink2)}
+.theme:hover{border-color:var(--ink2)}
+.theme svg{width:16px;height:16px}
+
+/* 版心 */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.rail{display:none}
+main{min-width:0}
+
+/* 章首 */
+.hero{position:relative;padding:44px 0 34px}
+.kicker{font-size:12px;letter-spacing:.34em;color:var(--red-ink);display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--red)}
+.hero h1{margin:14px 0 0;font-size:clamp(64px,19vw,132px);line-height:1;letter-spacing:.04em}
+.hero .no{position:absolute;right:-6px;top:22px;font-size:clamp(120px,38vw,280px);line-height:.8;color:transparent;
+  -webkit-text-stroke:1.2px var(--red);opacity:.5;user-select:none;pointer-events:none;letter-spacing:-.02em}
+.lead{position:relative;margin:26px 0 0;max-width:34em;font-size:17px;line-height:1.9;color:var(--ink2)}
+.lead strong{color:var(--ink);font-weight:600}
+.meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px;color:var(--ink3);letter-spacing:.06em}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.meta span+span::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--ink3)}
+
+/* 小节标题 */
+.sec{padding:54px 0 0}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin:0 0 22px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.sec-h h2{margin:0;font-size:25px;letter-spacing:.08em;line-height:1.3}
+.sec-h i{font-style:normal;font-size:12px;letter-spacing:.26em;color:var(--ink3)}
+.sec-h em{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--ink3)}
+
+/* 稿纸：提示词卡片 */
+.card{position:relative;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;box-shadow:var(--shadow)}
+.card-top{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:14px 16px 14px 18px;border-bottom:1px solid var(--rule)}
+.card-top h2{margin:0;font-size:19px;letter-spacing:.1em;margin-right:auto;display:flex;align-items:center;gap:10px}
+.card-top h2::before{content:"";width:9px;height:9px;background:var(--red);transform:rotate(45deg)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper)}
+.seg button{padding:5px 14px;border-radius:999px;font-size:13.5px;color:var(--ink2);line-height:1.5;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--sheet)}
+.opts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 16px 12px 18px;border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--ink2)}
+.opts label.t{letter-spacing:.14em;color:var(--ink3);font-size:12.5px}
+.chk{display:inline-flex;align-items:center;gap:8px;cursor:pointer;user-select:none}
+.chk input{appearance:none;-webkit-appearance:none;width:16px;height:16px;border:1.5px solid var(--ink3);border-radius:2px;margin:0;display:grid;place-items:center;cursor:pointer}
+.chk input:checked{background:var(--red);border-color:var(--red)}
+.chk input:checked::after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+
+.paper{position:relative;overflow:hidden;padding:0 18px 0 46px;font-size:15px;line-height:32px;color:var(--ink);
+  background-image:linear-gradient(to bottom,transparent 31px,var(--rule2) 31px);background-size:100% 32px;
+  word-break:break-word;overflow-wrap:anywhere}
+.paper::before{content:"";position:absolute;left:30px;top:0;bottom:0;width:4px;border-left:1px solid var(--red);border-right:1px solid var(--red);opacity:.45}
+.paper[data-collapsed="true"]{max-height:448px}
+.paper[data-collapsed="true"]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:128px;background:linear-gradient(to bottom,transparent,var(--sheet) 82%)}
+.ln{min-height:32px}
+.ln.h{font-family:var(--serif);font-weight:600;font-size:16.5px;letter-spacing:.06em}
+.ln.h::before{content:"";position:absolute;left:14px;margin-top:13px;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.ln.sub{font-family:var(--serif);font-weight:600;letter-spacing:.2em;color:var(--red-ink)}
+.ln.i1{padding-left:1.6em;text-indent:-1.6em}
+.ln.i2{padding-left:3.2em;text-indent:-1.3em}
+.slot{color:var(--red-ink);background:var(--red-faint);border-bottom:1.5px dashed var(--red);padding:2px 1px;border-radius:2px 2px 0 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.filled{font-weight:600;border-bottom:1.5px solid var(--ink);padding:2px 1px}
+.paper-wrap{position:relative}
+.more{position:absolute;left:0;right:0;bottom:16px;z-index:2;display:flex;justify-content:center}
+.more.open{position:static;padding:14px 0 18px}
+.more button{font-size:13.5px;letter-spacing:.16em;color:var(--ink2);background:var(--sheet);border:1px solid var(--rule);border-radius:999px;padding:6px 18px}
+.more button:hover{border-color:var(--ink2);color:var(--ink)}
+.card-foot{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 16px 16px 18px;border-top:1px solid var(--rule);background:var(--sheet);border-radius:0 0 4px 4px}
+.copy{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--sheet);padding:13px 26px;border-radius:3px;font-size:16.5px;letter-spacing:.2em;transition:background .18s,transform .12s}
+.copy:hover{background:var(--red)}
+.copy:active{transform:translateY(1px)}
+.copy svg{width:17px;height:17px}
+.hint{font-size:13px;color:var(--ink3);line-height:1.6;flex:1;min-width:12em}
+.stamp{position:absolute;right:20px;top:-34px;padding:5px 12px 6px;color:var(--red);border:2.5px solid var(--red);outline:1px solid var(--red);outline-offset:2px;border-radius:4px;
+  font-size:21px;letter-spacing:.2em;line-height:1.2;transform:rotate(-9deg) scale(1.5);opacity:0;pointer-events:none;background:color-mix(in srgb,var(--sheet) 82%,transparent)}
+.stamp.on{animation:stamp 1.9s cubic-bezier(.2,.9,.25,1) both}
+@keyframes stamp{0%{opacity:0;transform:rotate(-9deg) scale(1.9)}12%{opacity:1;transform:rotate(-9deg) scale(1)}78%{opacity:1;transform:rotate(-9deg) scale(1)}100%{opacity:0;transform:rotate(-9deg) scale(1)}}
+
+/* 它会做什么 */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:54px 1fr;align-content:start;gap:4px 8px;padding:18px 0;border-bottom:1px solid var(--rule2)}
+.steps li:last-child{border-bottom:0}
+.steps .n{font-size:32px;line-height:1.15;color:var(--red);grid-row:span 2}
+.steps h3{margin:0;font-size:18px;letter-spacing:.06em;line-height:1.45}
+.steps p{margin:2px 0 0;color:var(--ink2);font-size:15px;line-height:1.75}
+
+/* 前后对比 */
+.ms{display:grid;gap:18px}
+.sheet{position:relative;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:22px 20px 20px}
+.sheet.before{background:transparent;border-style:dashed}
+.sheet h3{margin:0 0 12px;font-size:13px;letter-spacing:.3em;color:var(--ink3);display:flex;align-items:center;gap:10px}
+.sheet.after h3{color:var(--red-ink)}
+.sheet h3::after{content:"";flex:1;height:1px;background:var(--rule)}
+.sheet p{margin:0 0 .9em;font-family:var(--latin);font-size:16px;line-height:1.82;color:var(--ink);hyphens:auto}
+.sheet p:last-child{margin-bottom:0}
+.sheet.before p{color:var(--ink2)}
+del{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:1.5px;color:var(--ink3)}
+ins{text-decoration:none;background:linear-gradient(to top,var(--red-wash) 0,var(--red-wash) 42%,transparent 42%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.nb{white-space:nowrap}
+.mk{display:inline-grid;place-items:center;width:17px;height:17px;margin:0 1px 0 3px;border-radius:50%;background:var(--red);color:#fff;font:700 10.5px/1 var(--sans);vertical-align:.32em;text-indent:0}
+.notes{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:0}
+.notes li{display:grid;grid-template-columns:26px 1fr;gap:8px;padding:11px 0;border-bottom:1px solid var(--rule2);font-size:14.5px;line-height:1.7}
+.notes li:last-child{border-bottom:0}
+.notes .mk{margin:4px 0 0;vertical-align:0}
+.notes s{text-decoration:line-through;text-decoration-color:var(--red);color:var(--ink3)}
+.notes b{font-weight:600}
+.cap{margin:14px 0 0;font-size:12.5px;color:var(--ink3)}
+
+/* 核对三件事 */
+.todo{list-style:none;margin:0;padding:0}
+.todo li{border-bottom:1px solid var(--rule2)}
+.todo li:last-child{border-bottom:0}
+.todo label{display:grid;grid-template-columns:30px 1fr;gap:6px;padding:14px 0;cursor:pointer;font-size:16px;line-height:1.7}
+.todo input{appearance:none;-webkit-appearance:none;width:19px;height:19px;margin:5px 0 0;border:1.5px solid var(--ink2);border-radius:2px;display:grid;place-items:center;cursor:pointer}
+.todo input:checked{border-color:var(--red)}
+.todo input:checked::after{content:"";width:11px;height:6px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-48deg) translate(1px,-2px)}
+.todo input:checked+span{color:var(--ink3);text-decoration:line-through;text-decoration-color:var(--rule)}
+
+/* 写法依据：比例条列表 */
+.ev-intro{margin:0 0 8px;color:var(--ink2);font-size:15px}
+.meters{margin:0;padding:0;list-style:none}
+.meters li{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:baseline;padding:14px 0 15px;border-bottom:1px solid var(--rule2)}
+.meters li.x{display:none}
+.meters.all li.x{display:grid}
+.meters .nm{font-size:15.5px;line-height:1.55}
+.meters .fig{font-size:22px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.meters .fig small{font:400 12.5px/1 var(--sans);color:var(--ink3);margin-left:3px;letter-spacing:.04em}
+.meters .bar{grid-column:1/-1;height:8px;border-radius:999px;background:var(--red-wash);overflow:hidden}
+.meters .bar i{display:block;height:100%;border-radius:999px;background:var(--red)}
+.ev-more{margin-top:16px;font-size:13.5px;letter-spacing:.14em;color:var(--ink2);border:1px solid var(--rule);border-radius:999px;padding:6px 18px}
+.ev-more:hover{border-color:var(--ink2);color:var(--ink)}
+.quote{margin:34px 0 0;padding:22px 0 0;border-top:3px double var(--rule);display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:center}
+.quote .big{font-size:54px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.quote .big small{font-size:22px;color:var(--ink3)}
+.quote p{margin:0;font-size:15.5px;line-height:1.75;color:var(--ink2)}
+.quote p b{color:var(--ink);font-weight:600}
+.caveat{margin:22px 0 0;padding:12px 14px;border-left:2px solid var(--red);background:var(--red-faint);font-size:13.5px;line-height:1.75;color:var(--ink2)}
+
+/* 页脚 */
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:64px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.pn a{padding:22px 0;display:block;color:var(--ink3)}
+.pn a:last-child{text-align:right;border-left:1px solid var(--rule);padding-left:12px}
+.pn small{display:block;font-size:11.5px;letter-spacing:.24em}
+.pn b{font-size:21px;letter-spacing:.08em}
+.pn em{font-style:normal;font-size:12px;margin-left:6px}
+footer{padding:30px 0 60px;font-size:13px;color:var(--ink3);line-height:1.9}
+footer .motto{font-size:17px;color:var(--ink);letter-spacing:.1em;margin:0 0 6px}
+
+@media (min-width:720px){
+  .wrap{padding:0 40px}
+  .hero{padding:72px 0 44px}
+  .lead{font-size:18.5px}
+  .paper{font-size:15.5px;padding:0 34px 0 64px}
+  .paper::before{left:44px}
+  .ln.h::before{left:24px}
+  .card-top,.opts,.card-foot{padding-left:26px;padding-right:24px}
+  .steps{grid-template-columns:1fr 1fr;column-gap:44px}
+  .steps li:nth-last-child(2){border-bottom:0}
+  .ms{grid-template-columns:1fr 1fr;grid-template-areas:"b a" "n a";grid-template-rows:auto 1fr;gap:22px;align-items:start}
+  .sheet.before{grid-area:b}.sheet.after{grid-area:a}.nw{grid-area:n}
+  .sheet{padding:26px 26px 24px}
+  .meters li{grid-template-columns:minmax(0,1.15fr) minmax(120px,1fr) 92px;gap:18px;align-items:center}
+  .meters .bar{grid-column:auto;order:2}
+  .meters .fig{order:3;text-align:right}
+  .sec{padding-top:72px}
+  .sec-h h2{font-size:28px}
+}
+@media (min-width:1100px){
+  .grid{grid-template-columns:190px minmax(0,1fr);gap:64px}
+  .rail{display:block;padding-top:84px}
+  .rail-in{position:sticky;top:34px}
+  .rail h4{margin:0 0 16px;font:400 11.5px/1 var(--sans);letter-spacing:.34em;color:var(--ink3)}
+  .rail ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule)}
+  .rail li{display:flex;align-items:baseline;gap:12px;padding:7px 0 7px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink3);font-size:15px}
+  .rail li span{font:400 11.5px/1 var(--sans);letter-spacing:.08em;font-variant-numeric:tabular-nums}
+  .rail li.on{border-left-color:var(--red);color:var(--ink)}
+  .rail li.on span{color:var(--red-ink)}
+  .rail li a{display:contents}
+  .rail li:has(a):hover{color:var(--red-ink)}
+  .rail p{margin:22px 0 0;font-size:12px;color:var(--ink3);line-height:1.8}
+  .hero .no{right:0}
+}
+@media (max-width:520px){
+  .top nav a{display:none}
+  .card-top h2{width:100%;margin-right:0}
+  .seg button{padding:5px 12px}
+  .copy{flex:1;justify-content:center}
+  .hint{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.stamp.on{opacity:1}}
+@media print{body::before,.top nav,.more,.card-foot,.rail{display:none}.paper[data-collapsed="true"]{max-height:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="#" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册</small></span>
+  </a>
+  <nav>
+    <a href="#">全部章节</a>
+    <a href="#evidence">依据</a>
+    <a href="#">GitHub</a>
+    <button class="theme" id="theme" aria-label="切换深色或浅色">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div class="grid">
+<aside class="rail" aria-label="章节">
+  <div class="rail-in">
+    <h4>目录</h4>
+    <ol>
+      <li class="s6"><span>01</span>标题</li>
+      <li class="s6"><span>02</span>摘要</li>
+      <li class="s6 on" aria-current="page"><span>03</span>引言</li>
+      <li class="s6"><span>04</span>相关工作</li>
+      <li class="s6"><span>05</span>方法</li>
+      <li class="s6"><span>06</span>实验</li>
+      <li class="s6"><span>07</span>结论</li>
+      <li class="s6"><a href="figures.html"><span>08</span>图表</a></li>
+      <li class="s6"><span>09</span>参考文献</li>
+      <li class="s6"><span>10</span>投稿与回复</li>
+    </ol>
+    <p>其余章节筹备中</p>
+  </div>
+</aside>
+
+<main>
+<section class="hero">
+  <div class="no s9" aria-hidden="true">03</div>
+  <div class="kicker">第三章 · INTRODUCTION</div>
+  <h1 class="s9">引言</h1>
+  <p class="lead">把提示词连同你的材料一起交给智能体。它<strong>先读材料</strong>，缺关键信息<strong>才问你</strong>，然后改好或写好引言。</p>
+  <div class="meta"><span>依据 37 篇高引论文</span><span>9 份公开评审</span><span>草稿 v0.3</span></div>
+</section>
+
+<section class="card" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="full" aria-pressed="true">完整版</button>
+      <button data-mode="short" aria-pressed="false">一句话版</button>
+    </div>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
+  <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">读材料</h3><p>从你给的东西里认出研究问题、现有工作的不足、本文的贡献和关键结果。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>关键信息找不到才问，最多三个问题。材料齐全就不问。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">照高引论文的写法来写</h3><p>缺口写具体，尽早说出本文做了什么，贡献逐条对上不足。</p></li>
+    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>告诉你改了什么，哪些地方需要你补充或确认。</p></li>
+  </ol>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p lang="en"><del>With the rapid development of robotics, SLAM has attracted increasing attention and has been widely used in many </del><span class="nb"><del>fields.</del><span class="mk">1</span></span> LiDAR-inertial odometry is one of the most important techniques. However, <del>existing methods still face many challenges in complex environments, and their accuracy and robustness need to be </del><span class="nb"><del>improved.</del><span class="mk">2</span></span> To solve these problems, we propose <del>a novel robust LiDAR-inertial odometry </del><span class="nb"><del>framework.</del><span class="mk">4</span></span> Extensive experiments show that our method <del>achieves state-of-the-art </del><span class="nb"><del>performance.</del><span class="mk">5</span></span></p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p lang="en"><ins>Inspection robots in tunnels and long corridors must localize without GNSS, in places where the walls look the same along the direction of </ins><span class="nb"><ins>travel.</ins><span class="mk">1</span></span> LiDAR-inertial odometry is the usual choice, yet scan matching constrains motion only through surface normals. <ins>In a straight tunnel almost no normals point along the axis, so the estimate slides forward or backward while the optimizer still reports </ins><span class="nb"><ins>convergence.</ins><span class="mk">2</span></span> <ins>Degeneracy-aware methods</ins> <span class="nb"><span class="slot">[引用]</span><span class="mk">6</span></span> <ins>detect this case and stop updating the affected direction. This prevents wrong corrections, but it hands that direction to the IMU alone, and the position error then grows quadratically with </ins><span class="nb"><ins>time.</ins><span class="mk">3</span></span></p>
+      <p lang="en">We keep the tunnel axis observable instead of giving it up. <ins>Our key observation is that reflectance intensity varies along the axis even when geometry does </ins><span class="nb"><ins>not</ins><span class="mk">4</span></span>: joints, markings and stains leave a texture that scan matching ignores. We add an intensity residual that is activated only in the directions flagged as degenerate, so behaviour in ordinary scenes is unchanged. In three tunnels totalling 4.2 km, <ins>drift along the axis falls from 1.9% to 0.3% of the distance </ins><span class="nb"><ins>travelled.</ins><span class="mk">5</span></span></p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span><s>空泛的开头</s>　<b>换成具体的场景</b></span></li>
+    <li><span class="mk">2</span><span><s>面临许多挑战</s>　<b>写出在什么条件下、出什么问题、为什么</b></span></li>
+    <li><span class="mk">3</span><span>原稿没有　<b>点名最接近的做法，先肯定再讲代价</b></span></li>
+    <li><span class="mk">4</span><span><s>新颖的鲁棒框架</s>　<b>换成一句核心观察，设计后面跟着理由</b></span></li>
+    <li><span class="mk">5</span><span><s>最先进的性能</s>　<b>换成一个带条件的数字</b></span></li>
+    <li><span class="mk">6</span><span>文献位置用占位符　<b>不编造参考文献</b></span></li>
+  </ol>
+  <p class="cap">示例为说明而虚构，方法和数字都不是真实结果。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>每个数字、数据集名称和参考文献，都确实来自你自己。</span></label></li>
+    <li><label><input type="checkbox"><span>所有【待补】和【引用】都已填上或删掉。</span></label></li>
+    <li><label><input type="checkbox"><span>它“推断”出来的内容，与你的实际工作相符。</span></label></li>
+  </ul>
+</section>
+
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>37 篇高引论文</em></div>
+  <p class="ev-intro">提示词里的每条规则，都对应高引论文里的一个统计。</p>
+  <ul class="meters" id="meters">
+    <li><span class="nm">缺口写具体：哪类方法、什么条件、出什么问题</span><span class="fig s9" aria-label="37 篇里 33 篇">33<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:89.2%"></i></span></li>
+    <li><span class="nm">先讲缺口，再讲本文</span><span class="fig s9" aria-label="36 篇里 34 篇">34<small>/ 36 篇</small></span><span class="bar" aria-hidden="true"><i style="width:94.4%"></i></span></li>
+    <li><span class="nm">贡献明确写出，最常见是 3 条</span><span class="fig s9" aria-label="37 篇里 34 篇">34<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:91.9%"></i></span></li>
+    <li><span class="nm">每条贡献对上前面的一处不足</span><span class="fig s9" aria-label="37 篇里 29 篇">29<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:78.4%"></i></span></li>
+    <li class="x"><span class="nm">点名最接近的工作，说清差别</span><span class="fig s9" aria-label="37 篇里 27 篇">27<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:73%"></i></span></li>
+    <li class="x"><span class="nm">引言过半之前说出本文做了什么</span><span class="fig s9" aria-label="37 篇里 23 篇">23<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:62.2%"></i></span></li>
+    <li class="x"><span class="nm">写了“本文其余部分安排如下”</span><span class="fig s9" aria-label="37 篇里 4 篇">4<small>/ 37 篇</small></span><span class="bar" aria-hidden="true"><i style="width:10.8%"></i></span></li>
+  </ul>
+  <button class="ev-more" id="ev-more">查看全部 7 条</button>
+  <div class="quote">
+    <div class="big s9">12<small> / 27</small></div>
+    <p>公开评审里，审稿人针对引言的 27 条批评中，有 12 条是<b>“贡献不清”</b>或<b>“与现有工作的区别不清”</b>。</p>
+  </div>
+  <p class="caveat">样本来自机器人与智能系统方向，2022 到 2025 年发表。这些数字说明高引论文通常这样写，不代表这样写就会被录用。篇幅参考：会议和领域期刊的引言约 750 词，综合类期刊约 1000 词。</p>
+</section>
+
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="#"><small>上一章</small><b class="s6">摘要</b><em>筹备中</em></a>
+  <a href="#"><small>下一章</small><b class="s6">相关工作</b><em>筹备中</em></a>
+</nav>
+<footer>
+  <p class="motto s6">帮你把稿子改好，不替你写。</p>
+  落笔是开源的论文提示词手册。规则来自对公开论文和评审的归纳，原文与原图不在本站分发。<br>
+  标题字体为思源宋体（SIL OFL 1.1）的裁剪版。
+</footer>
+</main>
+</div>
+</div>
+
+<script type="text/plain" id="p-full">{{PROMPT_FULL}}</script>
+<script type="text/plain" id="p-short">{{PROMPT_SHORT}}</script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var raw={full:$('p-full').textContent.replace(/^\n+|\s+$/g,''),short:$('p-short').textContent.replace(/^\n+|\s+$/g,'')};
+  var st={mode:'full',venue:null,ref:false};
+  var paper=$('paper'),more=$('more'),hint=$('hint'),stamp=$('stamp');
+  var HINT=hint.textContent;
+  var V_FULL=/【期刊或会议的名称[^】]*】/, V_SHORT=/投稿去向：【名称】/, REF=/参考论文：【[^】]*】\n/;
+  var FILL='\u0001',END='\u0002';
+
+  function build(mark){
+    var t=raw[st.mode];
+    var v=st.venue?(mark?FILL+st.venue+END:st.venue):null;
+    if(st.mode==='full'){
+      if(v)t=t.replace(V_FULL,v);
+      t=t.replace(REF,st.ref?'参考论文：【粘贴一两篇目标期刊上你想模仿的论文的引言】\n':'');
+    }else if(v){t=t.replace(V_SHORT,'投稿去向：'+v);}
+    return t;
+  }
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function render(){
+    var lines=build(true).split('\n'),html='';
+    for(var i=0;i<lines.length;i++){
+      var l=lines[i],c='ln';
+      if(/^第.步：/.test(l))c+=' h';
+      else if(/^(结构|表达|底线|我的材料)$/.test(l))c+=' sub';
+      else if(/^\s+-\s/.test(l))c+=' i2';
+      else if(/^\d+\.\s/.test(l))c+=' i1';
+      var h=esc(l).replace(/【[^】]*】/g,function(m){return /^【(待补|引用)/.test(m)?m:'<span class="slot">'+m+'</span>'})
+        .replace(new RegExp(FILL+'([^'+END+']*)'+END,'g'),'<span class="filled">$1</span>');
+      html+='<div class="'+c+'">'+(h||'&nbsp;')+'</div>';
+    }
+    paper.innerHTML=html;
+    var isShort=st.mode==='short';
+    if(isShort){paper.setAttribute('data-collapsed','false');more.style.display='none';}
+    else{more.style.display='';paper.setAttribute('data-collapsed',String(!st.open));$('toggle').textContent=st.open?'收起':'展开全文';more.classList.toggle('open',!!st.open);}
+    $('ref-wrap').style.display=isShort?'none':'';
+  }
+  function press(group,attr,val){
+    [].forEach.call(document.querySelectorAll('['+attr+']'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val))});
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    if(b.dataset.mode){st.mode=b.dataset.mode;press(0,'data-mode',st.mode);render();}
+    else if(b.dataset.venue){st.venue=st.venue===b.dataset.venue?null:b.dataset.venue;press(0,'data-venue',st.venue);render();}
+    else if(b.id==='toggle'){st.open=!st.open;render();if(!st.open)paper.scrollIntoView({block:'start'});}
+    else if(b.id==='ev-more'){var m=$('meters');m.classList.toggle('all');b.textContent=m.classList.contains('all')?'收起':'查看全部 7 条';}
+    else if(b.id==='copy'){copy();}
+    else if(b.id==='theme'){
+      var r=document.documentElement,dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+      r.setAttribute('data-theme',dark?'light':'dark');try{localStorage.setItem('luobi-theme',dark?'light':'dark')}catch(_){}
+    }
+  });
+  $('ref').addEventListener('change',function(){st.ref=this.checked;render();});
+
+  function done(ok){
+    if(ok){stamp.classList.remove('on');void stamp.offsetWidth;stamp.classList.add('on');hint.textContent='已复制。粘贴到你的智能体，把红色虚线处换成你的材料。';}
+    else{
+      st.open=true;render();
+      var r=document.createRange();r.selectNodeContents(paper);var s=getSelection();s.removeAllRanges();s.addRange(r);
+      hint.textContent='这个浏览器不允许自动复制。全文已选中，请长按或按 Ctrl+C 复制。';
+    }
+    clearTimeout(done.t);done.t=setTimeout(function(){hint.textContent=HINT},6000);
+  }
+  function legacy(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+    ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,text.length);
+    var ok=false;try{ok=document.execCommand('copy')}catch(_){}
+    document.body.removeChild(ta);return ok;
+  }
+  function copy(){
+    var text=build(false);
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(legacy(text))});}
+    else done(legacy(text));
+  }
+
+  try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}
+  var q=location.hash;                      /* 仅用于截图预览：#dark #open #short #venue */
+  if(/dark/.test(q))document.documentElement.setAttribute('data-theme','dark');
+  if(/open/.test(q))st.open=true;
+  if(/short/.test(q)){st.mode='short';press(0,'data-mode','short');}
+  if(/venue/.test(q)){st.venue='领域期刊';press(0,'data-venue','领域期刊');}
+  if(/all/.test(q))$('meters').classList.add('all');
+  render();
+})();
+</script>
+</body>
+</html>

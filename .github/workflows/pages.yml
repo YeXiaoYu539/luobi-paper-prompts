@@ -1,0 +1,32 @@
+# 推送到 main 后，把 prototype/ 里的网站文件发布到 GitHub Pages（不含 src/ 和 screenshots/）
+name: 发布网站
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 整理网站文件
+        run: |
+          mkdir _site
+          cp prototype/*.html _site/
+          cp -r prototype/assets prototype/img prototype/fonts _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
