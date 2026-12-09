@@ -1,9 +1,83 @@
-# 落笔 · 论文提示词手册（试点阶段）
+<h1 align="center">落笔 · 论文提示词手册</h1>
+
+<p align="center"><b>照着顶刊，写论文、画图。</b></p>
+
+<p align="center">
+  <a href="https://yexiaoyu539.github.io/luobi-paper-prompts/"><b>打开网站 →</b></a>
+  &nbsp;·&nbsp; 测试版 &nbsp;·&nbsp; 内容 CC BY 4.0 &nbsp;·&nbsp; 代码 MIT
+</p>
+
+<p align="center">
+  <a href="https://yexiaoyu539.github.io/luobi-paper-prompts/"><img src="docs/images/home.jpg" width="900" alt="落笔首页：左边是标语和入口，右边是顶刊原图墙"></a>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center"><b>44</b> 篇<br><sub>高引论文</sub></td>
+    <td align="center"><b>14</b> 个<br><sub>工科方向</sub></td>
+    <td align="center"><b>9.8</b> 万<br><sub>合计被引</sub></td>
+    <td align="center"><b>324</b> 条<br><sub>公开评审意见</sub></td>
+    <td align="center"><b>16</b> 张<br><sub>顶刊原图</sub></td>
+  </tr>
+</table>
+
+摘要、引言、相关工作、方法、实验、结论，每章一个复制即用的提示词。提示词里的每条规则，都来自对 Nature、Science、IEEE 等期刊和顶会高引论文的逐篇统计，以及公开评审里审稿人最常提的意见。把提示词连同你的材料交给 ChatGPT、Claude、DeepSeek 等智能体，它先读材料，缺什么再问你，然后帮你改好或写好这一章。
+
+## 一个提示词，改好一章
+
+选好投稿去向（会议、领域期刊、综合类期刊），点“复制提示词”，把红色虚线处换成你自己的内容即可。
+
+<p align="center"><img src="docs/images/prompt.jpg" width="820" alt="引言页：提示词卡片，可切换完整版和一句话版，选择投稿去向"></p>
+
+## 落笔前后
+
+每章都有一段中文改写示例：左边是常见写法，右边是按提示词改过的，逐处标出改了什么、为什么改。
+
+<p align="center"><img src="docs/images/before-after.jpg" width="820" alt="落笔前后对比：空泛的开头换成具体场景，模糊的缺口写成具体条件"></p>
+
+## 每条规则都有出处
+
+“44 篇里 41 篇明确写出贡献”这样的比例条，点开就能看到是哪些论文做到的；每章还挑了几篇不同方向的高引论文，讲它们这一章是怎么写的。
+
+<p align="center"><img src="docs/images/evidence.jpg" width="820" alt="高引论文这样写（Active RIS、DeepSeek-R1、Segment Anything）和写法依据比例条"></p>
+
+## 照着顶刊画图
+
+图表页收了 16 张顶刊原图，分示意图、数据图、组合图。点开任意一张，可以把**原图、提示词和配色**一起复制给能生成图片的智能体，用你自己的数据画出同样风格的图。
+
+<p align="center"><img src="docs/images/figures.jpg" width="820" alt="图表页：16 张顶刊原图的图片墙，每张附配色"></p>
+
+## 论文库
+
+规则从哪些论文里来，一篇篇列出：出处、被引、一句话介绍、各章可学之处，附出版方页面和公开评审文件的链接。可以按方向、发表类型、是否有公开评审筛选。
+
+<p align="center"><img src="docs/images/papers.jpg" width="820" alt="论文库：44 篇论文的统计、期刊分布、筛选和论文卡片"></p>
+
+## 两个领域，手机也好用
+
+**工科通用**（默认，44 篇，覆盖机械、电气、电子、通信、人工智能、计算机视觉、控制与机器人、土木与交通、航空航天、生物医学工程、能源、材料、化工、环境 14 个方向）和**机器人与计算机视觉**（37 篇），页眉一键切换，停在同一章。医学、数学等领域筹备中。手机上照样能看、能复制；支持深色模式。
+
+<p align="center"><img src="docs/images/mobile.jpg" width="820" alt="手机版：首页、引言页和图表页"></p>
+
+<p align="center"><img src="docs/images/dark.jpg" width="820" alt="深色模式下的方法页"></p>
+
+## 怎么用
+
+1. 打开[网站](https://yexiaoyu539.github.io/luobi-paper-prompts/)，在页眉选领域，进入要写的那一章。
+2. 选投稿去向，点“复制提示词”。
+3. 连同你的草稿、笔记、数据一起发给你常用的智能体，按它的追问补充信息。
+4. 用页面上的“用完后自己核对”清单检查一遍。
+
+> 截图里的论文原图来自 CC BY 4.0 许可的论文，版权归原作者，出处见网站图表页。
+
+---
+
+# 开发者说明
 
 目标：做一个按论文章节组织的"提示词手册"网站，帮助科研新手用自己的智能体把论文写好、把图画好。
 当前阶段：已从 37 篇高引论文和 9 份公开评审中提炼出摘要、引言、相关工作、方法、实验、结论六个部分的写作规律，每部分起草了一个提示词，并做了图表页（第一批 16 张图样）和论文库。网站有两个领域：**工科通用**（默认，44 篇高引论文，覆盖 14 个工科方向，11 份公开评审）和**机器人与计算机视觉**（37 篇，9 份公开评审）。每个领域有首页、六个写作章节页和论文库，图表页两个领域共用；页眉的领域菜单可以切换，切换时停在同一章。下一步是用真实稿件测试。
 
-## 网站
+### 网站
 
 网站发布在 GitHub Pages：推送到 `main` 分支后，`.github/workflows/pages.yml` 会把 `prototype/` 里的页面、样式、图片和字体发布出去（不含 `prototype/src/` 和截图）。本地预览直接双击 `prototype/index.html`。
 
@@ -11,11 +85,11 @@
 
 工科通用的论文原文没有放进 `corpus/`（共约 190 MB），需要时用 `tools/eng/build_corpus_general.py` 重新下载；其中 4 篇 Elsevier 论文出版方拒绝自动下载，已换成同领域的其他论文，部分论文只拿到预印本或作者稿，`data/eng/samples.csv` 里写明了版本。
 
-## 许可
+### 许可
 
 代码以 MIT 发布（`LICENSE`），其余内容以 CC BY 4.0 发布；图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者；字体按 SIL OFL 1.1。详见 `LICENSE-CONTENT.md`。
 
-## 目录
+### 目录
 
 | 路径 | 内容 | 能否公开 |
 |---|---|---|
@@ -45,6 +119,7 @@
 | `content/figures/` | 图表页内容：第一批 16 张图的风格要点、配色、提示词（`figures_spec.py` → `build_prompts.py` → `figures.json`、`图样提示词.md`）和图片 `img/` | 可以（图片仅限 CC BY 论文，需署名） |
 | `figures/初筛候选/` | 从 17 篇 CC 许可论文抽出的 58 张候选图的筛选页 | 仅本地 |
 | `prototype/screenshots/` | 样张的电脑版和手机版截图（旧版截图在 `_archive/`） | 可以 |
+| `docs/images/` | 本说明里的网站截图（截图中的论文原图按原论文的 CC BY 4.0 许可使用） | 可以 |
 | `prototype/assets/`、`prototype/img/`、`prototype/fonts/` | 样式和脚本、图片、裁剪后的标题字体，由生成脚本输出 | 可以 |
 | `prototype/src/`、`tools/build_site.py` | 样张的源文件（`shell.html` 页眉页脚、`section.html` 章节页、`figures.html` 图表页、`site.css` 和各页脚本）和生成脚本（生成九页、裁剪标题字体）。旧模板在 `prototype/src/_archive/`，旧生成脚本在 `tools/_archive/` | 可以 |
 | `tools/extract_figures.py`、`tools/palette.py`、`tools/contact.py` | 从论文 PDF 裁出图片、提取配色、拼缩略总览 | 可以 |
@@ -56,7 +131,7 @@
 
 `corpus/` 已写入 `.gitignore`。对外发布的是统计规律、自己写的例子，以及 CC BY 许可论文里的原图（注明作者、出处和许可，标明"从原文裁切"）。不发布原文、非 CC BY 论文的图和评审文件。
 
-## 重新生成
+### 重新生成
 
 ```
 python tools/build_corpus.py .      # 核实元数据并下载，只用标准库

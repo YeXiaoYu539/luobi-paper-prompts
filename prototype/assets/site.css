@@ -596,7 +596,7 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 .theme.dy{color:var(--ink2)}
 .theme.dy:hover{color:#fff;background:#161823;border-color:#161823}
 .theme.dy svg{width:16px;height:16px}
-@media (max-width:520px){.theme.dy{margin-left:-6px}}
+@media (max-width:520px){.top{column-gap:8px}.theme.dy{margin-left:0}.field summary{padding:6px 10px 6px 12px;gap:6px}}
 .foot .soc{padding:6px 14px 6px 11px;font-size:12.5px;background:#161823;color:#fff}
 .foot .soc svg{color:#25F4EE;filter:drop-shadow(1px 1px 0 #FE2C55)}
 .foot .soc:hover{background:var(--red)}
