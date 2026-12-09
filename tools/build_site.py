@@ -86,7 +86,7 @@ def social_top():
 def footer():
     return """<footer class="foot">
   <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs">%s</span></div>
-  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv"></b> 次</span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
 </footer>""" % socials()
 
 
@@ -197,7 +197,7 @@ def build_section(md, ch, tpl, D, figs):
     hero = ('<section class="hero">\n  <div class="no s9" aria-hidden="true">%s</div>\n  <div class="kicker">写作 · 第%s章 · %s</div>\n'
             '  <h1 class="s9">%s</h1>\n  <p class="lead">%s</p>\n  %s\n  <div class="meta">%s</div>\n</section>') % (
         no, cn, en, nm, inline(P["lead"]), proof(P, D["summary"], D["papers"]),
-        "".join("<span>%s</span>" % E(x) for x in draft + ["未经真实稿件测试"]) + '<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv"></b> 次</span>')
+        "".join("<span>%s</span>" % E(x) for x in draft + ["未经真实稿件测试"]) + '<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span>')
     steps = re.findall(r"^\d+\.\s+\*\*(.+?)\*\*：(.+)$", section(md, "它会做什么"), re.M)
     st = '<ol class="steps">\n' + "".join('    <li><span class="n s9">%s</span><h3 class="s6">%s</h3><p>%s</p></li>\n' % (
         CN_NUM[i], E(h), inline(p)) for i, (h, p) in enumerate(steps)) + "  </ol>"
@@ -300,6 +300,7 @@ def build_home(D, figs, metas):
   <div>
     <div class="kicker">%s · %d 篇高引论文</div>
     <h1 class="s9"><span>照着顶刊，</span><br><span>写论文、<em>画图</em>。</span></h1>
+    <p class="verse s6"><span>临顶刊之帖，</span><span><b class="v-seal s9">落笔</b>如有神</span></p>
     <p class="lead">六章写作提示词，每条规则都来自高引论文的统计；%d 张顶刊原图，连同提示词和配色一起复制给你的智能体。</p>
     <div class="cta"><a class="btn pri s6" href="abstract.html">开始写作 →</a><a class="btn s6" href="figures.html">看图表</a></div>
   </div>

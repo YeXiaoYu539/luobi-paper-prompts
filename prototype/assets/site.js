@@ -11,4 +11,9 @@
   var h=location.hostname;
   if(/\.github\.io$/.test(h)){var u=h.split('.')[0],r=location.pathname.split('/')[1];
     var a=document.getElementById('gh-link');if(a&&r){a.href='https://github.com/'+u+'/'+r;a.parentNode.hidden=false;}}
+  /* 浏览量：不蒜子常要几秒才返回，先显示占位，取到数字后由它填入；本地打开或 20 秒仍无数字就隐藏 */
+  ['site','page'].forEach(function(k){var c=document.getElementById('busuanzi_container_'+k+'_pv');if(!c)return;
+    if(location.protocol==='file:')return;
+    c.style.display='inline';
+    setTimeout(function(){var v=document.getElementById('busuanzi_value_'+k+'_pv');if(v&&!/\d/.test(v.textContent))c.style.display='none';},20000);});
 })();
