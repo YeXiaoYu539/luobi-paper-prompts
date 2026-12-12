@@ -59,7 +59,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-29875-4/MediaObjects/41467_2022_29875_MOESM2_ESM.pdf",
    "review_items": 15,
-   "figs": 1,
+   "figs": 2,
    "learn": [
     [
      "引言",
@@ -122,7 +122,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 3,
+   "figs": 1,
    "learn": [
     [
      "引言",
@@ -256,7 +256,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-29939-5/MediaObjects/41467_2022_29939_MOESM2_ESM.pdf",
    "review_items": 17,
-   "figs": 3,
+   "figs": 1,
    "learn": [
     [
      "引言",
@@ -323,7 +323,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 2,
+   "figs": 1,
    "learn": [
     [
      "引言",
@@ -504,7 +504,7 @@
    "review": null,
    "review_items": 0,
    "cites": 426,
-   "figs": 0
+   "figs": 1
   },
   {
    "id": "MT02",
@@ -574,7 +574,7 @@
    "review": null,
    "review_items": 0,
    "cites": 294,
-   "figs": 0
+   "figs": 3
   },
   {
    "id": "MT03",
@@ -772,7 +772,7 @@
    "review": null,
    "review_items": 0,
    "cites": 466,
-   "figs": 0
+   "figs": 1
   },
   {
    "id": "MT06",
@@ -970,7 +970,7 @@
    "review": null,
    "review_items": 0,
    "cites": 221,
-   "figs": 1
+   "figs": 2
   },
   {
    "id": "BT01",
@@ -1244,7 +1244,7 @@
    "review": null,
    "review_items": 0,
    "cites": 351,
-   "figs": 1
+   "figs": 2
   },
   {
    "id": "BT05",
@@ -1378,7 +1378,7 @@
    "review": null,
    "review_items": 0,
    "cites": 352,
-   "figs": 1
+   "figs": 2
   },
   {
    "id": "BT07",
@@ -1646,7 +1646,7 @@
    "review": null,
    "review_items": 0,
    "cites": 681,
-   "figs": 1
+   "figs": 2
   },
   {
    "id": "EC03",
@@ -1780,7 +1780,7 @@
    "review": null,
    "review_items": 0,
    "cites": 809,
-   "figs": 1
+   "figs": 0
   },
   {
    "id": "EC05",
@@ -1908,7 +1908,7 @@
    "review": null,
    "review_items": 0,
    "cites": 602,
-   "figs": 0
+   "figs": 1
   },
   {
    "id": "EC07",
@@ -1978,7 +1978,7 @@
    "review": null,
    "review_items": 0,
    "cites": 883,
-   "figs": 0
+   "figs": 1
   },
   {
    "id": "EC08",
@@ -2042,7 +2042,7 @@
    "review": null,
    "review_items": 0,
    "cites": 542,
-   "figs": 1
+   "figs": 2
   }
  ],
  "rules": {

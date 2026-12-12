@@ -128,7 +128,8 @@ def load_figures(root):
     folder = Path(root) / "content" / "figures"
     tags = read(folder / "tags.json")
     figures = read(folder / "figures.json") + read(folder / "energy.json")
-    figures.extend(read(folder / "library.json"))
+    for collection in ("engineering.json", "robot.json", "library.json"):
+        figures.extend(read(folder / collection))
     if len(set(f["id"] for f in figures)) != len(figures):
         raise ValueError("图样编号重复")
     for figure in figures:

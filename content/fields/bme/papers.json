@@ -122,7 +122,7 @@
           "hint": "分开写原场景内的结果和换环境后的表现，将外部观察到的关联保留为有条件的判断。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -170,7 +170,7 @@
           "hint": "分清样本数量与观测次数，说明结果对应哪个子集，并让不同对象的指标逐一对应。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -307,7 +307,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -348,7 +348,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -396,7 +396,7 @@
           "hint": "用同一项前人工作的多项指标交代进展，再从仍需兼顾的性能引出新的设计变量。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -437,7 +437,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -478,7 +478,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -519,7 +519,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -663,7 +663,7 @@
           "hint": "从原有现象发生的条件写起，点出这次观察有何不同，再用器件表现说明它能做什么。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -711,7 +711,7 @@
           "hint": "不同指标若来自不同测试，分别写清控制条件和观测时长，避免读者把结果归到同一次实验。"
         }
       },
-      "figs": 1,
+      "figs": 3,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -752,7 +752,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -800,7 +800,7 @@
           "hint": "从不同输入各自引起的变化写到可测信号，再说明依据什么特征区分容易混淆的状态。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -841,7 +841,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -930,7 +930,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -971,7 +971,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1067,7 +1067,7 @@
           "hint": "对照系统中发展速度不同的两个环节，说明压力如何从一端转移到另一端，再引出设计方向。"
         }
       },
-      "figs": 1,
+      "figs": 0,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1204,7 +1204,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1252,7 +1252,7 @@
           "hint": "若总体指标难以反映实际使用过程，补充描述过程的指标，并借具体对照解释它捕捉到了什么。"
         }
       },
-      "figs": 1,
+      "figs": 3,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1293,7 +1293,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""

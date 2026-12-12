@@ -13,7 +13,8 @@
   const allTypes = [...new Set(figures.map(figure => figure.大类))];
   const names = new Map(figures.map(figure => [
     figure.id,
-    [figure.名称, figure.大类, figure.direction, figure.tone, ...figure.tasks,
+    [figure.名称, figure.大类, figure.direction, figure.tone, ...figure.tasks, ...figure.fields,
+      ...figure.配色.map(color => color.hex),
       ...figure.风格要点, figure.出处.标题, figure.出处.发表处, figure.出处.第一作者].join(' ').toLowerCase()
   ]));
   let scope = featuredCount ? 'featured' : 'all';
@@ -172,13 +173,26 @@
 
   picker.addEventListener('toggle', () => {
     if (!picker.open) return;
-    const choices = ['original', 'auto', ...figures.filter(figure => figure !== selected).map(figure => figure.id)];
+    $('pal-query').value = '';
+    renderChoices();
+  });
+
+  function renderChoices() {
+    const words = $('pal-query').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const matching = figures.filter(figure => words.every(word => names.get(figure.id).includes(word)));
+    const choices = words.length ? [] : ['original','auto'];
+    for (const figure of matching) {
+      if (figure !== selected) choices.push(figure.id);
+      else if (words.length) choices.push('original');
+    }
+    $('pal-count').textContent = matching.length ? matching.length + ' 组' : '未找到配色';
     $('pal-list').innerHTML = choices.map(value =>
       '<button data-pal="' + esc(value) + '" aria-pressed="' + (value === palette) + '">' +
       optionLabel(value) + '</button>'
     ).join('');
     $('pal-list').scrollTop = 0;
-  });
+  }
+  $('pal-query').addEventListener('input', renderChoices);
 
   function cite(figure) {
     const source = figure.出处;
@@ -191,7 +205,8 @@
       : esc(source.协议 || '');
     return [esc(source.第一作者 || ''), paper, esc(source.发表处 || ''), esc(source.年份 || '')]
       .filter(Boolean).join('，') + '<br>' +
-      [license, esc(figure.credit || '')].filter(Boolean).join(' · ');
+      [license, esc(figure.credit || ''), figure.sourceUrl ?
+        '<a href="' + esc(figure.sourceUrl) + '" target="_blank" rel="noopener">查看原图 ↗</a>' : ''].filter(Boolean).join(' · ');
   }
 
   function zoom(expanded) {

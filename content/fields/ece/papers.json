@@ -74,7 +74,7 @@
           "hint": "如果不同任务使用不同的评价指标，可以把每项任务与它的指标和结果写在一起。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -122,7 +122,7 @@
           "hint": "可以分别报告样本的典型水平和最佳表现。若与文献有差距，再核对测试条件是否可比。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -170,7 +170,7 @@
           "hint": "可以从前人改善某项性能的有效做法写起，再解释它为什么会给另一项目标带来困难。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -211,7 +211,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -437,7 +437,7 @@
           "hint": "可以顺着信息或材料的流向，说明上一环节提供什么、下一环节需要什么，两者之间还缺什么。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -526,7 +526,7 @@
           "hint": "比较实测结果和推算结果时，可以交代两者对应的任务，以及估算所依据的条件。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -615,7 +615,7 @@
           "hint": "可以先说明新平台带来了什么能力，再从现有做法尚未利用的部分提出一个可以验证的问题。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -711,7 +711,7 @@
           "hint": "可以把两类工作的长处和未解决的问题放在一起，让读者看出它们为什么值得结合。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -720,7 +720,7 @@
       "doi": "10.1038/s41586-025-08820-7",
       "pmcid": "PMC12095036",
       "title": "A manufacturable platform for photonic quantum computing",
-      "author": "PsiQuantum teamAlexanderKoen1http://orcid.org/0000-0002-6239-5955BenyaminiAvishai1BlackDylan1BonneauDamien1BurgosStanley1http://orcid.org/0000-0002-0950-1982BurridgeBen12CableHugo1CampbellGeoff1CatalanoGabriel1CeballosAlejandro1ChangChia-Ming1ChoudhurySourav Sen1ChungC. J.1DaneshFariba1DauerTom1DavisMichael1DudleyEric1Er-XuanPing1FargasJosep1FarsiAlessandro1FenrichColleen1FrazerJonathan12http://orcid.org/0000-0001-6543-5572FukamiMasaya1GanesanYogeeswaran1GibsonGary1Gimeno-SegoviaMercedes1GoeldiSebastian1http://orcid.org/0000-0001-8605-0161GoleyPatrick1HaislmaierRyan1http://orcid.org/0000-0002-0527-3855HalimiSami1HansenPaul1HardySam1HorngJason1HouseMatthew1HuHong1JadidiMehdi1JainVijay1JohanssonHenrik1JonesThomas12KamineniVimal1KelezNicholas1KoustubanRavi1KovallGeorge1KrogenPeter1KumarNikhil1LiangYong1LiCausiNicholas1LlewellynDan12LokovicKimberly1LoveladyMichael1ManfrinatoVitor Riseti1MelnichukAnn1MendozaGabriel1MooresBrad1MukherjeeShaunak1MunnsJoseph1MusalemFrancois-Xavier1NajafiFaraz1O’BrienJeremy L.1OrtmannJ. Elliott1PaiSunil1ParkBryan1PengHsuan-Tung1http://orcid.org/0000-0002-1752-4762PenthornNicholas1PetersonBrennan1PetersonGabriel1PoushMatt1PrydeGeoff J.1RamprasadTarun12RayGareth12RodriguezAngelita Viejo1RoxworthyBrian1RudolphTerry1SaundersDylan J.1ShadboltPete1ShahDeesha1Bahgat ShehataAndrea1http://orcid.org/0000-0001-8435-4479ShinHyungki1SinskyJeffrey1SmithJake1SohnBen1SohnYoung-Ik1SonGyeongho1SouzaMario C. M. M.1SparrowChris1StaffaroniMatteo1http://orcid.org/0000-0002-9735-5363StavrakasCamille1SukumaranVijay1TamboriniDavide1http://orcid.org/0000-0002-2865-9558ThompsonMark G.mark@psiquantum.com12TranKhanh1TriplettMark1TungMaryann1VeitiaAndrzej1VertAlexey1VidrighinMihai D.12VorobeichikIlya1WeigelPeter1WingertMatthew1http://orcid.org/0000-0002-7089-720XWoodingJamie1ZhouXinran1",
+      "author": "PsiQuantum team",
       "venue": "Nature",
       "year": 2025,
       "cites": 534,
@@ -752,7 +752,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -800,7 +800,7 @@
           "hint": "如果设备有多种配置，可以在展示具体结果时补上本次使用的配置和对应的测量范围。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -841,7 +841,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -889,7 +889,7 @@
           "hint": "可以按需要改善的性能分别提出后续方向，并说明每种调整可能改变哪个环节。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -930,7 +930,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -978,7 +978,7 @@
           "hint": "若同一性能有多种计算口径，可以先写清推算依据，再用同一指标比较不同场景。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1026,7 +1026,7 @@
           "hint": "可以选一个与本文最接近的方案，点明它改动了什么，再提出保留一部分条件后还能否达到目标。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1108,7 +1108,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1156,7 +1156,7 @@
           "hint": "当不同方案各自擅长满足一项要求时，可以先问这些要求能否在同一条件下同时成立。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1204,7 +1204,7 @@
           "hint": "可以从当前已达到的性能写起，让每项后续改进都对应一个明确的限制因素。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1293,7 +1293,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1382,7 +1382,7 @@
           "hint": "若多项条件随场景一起变化，可以把每组条件和结果写在一起，避免把差异全归因于某一个因素。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""

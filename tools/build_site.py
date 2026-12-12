@@ -110,7 +110,7 @@ def shell(tpl, title, desc, body, nav, after="", scripts=(), attrs=""):
     for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "FIELD_NAME": E(fname), "FIELD_ITEMS": field_items(),
                  "ON_HOME": on("home"), "ON_WRITE": on("write"), "ON_FIG": on("fig"), "ON_PAPERS": on("papers"),
                  "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOT_CHAPTERS": chapters,
-                 "SOCIAL": social, "REPO": E(SITE["repository"])}.items():
+                 "SOCIAL": social, "REPO": E(SITE["repository"]), "COUNTER": E(SITE.get("counter", ""))}.items():
         out = out.replace("{{%s}}" % k, v)
     return out
 
@@ -497,6 +497,13 @@ def main():
         f["D"] = json.load(open(pj, encoding="utf-8")); f["n"] = f["D"]["summary"]["n"]
         f["examples"] = writing_library(root, f)
     library = load_figures(root)
+    index = {f["id"]: f for f in library}
+    for field in FIELDS:
+        assert len(set(field["gallery"])) == len(field["gallery"]) >= 30, field["name"]
+        for key in field["gallery"]:
+            index[key].setdefault("fields", []).append(field["name"])
+        assert all(set(ids) <= set(field["gallery"]) for ids in field["strips"].values())
+    assert all(f.get("fields") for f in library)
     for f in library:
         p = os.path.join(root, "content", "figures", "img", f["image"])
         f["w"], f["h"] = Image.open(p).size
@@ -542,7 +549,7 @@ def main():
         CUR["page"] = "figures.html"
         # 双击 HTML 也能复制图片，各领域共用同一份按需加载的本地图像数据。
         items = [dict(f, src=rel(F["dir"], "") + "img/" + f["image"]) for f in figs]
-        search_example = {"eng": "多面板", "rcv": "轨迹对比", "energy": "硬碳"}.get(F["id"], items[0]["tasks"][0])
+        search_example = {"eng": "多图", "rcv": "轨迹对比", "energy": "裂纹"}.get(F["id"], items[0]["tasks"][0])
         body = T("figures.html").replace("{{SEARCH_EXAMPLE}}", search_example).replace("{{N}}", str(len(items))).replace(
             "{{N_SRC}}", str(len({f["出处"]["DOI"] for f in items})))
         data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

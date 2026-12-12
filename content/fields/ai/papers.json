@@ -67,7 +67,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -204,7 +204,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -252,7 +252,7 @@
           "hint": "同一对象贡献多条记录时，可以分别说明独立对象数和样本数，并交代新采数据在其中占多少。"
         }
       },
-      "figs": 0,
+      "figs": 3,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -300,7 +300,7 @@
           "hint": "可以比较实验中覆盖的条件与真实使用中条件变化的方式，具体指出还缺哪类样本。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -348,7 +348,7 @@
           "hint": "多个系统协同时，可以沿一轮计算的先后顺序，写清每一步使用谁的输出、结果又交给谁。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -389,7 +389,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -519,7 +519,7 @@
           "hint": "若几个组件可能互相影响，可以同时考察单独加入和从完整方案中移除它们的效果。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -567,7 +567,7 @@
           "hint": "可以先写已有指标能够可靠评价的部分，再用一个实际任务说明哪些表现仍需另行考察。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -704,7 +704,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -752,7 +752,7 @@
           "hint": "如果简单的固定策略也能取得好成绩，可以设计会让它失效的对照，检验原来的解释是否成立。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -834,7 +834,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -882,7 +882,7 @@
           "hint": "可以从一项按常理不该影响结果的变化写起，再用观察到的偏差引出待检验的解释。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -923,7 +923,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -971,7 +971,7 @@
           "hint": "当一项行为改善却伴随另一种风险时，可以把两项观察放在一起，提出更完整的评价办法。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1060,7 +1060,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1156,7 +1156,7 @@
           "hint": "报告一项开销下降时，可以顺带说明其他环节是否增加了负担，以及这会影响哪些使用场景。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1286,7 +1286,7 @@
           "hint": "多个模块共同取得成绩时，可以先写各自承担的任务，再报告合并结果和关键资源条件。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1334,7 +1334,7 @@
           "hint": "如果复杂任务缺少标准答案，可以先在有理论解的简化情形中核验方法，再逐步加入关键因素。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1382,7 +1382,7 @@
           "hint": "可以从研究对象中两类性质不同的变化入手，说明任务为什么需要同时处理它们。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""

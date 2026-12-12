@@ -190,8 +190,11 @@ dialog.viewer::backdrop { background: rgb(23 19 14 / 60%); backdrop-filter: blur
   transform: rotate(45deg);
 }
 .fig-picker[open] .fig-change::after { transform: rotate(225deg); margin-bottom: 0; }
+.pal-search { display:flex; align-items:center; gap:8px; padding:9px 14px; border-top:1px solid var(--rule); }
+.pal-search input { min-width:0; flex:1; font:inherit; font-size:14px; line-height:2; color:var(--ink); border:0; background:none; }
+.pal-search small { font-size:12px; color:var(--ink2); white-space:nowrap; }
 #pal-list {
-  max-height: min(310px, 44vh);
+  max-height: min(285px, 38vh);
   overflow-y: auto;
   border-top: 1px solid var(--rule);
   overscroll-behavior: contain;

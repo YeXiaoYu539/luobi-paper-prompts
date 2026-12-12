@@ -121,7 +121,7 @@
           "hint": "先说清分组所用的资料、时段和标准，再说明每组内部比较什么，避免分类依据与结果混在一起。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -217,7 +217,7 @@
           "hint": "预测增幅时先说明相对哪条基准路径，再把不同情景的结果与尚未纳入的因素一并交代。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -265,7 +265,7 @@
           "hint": "先把直接覆盖的样本、估计值和比例分母写在一起，再单独交代是否对未覆盖部分作了推算。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -395,7 +395,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -477,7 +477,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 3,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -525,7 +525,7 @@
           "hint": "若前人结果难以合并，具体指出哪些定义和比较条件不同，再说明你如何建立共同的比较基础。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -573,7 +573,7 @@
           "hint": "肯定常用资料的优势后，把已知偏差和所研究的变化量放到同一尺度上，解释影响为何值得关注。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -655,7 +655,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -703,7 +703,7 @@
           "hint": "当事件的日历时间不同，可说明如何选定共同起点、统一观察窗口，并消除各地基准差异。"
         }
       },
-      "figs": 0,
+      "figs": 3,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -744,7 +744,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -833,7 +833,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -881,7 +881,7 @@
           "hint": "交代主要规律在哪类比较中成立，再回看方向相反的案例，区分共同特征与已经证实的因果关系。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -922,7 +922,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1011,7 +1011,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1203,7 +1203,7 @@
           "hint": "若措施只影响总量中的部分来源，明确哪些排放可能消失、哪些仍会保留，并注明适用情景。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1244,7 +1244,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1381,7 +1381,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""

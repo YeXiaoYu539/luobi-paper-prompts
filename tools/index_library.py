@@ -65,7 +65,9 @@ def author_name(root):
     names = root.findall("./front/article-meta/contrib-group/contrib[@contrib-type='author']")
     first = names[0].find("name")
     if first is None:
-        return inner(names[0].find("collab"))
+        # 团体署名下还可能嵌套成员列表、机构、通信信息。
+        group = names[0].find("collab")
+        return (group.text or "").strip() if group is not None else ""
     full = " ".join(filter(None, (first.findtext("given-names"), first.findtext("surname"))))
     return full + (" 等" if len(names) > 1 else "")
 

@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "AI01_F2",
+    "大类": "示意图",
+    "名称": "多阶段训练与分支汇合",
+    "风格要点": [
+      "用蓝色表示阶段，浅紫表示每一步产生的模型，在同一基线上交替排开。",
+      "沿底边接回上游输入，避免长连线穿过模块。"
+    ],
+    "配色": [
+      {
+        "hex": "#7996D2",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#BFA7F5",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#97B7E0",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#B5C4E3",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "冷色系",
+    "tasks": [
+      "训练流程",
+      "模型迭代",
+      "技术路线"
+    ],
+    "出处": {
+      "标题": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+      "第一作者": "Daya Guo 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-025-09422-z",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12443585.1/41586_2025_9422_Fig2_HTML.jpg",
+    "credit": "原文图 2，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM01_F1",
+    "大类": "组合图",
+    "名称": "可穿戴成像器件的结构与实测",
+    "风格要点": [
+      "左上拆开器件层次，右上展示佩戴位置，下排再给出实物与测量结果。",
+      "借鉴实物、结构、实测三种尺度之间的顺序，把层名就近标在引线末端。"
+    ],
+    "配色": [
+      {
+        "hex": "#EBB294",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#7A7562",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#BB4B57",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#7C9BCA",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "生物医学工程",
+    "tone": "多色系",
+    "tasks": [
+      "分层结构",
+      "爆炸图",
+      "硬件表征"
+    ],
+    "出处": {
+      "标题": "A wearable cardiac ultrasound imager",
+      "第一作者": "Hongjie Hu 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-05498-z",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9876798.1/41586_2022_5498_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "AI03_F3",
+    "大类": "数据图",
+    "名称": "基准函数上的拟合行为矩阵",
+    "风格要点": [
+      "每行固定一个模型，用相同顺序排列测试函数，让读者横向看形状、纵向比方法。",
+      "为不同问题族分配连续色组，点和曲面共用同一组色相。"
+    ],
+    "配色": [
+      {
+        "hex": "#85A2B0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E59647",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#4D8BBA",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#AB7B4D",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "多色系",
+    "tasks": [
+      "回归模型",
+      "基准对比",
+      "小多图",
+      "热图"
+    ],
+    "出处": {
+      "标题": "Accurate predictions on small data with a tabular foundation model",
+      "第一作者": "Noah Hollmann 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-08328-6",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11711098.1/41586_2024_8328_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "CE02_F1",
+    "大类": "示意图",
+    "名称": "从建筑应用追溯材料替代路径",
+    "风格要点": [
+      "用纵向层次串起不同尺度的工程对象，在右侧展开对应的可选方案。",
+      "用剖面突出可替换的那一层，保留相邻结构作定位参照。"
+    ],
+    "配色": [
+      {
+        "hex": "#91A05F",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#D5CDA9",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8E7F6C",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#848889",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "土木与交通",
+    "tone": "多色系",
+    "tasks": [
+      "工程概念图",
+      "材料替代",
+      "跨尺度"
+    ],
+    "出处": {
+      "标题": "Cement substitution with secondary materials can reduce annual global CO2 emissions by up to 1.3 gigatons",
+      "第一作者": "Izhar Hussain Shah 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-33289-7",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9525259.1/41467_2022_33289_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "ED02_F1",
+    "大类": "组合图",
+    "名称": "器件剖面、样品和电学响应",
+    "风格要点": [
+      "沿第一排从彩色分层剖面过渡到实物和局部特写，再逐列摆放测试曲线。",
+      "把尺寸与尺度线留在照片里，性能图的图例只解释实验变量。"
+    ],
+    "配色": [
+      {
+        "hex": "#949EC1",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#DEC537",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#648F71",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#D8613F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "电子与半导体",
+    "tone": "多色系",
+    "tasks": [
+      "半导体",
+      "结构剖面",
+      "实物测量"
+    ],
+    "出处": {
+      "标题": "Ultra-wide bandgap semiconductor Ga2O3 power diodes",
+      "第一作者": "Jincheng Zhang 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-31664-y",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9259626.1/41467_2022_31664_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM03_F3",
+    "大类": "数据图",
+    "名称": "自适应控制的参数与性能对照",
+    "风格要点": [
+      "把参数随速度的变化、时域响应和汇总指标排成一行，形成连续的阅读顺序。",
+      "在各面板复用方案色，用浅色带表示曲线周围的变动范围。"
+    ],
+    "配色": [
+      {
+        "hex": "#50A9E5",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#2094E7",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#FD6F3F",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#92909B",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "参数插值",
+      "响应曲线",
+      "柱状对比"
+    ],
+    "出处": {
+      "标题": "Personalizing exoskeleton assistance while walking in the real world",
+      "第一作者": "Patrick Slade 等",
+      "年份": "2022",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-05191-1",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9556303.1/41586_2022_5191_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "AE02_F3",
+    "大类": "数据图",
+    "名称": "合金力学测试的曲线与指标",
+    "风格要点": [
+      "将原始曲线和汇总指标左右配对，每种合金在两侧沿用相同颜色。",
+      "按测试条件分行，刻度与单位放到对应坐标轴，便于比较失效点。"
+    ],
+    "配色": [
+      {
+        "hex": "#77776F",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#F1DE66",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#6080A7",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#C59879",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "航空航天",
+    "tone": "多色系",
+    "tasks": [
+      "应力应变",
+      "多材料对比",
+      "高温性能"
+    ],
+    "出处": {
+      "标题": "A 3D printable alloy designed for extreme environments",
+      "第一作者": "Timothy M. Smith 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-05893-0",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10191839.1/41586_2023_5893_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "AE02_F4",
+    "大类": "组合图",
+    "名称": "循环测试前后的响应与试样",
+    "风格要点": [
+      "一侧按温度分行画循环曲线，另一侧对齐展示样品外观与局部变化。",
+      "用同样的取景范围保留试样比例，局部特写另加独立标尺。"
+    ],
+    "配色": [
+      {
+        "hex": "#B69258",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#737D87",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#DAD4C8",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#A07958",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "航空航天",
+    "tone": "暖色系",
+    "tasks": [
+      "老化试验",
+      "循环性能",
+      "实物对照"
+    ],
+    "出处": {
+      "标题": "A 3D printable alloy designed for extreme environments",
+      "第一作者": "Timothy M. Smith 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-05893-0",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10191839.1/41586_2023_5893_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "AI02_F1",
+    "大类": "示意图",
+    "名称": "两种不确定性度量的并排推演",
+    "风格要点": [
+      "用相同输入贯穿两条计算路径，按步骤并列展示分组前后的变化。",
+      "底色只标识语义相近的内容，留白分隔每一步的中间量。"
+    ],
+    "配色": [
+      {
+        "hex": "#B5DED0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#C2D3ED",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#F5C4B6",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#79888F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "多色系",
+    "tasks": [
+      "文本分析",
+      "大模型",
+      "不确定性"
+    ],
+    "出处": {
+      "标题": "Detecting hallucinations in large language models using semantic entropy",
+      "第一作者": "Sebastian Farquhar 等",
+      "年份": "2024",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-07421-0",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11186750.1/41586_2024_7421_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "AI03_F2",
+    "大类": "示意图",
+    "名称": "从模型先验到合成样本的生成路线",
+    "风格要点": [
+      "左侧给出共享输入，中间放两种生成结构，右侧用同类小图展示产物。",
+      "让框的大小跟着内容走，用汇合箭头交代各支路的共同输出。"
+    ],
+    "配色": [
+      {
+        "hex": "#648D7D",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#B3BEAD",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#BA9954",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#58788F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "多色系",
+    "tasks": [
+      "生成流程",
+      "采样",
+      "概率模型"
+    ],
+    "出处": {
+      "标题": "Accurate predictions on small data with a tabular foundation model",
+      "第一作者": "Noah Hollmann 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-08328-6",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11711098.1/41586_2024_8328_Fig2_HTML.jpg",
+    "credit": "原文图 2，PMC 原图，未裁切"
+  },
+  {
+    "id": "AI03_F4",
+    "大类": "数据图",
+    "名称": "基准性能与计算预算的多尺度对照",
+    "风格要点": [
+      "把分组指标、方法间的逐项对照和随预算变化的曲线分列摆放。",
+      "同类任务上下对齐，在成对比较中保留对角参考线。"
+    ],
+    "配色": [
+      {
+        "hex": "#5987A9",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#D46959",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8BB8CD",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#A69B87",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "多色系",
+    "tasks": [
+      "性能评估",
+      "基准对比",
+      "精度效率"
+    ],
+    "出处": {
+      "标题": "Accurate predictions on small data with a tabular foundation model",
+      "第一作者": "Noah Hollmann 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-08328-6",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11711098.1/41586_2024_8328_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "AI03_F6",
+    "大类": "数据图",
+    "名称": "从样本分布到个体预测解释",
+    "风格要点": [
+      "将点云、分类投影和单样本曲线横向串联，从整体逐步落到局部。",
+      "给各面板单独的坐标含义，用一致的小标题标出各自回答的问题。"
+    ],
+    "配色": [
+      {
+        "hex": "#6E5C8E",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#91CC9C",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#ECDA84",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#2B979A",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "人工智能",
+    "tone": "多色系",
+    "tasks": [
+      "多任务展示",
+      "散点分布",
+      "特征投影"
+    ],
+    "出处": {
+      "标题": "Accurate predictions on small data with a tabular foundation model",
+      "第一作者": "Noah Hollmann 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-08328-6",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11711098.1/41586_2024_8328_Fig6_HTML.jpg",
+    "credit": "原文图 6，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM01_F4",
+    "大类": "组合图",
+    "名称": "连续监测中的实验阶段与时间窗",
+    "风格要点": [
+      "把场景照片置于长时间轴上方，使状态切换和信号变化相互对应。",
+      "给选中的窗口加浅色底，在下方放大局部波形并标清时间范围。"
+    ],
+    "配色": [
+      {
+        "hex": "#869FBD",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#D5A26D",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#A07C62",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#687083",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "生物医学工程",
+    "tone": "多色系",
+    "tasks": [
+      "同步采集",
+      "时间序列",
+      "窗口放大"
+    ],
+    "出处": {
+      "标题": "A wearable cardiac ultrasound imager",
+      "第一作者": "Hongjie Hu 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-05498-z",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9876798.1/41586_2022_5498_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM01_F5",
+    "大类": "组合图",
+    "名称": "从连续图像到自动测量结果",
+    "风格要点": [
+      "顶端用连续帧交代算法输入，中间展示选区与预测，底部放回完整信号。",
+      "局部标记沿时间轴对齐，实线和散点分别表达不同来源的数值。"
+    ],
+    "配色": [
+      {
+        "hex": "#6F92F0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#EA8D86",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#BDCFF5",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#8F7B7C",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "生物医学工程",
+    "tone": "多色系",
+    "tasks": [
+      "自动分析",
+      "分割",
+      "可视化验证"
+    ],
+    "出处": {
+      "标题": "A wearable cardiac ultrasound imager",
+      "第一作者": "Hongjie Hu 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-05498-z",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9876798.1/41586_2022_5498_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM02_F2",
+    "大类": "组合图",
+    "名称": "弯曲传感的姿态、位置与响应",
+    "风格要点": [
+      "让姿态示意、分组信号和拟合曲线按从左到右的顺序对照。",
+      "传感位置使用固定色标，跨面板对应到每一条信号。"
+    ],
+    "配色": [
+      {
+        "hex": "#B08CD6",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E4797F",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#72B2CD",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#B78C6C",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "生物医学工程",
+    "tone": "多色系",
+    "tasks": [
+      "柔性传感",
+      "标定",
+      "动态响应"
+    ],
+    "出处": {
+      "标题": "Augmented tactile-perception and haptic-feedback rings as human-machine interfaces aiming for immersive interactions",
+      "第一作者": "Zhongda Sun 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-32745-8",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9445040.1/41467_2022_32745_Fig2_HTML.jpg",
+    "credit": "原文图 2，PMC 原图，未裁切"
+  },
+  {
+    "id": "BM03_F1",
+    "大类": "示意图",
+    "名称": "从穿戴装置到控制策略的优化流程",
+    "风格要点": [
+      "用左侧整机轮廓建立空间参照，沿右侧的信号和参数流解释控制过程。",
+      "将连续曲线嵌进相应节点，回路箭头沿图边返回。"
+    ],
+    "配色": [
+      {
+        "hex": "#A5A5A5",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#AF5D5F",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#929493",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#D4A19D",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "冷色系",
+    "tasks": [
+      "外骨骼",
+      "闭环控制",
+      "系统总览"
+    ],
+    "出处": {
+      "标题": "Personalizing exoskeleton assistance while walking in the real world",
+      "第一作者": "Patrick Slade 等",
+      "年份": "2022",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-05191-1",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9556303.1/41586_2022_5191_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH01_F1",
+    "大类": "组合图",
+    "名称": "材料结构的示意与多尺度表征",
+    "风格要点": [
+      "对照样品按列排齐，每列从结构示意逐步走到显微照片和元素分布。",
+      "同倍率照片保留相同尺寸，彩色标注只强调需要追踪的组成。"
+    ],
+    "配色": [
+      {
+        "hex": "#5588BD",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#BD5880",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#9A8649",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#9C4594",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "材料表征",
+      "显微组织",
+      "结构对照"
+    ],
+    "出处": {
+      "标题": "Splicing the active phases of copper/cobalt-based catalysts achieves high-rate tandem electroreduction of nitrate to ammonia",
+      "第一作者": "Wenhui He 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-28728-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8891333.1/41467_2022_28728_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH01_F3",
+    "大类": "组合图",
+    "名称": "动力学趋势与界面模型的联合解释",
+    "风格要点": [
+      "上部展示实测指标和拟合关系，下面放界面模型与响应面作为解释。",
+      "用浅色框区分模型和数据，关键变量在曲线与曲面间保持同名。"
+    ],
+    "配色": [
+      {
+        "hex": "#5FB8C8",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#CC6C56",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8FC891",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#586F8F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "动力学",
+      "机理模型",
+      "三维曲面"
+    ],
+    "出处": {
+      "标题": "Splicing the active phases of copper/cobalt-based catalysts achieves high-rate tandem electroreduction of nitrate to ammonia",
+      "第一作者": "Wenhui He 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-28728-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8891333.1/41467_2022_28728_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH01_F4",
+    "大类": "数据图",
+    "名称": "多组样品的分峰拟合对照",
+    "风格要点": [
+      "同一能区内将不同样品的峰谱上下堆叠，共用横坐标以便观察峰位移动。",
+      "相同组分使用同色填充，实测曲线留在最上层。"
+    ],
+    "配色": [
+      {
+        "hex": "#75CEDC",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#DDA8B0",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#ECB864",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#A8AABF",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "谱线分析",
+      "分峰拟合",
+      "组分"
+    ],
+    "出处": {
+      "标题": "Splicing the active phases of copper/cobalt-based catalysts achieves high-rate tandem electroreduction of nitrate to ammonia",
+      "第一作者": "Wenhui He 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-28728-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8891333.1/41467_2022_28728_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH01_F5",
+    "大类": "数据图",
+    "名称": "多状态光谱的垂直偏移与峰位标注",
+    "风格要点": [
+      "把连续状态按采集次序错开，纵向标记关键峰位方便跨行比较。",
+      "给不同体系独立分栏，右下留出位置解释峰位与状态的对应关系。"
+    ],
+    "配色": [
+      {
+        "hex": "#72C1D0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#BC97CA",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#D6B572",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#79CC9E",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "原位光谱",
+      "多状态",
+      "偏移曲线"
+    ],
+    "出处": {
+      "标题": "Splicing the active phases of copper/cobalt-based catalysts achieves high-rate tandem electroreduction of nitrate to ammonia",
+      "第一作者": "Wenhui He 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-28728-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8891333.1/41467_2022_28728_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH02_F1",
+    "大类": "组合图",
+    "名称": "材料制备路径与胶接性能",
+    "风格要点": [
+      "上排用原料和制品图串起加工路径，下排解释试样受力并比较性能。",
+      "试样缩略图放在对应的柱组上方，读者可把形貌与数值逐一联系。"
+    ],
+    "配色": [
+      {
+        "hex": "#9B6F4A",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#6D8241",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#E99856",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#47779F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "暖色系",
+    "tasks": [
+      "材料流程",
+      "剪切性能",
+      "试样"
+    ],
+    "出处": {
+      "标题": "Bonding wood with uncondensed lignins as adhesives",
+      "第一作者": "Guangxu Yang 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-06507-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10511307.1/41586_2023_6507_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH02_F3",
+    "大类": "组合图",
+    "名称": "层压结构与分组力学结果",
+    "风格要点": [
+      "先用倾斜分层示意解释样品结构，再用带尺寸的实物图衔接性能柱图。",
+      "用局部截面和对齐的组名区分试样，成对指标分别配色。"
+    ],
+    "配色": [
+      {
+        "hex": "#7D9149",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#A7885A",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#1470AF",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#E99D63",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "层状结构",
+      "样品剖面",
+      "分组柱图"
+    ],
+    "出处": {
+      "标题": "Bonding wood with uncondensed lignins as adhesives",
+      "第一作者": "Guangxu Yang 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-06507-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10511307.1/41586_2023_6507_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH02_F4",
+    "大类": "组合图",
+    "名称": "材料界面的宏观破坏与微观证据",
+    "风格要点": [
+      "上排放汇总和分布，下排用圆形视野对照样品界面，再展示局部组织。",
+      "用同一顺序排列各条件，让局部放大图能回指上方分组。"
+    ],
+    "配色": [
+      {
+        "hex": "#158086",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#F1964F",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#AA9989",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#6B86B5",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "多色系",
+    "tasks": [
+      "断面分析",
+      "显微对比",
+      "证据链"
+    ],
+    "出处": {
+      "标题": "Bonding wood with uncondensed lignins as adhesives",
+      "第一作者": "Guangxu Yang 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-06507-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10511307.1/41586_2023_6507_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "CH03_F3",
+    "大类": "数据图",
+    "名称": "跨温区的峰形变化与归属",
+    "风格要点": [
+      "左列给出整体曲线，右列放大重点范围并按样品逐行展开。",
+      "用贯穿多行的浅色竖带标记区间，让跨行峰位变化更直观。"
+    ],
+    "配色": [
+      {
+        "hex": "#E39A7A",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#9DBF8C",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8CACD5",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#D28B9B",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "化学工程",
+    "tone": "暖色系",
+    "tasks": [
+      "谱图叠加",
+      "温区比较",
+      "峰位偏移"
+    ],
+    "出处": {
+      "标题": "Interfacial compatibility critically controls Ru/TiO2 metal-support interaction modes in CO2 hydrogenation",
+      "第一作者": "Jun Zhou 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-021-27910-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8764066.1/41467_2021_27910_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "ED01_F1",
+    "大类": "示意图",
+    "名称": "从器件到算法的跨层设计路线",
+    "风格要点": [
+      "左侧纵列排出设计层级，中心用芯片实物定位，右侧分支展开各层目标。",
+      "用箭头粗细区分主流程和局部说明，把结果图放到对应层级旁。"
+    ],
+    "配色": [
+      {
+        "hex": "#C69E9C",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#7393C2",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#83994E",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#DABB51",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "电子与半导体",
+    "tone": "多色系",
+    "tasks": [
+      "芯片",
+      "系统架构",
+      "跨层协同"
+    ],
+    "出处": {
+      "标题": "A compute-in-memory chip based on resistive random-access memory",
+      "第一作者": "Weier Wan 等",
+      "年份": "2022",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-04992-8",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9385482.1/41586_2022_4992_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "ED01_F4",
+    "大类": "示意图",
+    "名称": "硬件与算法的协同优化分解",
+    "风格要点": [
+      "先在中心模块上圈定改动位置，再把局部电路和对照曲线放到周围。",
+      "用细引线连接放大区与主图，在同一层级上保持一致的边框。"
+    ],
+    "配色": [
+      {
+        "hex": "#7BB2B7",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#F4A65E",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#E58D8B",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#7BAFD7",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "电子与半导体",
+    "tone": "多色系",
+    "tasks": [
+      "硬件算法协同",
+      "误差分析",
+      "电路"
+    ],
+    "出处": {
+      "标题": "A compute-in-memory chip based on resistive random-access memory",
+      "第一作者": "Weier Wan 等",
+      "年份": "2022",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-022-04992-8",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9385482.1/41586_2022_4992_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "EN01_F5",
+    "大类": "数据图",
+    "名称": "从电子态分布到能量差异",
+    "风格要点": [
+      "将零点对齐的分布曲线与能量指标左右配对，区分不同计算对象。",
+      "用少量强调色标出发生变化的区域，把结构标签放在相邻空白处。"
+    ],
+    "配色": [
+      {
+        "hex": "#AC829A",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#84AAD7",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#F0868A",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#91BB65",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "能源",
+    "tone": "多色系",
+    "tasks": [
+      "态密度",
+      "能级分析",
+      "多图对比"
+    ],
+    "出处": {
+      "标题": "Activating lattice oxygen in NiFe-based (oxy)hydroxide for water electrolysis",
+      "第一作者": "Zuyun He 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-29875-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9023528.1/41467_2022_29875_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "EV01_F5",
+    "大类": "数据图",
+    "名称": "预测结果的矩阵与分组色标",
+    "风格要点": [
+      "左侧用小矩阵显示整体表现，右侧将各条件的差异沿同一色标排列。",
+      "让每块矩阵有独立标题和图例，零点两侧用不同色相。"
+    ],
+    "配色": [
+      {
+        "hex": "#9C2E6B",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#93BF60",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#D7A2BC",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#7F756C",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "环境工程",
+    "tone": "多色系",
+    "tasks": [
+      "热力图",
+      "分类评估",
+      "指标比较"
+    ],
+    "出处": {
+      "标题": "Global prediction of extreme floods in ungauged watersheds",
+      "第一作者": "Grey Nearing 等",
+      "年份": "2024",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-024-07145-1",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10954541.1/41586_2024_7145_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "ME01_F4",
+    "大类": "组合图",
+    "名称": "熔池边界追踪与气泡动力学",
+    "风格要点": [
+      "用连续色阶沿轮廓展示演化顺序，下面对照模型与实测参数。",
+      "将时间色标横放于轮廓图旁，局部极值再用引线标出。"
+    ],
+    "配色": [
+      {
+        "hex": "#3492D8",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#7CDB7D",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#EDB838",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#A54B4A",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "机械与制造",
+    "tone": "多色系",
+    "tasks": [
+      "轨迹追踪",
+      "时序编码",
+      "物理模型"
+    ],
+    "出处": {
+      "标题": "Keyhole fluctuation and pore formation mechanisms during laser powder bed fusion additive manufacturing",
+      "第一作者": "Yuze Huang 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-28694-x",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8897468.1/41467_2022_28694_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "CE02_F3",
+    "大类": "数据图",
+    "名称": "全球分布与分区情景地图",
+    "风格要点": [
+      "大地图居中给出总体分布，四周小地图用相同投影呈现分项变化。",
+      "复用分级边界和底部图例，缺测区域与最低数值用不同填色。"
+    ],
+    "配色": [
+      {
+        "hex": "#273B5C",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#3B839B",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#B0BA7B",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#DADC9D",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "土木与交通",
+    "tone": "冷色系",
+    "tasks": [
+      "空间格局",
+      "多地图比较",
+      "共享图例"
+    ],
+    "出处": {
+      "标题": "Cement substitution with secondary materials can reduce annual global CO2 emissions by up to 1.3 gigatons",
+      "第一作者": "Izhar Hussain Shah 等",
+      "年份": "2022",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-022-33289-7",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9525259.1/41467_2022_33289_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  }
+]

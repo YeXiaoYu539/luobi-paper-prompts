@@ -17,7 +17,7 @@
     <td align="center"><b>250</b> 篇<br><sub>去重论文</sub></td>
     <td align="center"><b>6</b> 章<br><sub>写作范例</sub></td>
     <td align="center"><b>421</b> 条<br><sub>公开评审意见</sub></td>
-    <td align="center"><b>70</b> 张<br><sub>论文图样</sub></td>
+    <td align="center"><b>240</b> 张<br><sub>论文图样</sub></td>
   </tr>
 </table>
 
@@ -45,9 +45,9 @@
 
 ## 照着顶刊画图
 
-图表页收录 56 篇论文的 70 张图样，包含 25 张示意图、25 张数据图、20 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
+图表页从 155 篇论文中选出 240 张图样，每个领域推荐 30 张，包含 63 张示意图、81 张数据图和 96 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
 
-**图样和配色可以分别选。** 喜欢一张图的布局，可以沿用原配色、从另一张图借用颜色，或让智能体自行搭配。复制图片和提示词到智能体对话框，再附上自己的草图、文字或真实数据。浏览器无法直接复制图片时，页面会尝试下载 PNG。
+**图样和配色可以分别选。** 喜欢一张图的布局，可以沿用原配色、从另一张图借用颜色，或让智能体自行搭配。配色面板可以按领域、图名、色系或色号搜索。复制图片和提示词到智能体对话框，再附上自己的草图、文字或真实数据。浏览器无法直接复制图片时，页面会尝试下载 PNG。
 
 <p align="center"><img src="docs/images/figures.jpg" width="820" alt="材料与能源图样筛选"></p>
 
@@ -65,14 +65,14 @@
 
 | 研究领域 | 期刊论文 | 会议论文 | 写作范例 | 推荐图样 |
 |---|---:|---:|---:|---:|
-| [工科通用](https://yexiaoyu539.github.io/luobi-paper-prompts/) | 41 | 3 | 34 | 12 |
-| [机器人与计算机视觉](https://yexiaoyu539.github.io/luobi-paper-prompts/rcv/) | 33 | 8 | 33 | 16 |
-| [材料与能源](https://yexiaoyu539.github.io/luobi-paper-prompts/energy/) | 30 | 0 | 60 | 24 |
-| [人工智能](https://yexiaoyu539.github.io/luobi-paper-prompts/ai/) | 30 | 0 | 18 | 6 |
-| [电子与通信](https://yexiaoyu539.github.io/luobi-paper-prompts/ece/) | 30 | 0 | 18 | 6 |
-| [机械与制造](https://yexiaoyu539.github.io/luobi-paper-prompts/mech/) | 30 | 0 | 18 | 6 |
-| [环境与气候](https://yexiaoyu539.github.io/luobi-paper-prompts/climate/) | 30 | 0 | 18 | 6 |
-| [生物医学工程](https://yexiaoyu539.github.io/luobi-paper-prompts/bme/) | 30 | 0 | 18 | 6 |
+| [工科通用](https://yexiaoyu539.github.io/luobi-paper-prompts/) | 41 | 3 | 34 | 30 |
+| [机器人与计算机视觉](https://yexiaoyu539.github.io/luobi-paper-prompts/rcv/) | 33 | 8 | 33 | 30 |
+| [材料与能源](https://yexiaoyu539.github.io/luobi-paper-prompts/energy/) | 30 | 0 | 60 | 30 |
+| [人工智能](https://yexiaoyu539.github.io/luobi-paper-prompts/ai/) | 30 | 0 | 18 | 30 |
+| [电子与通信](https://yexiaoyu539.github.io/luobi-paper-prompts/ece/) | 30 | 0 | 18 | 30 |
+| [机械与制造](https://yexiaoyu539.github.io/luobi-paper-prompts/mech/) | 30 | 0 | 18 | 30 |
+| [环境与气候](https://yexiaoyu539.github.io/luobi-paper-prompts/climate/) | 30 | 0 | 18 | 30 |
+| [生物医学工程](https://yexiaoyu539.github.io/luobi-paper-prompts/bme/) | 30 | 0 | 18 | 30 |
 
 按 DOI 去重后共 250 篇，其中期刊论文 242 篇。跨领域论文、范例和图样可以复用。被引数据取自 2026-12-13 的 OpenAlex 快照。每个领域至少 30 篇期刊论文达到 100 次引用。选样考虑期刊影响、被引数、研究方向、全文可访问性和范例适用性。
 
@@ -97,9 +97,13 @@
 
 # 开发者说明
 
-这是一个静态网站。Python 将章节 Markdown、范例、论文标注统计和图表元数据生成 27 个 HTML 页面。浏览器在本地完成筛选、选择和提示词组合。
+这是一个静态网站。Python 将章节 Markdown、范例、论文标注统计和图表元数据生成 72 个 HTML 页面。浏览器在本地完成筛选、选择和提示词组合。
 
 ### 网站
+
+2026 年 12 月 13 日起，正式站页脚显示全站和本页浏览次数。旧统计服务的累计值未迁移。计数使用[开源不蒜子兼容服务](https://github.com/soxft/busuanzi)的公开接口 `bsz.iirose.cn/api`。全站按域名统计，本页按路径统计，目录首页与 `index.html` 合并。切换图样、筛选与换色不重复上报。
+
+计数服务可见网络地址、浏览器请求信息及公开页面路径。计数请求不发送查询参数、页内锚点、稿件、配色选择或 Cookie。浏览器仅在本机保存最近一次成功的计数与时间，服务不可用时标明上次更新时间。直接打开本地文件、预览页面或嵌入式展示不计数。将 `content/site.json` 的 `counter` 留空并重新生成即可停用。
 
 网站发布在 GitHub Pages：推送到 `main` 分支后，`.github/workflows/pages.yml` 会把 `prototype/` 里的页面、样式、图片和字体发布出去（不含 `prototype/src/` 和截图）。提交前需先生成页面。离线使用时保留整个 `prototype/` 目录，双击 `prototype/index.html`。
 
@@ -139,8 +143,8 @@
 | `data/review_items.csv`、`data/review_stats.md` | 评审批评逐条清单和统计 | 可以 |
 | `data/extract_report.csv` | 文字提取报告 | 可以 |
 | `prototype/`、`prototype/rcv/`、`prototype/energy/` | 默认领域和其他七个领域的子目录，各自有首页、六章、`papers.html` 和 `figures.html` | 可以 |
-| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 24 张材料与能源图样，`library.json` 收录其余五个领域的 30 张原图。`img/` 保存 WebP 和 JPEG 图片 | 图片按原许可署名 |
-| `prototype/assets/offline-images.js` | 构建生成的 70 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
+| `content/figures/` | `figures.json` 记录 12 张裁切图，`tags.json` 保存检索标签。`engineering.json`、`robot.json`、`energy.json` 分别记录 30、18、30 张图样。`library.json` 汇总其余五个领域的 150 张图样。`img/` 保存 WebP 和 JPEG 图片 | 图片按原许可署名 |
+| `prototype/assets/offline-images.js` | 构建生成的 240 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
 | `figures/初筛候选/` | 从 17 篇 CC 许可论文抽出的 58 张候选图的筛选页 | 仅本地 |
 | `prototype/screenshots/` | 样张的电脑版和手机版截图（旧版截图在 `_archive/`） | 可以 |
 | `docs/images/` | 本说明里的网站截图（截图中的论文原图按原论文的 CC BY 4.0 许可使用） | 可以 |

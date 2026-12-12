@@ -647,7 +647,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 2,
+   "figs": 3,
    "learn": [
     [
      "引言",
@@ -714,7 +714,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44554-8/MediaObjects/41467_2023_44554_MOESM2_ESM.pdf",
    "review_items": 13,
-   "figs": 2,
+   "figs": 4,
    "learn": [
     [
      "引言",
@@ -848,7 +848,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06419-4/MediaObjects/41586_2023_6419_MOESM1_ESM.pdf",
    "review_items": 30,
-   "figs": 3,
+   "figs": 4,
    "learn": [
     [
      "引言",
@@ -915,7 +915,7 @@
    "arxiv": "2301.04104",
    "review": null,
    "review_items": 0,
-   "figs": 3,
+   "figs": 2,
    "learn": [
     [
      "引言",
@@ -1049,7 +1049,7 @@
    "arxiv": "2303.03381",
    "review": null,
    "review_items": 0,
-   "figs": 1,
+   "figs": 0,
    "learn": [
     [
      "引言",
@@ -1384,7 +1384,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-51261-5/MediaObjects/41467_2024_51261_MOESM2_ESM.pdf",
    "review_items": 24,
-   "figs": 0,
+   "figs": 1,
    "learn": [
     [
      "引言",
@@ -1447,7 +1447,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-39018-y/MediaObjects/41467_2023_39018_MOESM2_ESM.pdf",
    "review_items": 14,
-   "figs": 0,
+   "figs": 3,
    "learn": [
     [
      "引言",
@@ -1510,7 +1510,7 @@
    "arxiv": "2306.07419",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47443-w/MediaObjects/41467_2024_47443_MOESM2_ESM.pdf",
    "review_items": 10,
-   "figs": 3,
+   "figs": 4,
    "learn": [
     [
      "引言",
@@ -1577,7 +1577,7 @@
    "arxiv": "2403.09110",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-65738-4/MediaObjects/41467_2025_65738_MOESM2_ESM.pdf",
    "review_items": 26,
-   "figs": 2,
+   "figs": 5,
    "learn": [
     [
      "引言",
@@ -2444,7 +2444,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-61040-5/MediaObjects/41467_2025_61040_MOESM1_ESM.pdf",
    "review_items": 4,
-   "figs": 0,
+   "figs": 2,
    "learn": [
     [
      "引言",
@@ -2574,7 +2574,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 0,
+   "figs": 2,
    "learn": [
     [
      "引言",
@@ -2683,7 +2683,7 @@
      "hint": "如果一种现象有多种解释，可以改变观测位置或参照条件，比较两次测量中最能区分解释的变化。"
     }
    },
-   "figs": 0,
+   "figs": 1,
    "review": null,
    "review_items": 0,
    "arxiv": ""
@@ -2747,7 +2747,7 @@
      "hint": "多种策略共同控制一个对象时，可以从需要调整的量写起，逐项说明每个量由哪类信息决定。"
     }
    },
-   "figs": 0,
+   "figs": 1,
    "review": null,
    "review_items": 0,
    "arxiv": ""

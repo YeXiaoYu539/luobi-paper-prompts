@@ -1,0 +1,794 @@
+[
+  {
+    "id": "B11_F1",
+    "大类": "示意图",
+    "名称": "多模态机器人的机构与运动形式",
+    "风格要点": [
+      "上方用整机照片建立参照，下方用姿态序列展开机构与运动模式。",
+      "保留机身方向作为锚点，彩色引线只标出发生变化的构件。"
+    ],
+    "配色": [
+      {
+        "hex": "#49DCE4",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#84AFB5",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#D99F60",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#665657",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "冷色系",
+    "tasks": [
+      "机器人构型",
+      "结构分解",
+      "运动模式"
+    ],
+    "出处": {
+      "标题": "Multi-Modal Mobility Morphobot (M4) with appendage repurposing for locomotion plasticity enhancement",
+      "第一作者": "Eric N. Sihite 等",
+      "年份": "2023",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-39018-y",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10300070.1/41467_2023_39018_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "A11_F2",
+    "大类": "组合图",
+    "名称": "多模态深度预测的场景对比",
+    "风格要点": [
+      "场景按行、输入和各方法按列排列，让深度图与原始视野逐格对应。",
+      "下方用同一方法顺序展示误差指标，所有深度图共享色阶。"
+    ],
+    "配色": [
+      {
+        "hex": "#F0AF55",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E55935",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#602C7E",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#748FBA",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "定位与状态估计",
+    "tone": "多色系",
+    "tasks": [
+      "深度估计",
+      "消融对照",
+      "热力图"
+    ],
+    "出处": {
+      "标题": "Deep learning-based robust positioning for all-weather autonomous driving",
+      "第一作者": "Yasin Almalıoğlu 等",
+      "年份": "2022",
+      "发表处": "Nature Machine Intelligence",
+      "DOI": "10.1038/s42256-022-00520-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10543073.1/42256_2022_520_Fig2_HTML.jpg",
+    "credit": "原文图 2，PMC 原图，未裁切"
+  },
+  {
+    "id": "B13_F7",
+    "大类": "数据图",
+    "名称": "迭代快照中的状态空间不确定性",
+    "风格要点": [
+      "把不同训练阶段的二维场沿时间排开，叠加同一状态空间中的轨迹。",
+      "给轨迹留出高对比的线色，右侧标出共享色标以便比较收敛。"
+    ],
+    "配色": [
+      {
+        "hex": "#322368",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#DF7156",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#AD3283",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#EEA96E",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "暖色系",
+    "tasks": [
+      "状态空间",
+      "热图",
+      "轨迹叠加"
+    ],
+    "出处": {
+      "标题": "SINDy-RL for interpretable and efficient model-based reinforcement learning",
+      "第一作者": "Nicholas Zolman 等",
+      "年份": "2025",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-025-65738-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663201.1/41467_2025_65738_Fig7_HTML.jpg",
+    "credit": "原文图 7，PMC 原图，未裁切"
+  },
+  {
+    "id": "B12_F1",
+    "大类": "示意图",
+    "名称": "从运动先验到控制器的分层架构",
+    "风格要点": [
+      "左侧用运动对象说明先验来源，右侧将感知、控制和动作按层次展开。",
+      "用淡色底区分功能层，让跨层反馈沿边缘绕回上游。"
+    ],
+    "配色": [
+      {
+        "hex": "#A6B193",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#D7A7C1",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#7DAFC8",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#9691B1",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "仿生运动",
+      "神经控制",
+      "分层架构"
+    ],
+    "出处": {
+      "标题": "Viability leads to the emergence of gait transitions in learning agile quadrupedal locomotion on challenging terrains",
+      "第一作者": "Milad Shafiee 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-024-47443-w",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11271497.1/41467_2024_47443_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "A12_F5",
+    "大类": "组合图",
+    "名称": "检测性能与典型场景的对应",
+    "风格要点": [
+      "小幅汇总图交代量化差异，较大的同场景点云用于检视成功与失败案例。",
+      "将同一个目标的标框和类别配色贯穿各方法，局部放大对应同一区域。"
+    ],
+    "配色": [
+      {
+        "hex": "#6CB1DA",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#A28178",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#B1B4C7",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#698384",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "定位与状态估计",
+    "tone": "多色系",
+    "tasks": [
+      "目标检测",
+      "点云定性",
+      "误检对比"
+    ],
+    "出处": {
+      "标题": "Moving event detection from LiDAR point streams",
+      "第一作者": "Huajie Wu 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-44554-8",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10771495.1/41467_2023_44554_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "RV101_F1",
+    "大类": "示意图",
+    "名称": "目标观测、定位与反馈的闭环",
+    "风格要点": [
+      "左侧画出场景和可控区域，右侧拆开图像输入、定位处理与反馈关系。",
+      "将模块置于主路径外侧，反馈线路沿图底折回对应设备。"
+    ],
+    "配色": [
+      {
+        "hex": "#809ED0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#B3969A",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#E5AD70",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#9EAF78",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "计算机视觉",
+    "tone": "多色系",
+    "tasks": [
+      "目标跟踪",
+      "闭环感知",
+      "场景示意"
+    ],
+    "出处": {
+      "标题": "Intelligent metasurface system for automatic tracking of moving targets and wireless communications based on computer vision",
+      "第一作者": "Weihan Li 等",
+      "年份": "2023",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-36645-3",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9947232.1/41467_2023_36645_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "C13_F1",
+    "大类": "数据图",
+    "名称": "模型规模、时间与能力的演变",
+    "风格要点": [
+      "横轴按时间排列各代模型，用散点高度编码规模，颜色区分性能层次。",
+      "把重要型号直接标在点旁，用浅色区域突出特定性能范围。"
+    ],
+    "配色": [
+      {
+        "hex": "#DD8474",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#5286B5",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#214E85",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#F1C9C7",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "计算机视觉",
+    "tone": "多色系",
+    "tasks": [
+      "趋势图",
+      "跨代对比",
+      "性能边界"
+    ],
+    "出处": {
+      "标题": "Efficient GPT-4V level multimodal large language model for deployment on edge devices",
+      "第一作者": "Yuan Yao 等",
+      "年份": "2025",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-025-61040-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215907.1/41467_2025_61040_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "B13_F5",
+    "大类": "组合图",
+    "名称": "从训练工况到外推工况的流场对照",
+    "风格要点": [
+      "按工况分列、方法分行排列场图，用两种浅底色分开训练区和外推区。",
+      "下方保留对应工况的量化曲线，色标范围在所有场图间保持一致。"
+    ],
+    "配色": [
+      {
+        "hex": "#739FC6",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E5AE6D",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#CD6E5A",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#55769F",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "流体控制",
+      "泛化测试",
+      "涡量云图"
+    ],
+    "出处": {
+      "标题": "SINDy-RL for interpretable and efficient model-based reinforcement learning",
+      "第一作者": "Nicholas Zolman 等",
+      "年份": "2025",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-025-65738-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663201.1/41467_2025_65738_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "B10_F4",
+    "大类": "示意图",
+    "名称": "触觉和视觉的融合层级",
+    "风格要点": [
+      "顶端用层级图概括信息处理阶段，中间展开两路传感输入的合并过程。",
+      "把实测例子放在对应模块下方，用同一种强调色标记跨模态关联。"
+    ],
+    "配色": [
+      {
+        "hex": "#3472A5",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E58146",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#86B9AA",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#588065",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "多传感器融合",
+      "金字塔",
+      "信息流"
+    ],
+    "出处": {
+      "标题": "Multimodal tactile sensing fused with vision for dexterous robotic housekeeping",
+      "第一作者": "Qian Mao 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-024-51261-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11316753.1/41467_2024_51261_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "B02_F4",
+    "大类": "组合图",
+    "名称": "飞行轨迹与分段时间的联合对比",
+    "风格要点": [
+      "按实验组并排展示时间差、空间路径和局部位置分布，三层图共享分段标识。",
+      "垂线只落在关键事件处，轨迹与时间序列沿用同一方案色。"
+    ],
+    "配色": [
+      {
+        "hex": "#8B7FBF",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#6E85B7",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#CC6560",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#828D85",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "轨迹对比",
+      "飞行试验",
+      "分段计时"
+    ],
+    "出处": {
+      "标题": "Champion-level drone racing using deep reinforcement learning",
+      "第一作者": "Elia Kaufmann 等",
+      "年份": "2023",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-023-06419-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10468397.1/41586_2023_6419_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "B03_F6",
+    "大类": "数据图",
+    "名称": "消融与规模效应的曲线阵列",
+    "风格要点": [
+      "将相近的小实验排成两行，每幅面板只改变一个设计因素。",
+      "以固定颜色贯穿完整方法，其他颜色留给移除组件的各条曲线。"
+    ],
+    "配色": [
+      {
+        "hex": "#3289D0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#F05469",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8EC0E5",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#C7C7C7",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "冷色系",
+    "tasks": [
+      "消融实验",
+      "鲁棒性",
+      "学习曲线"
+    ],
+    "出处": {
+      "标题": "Mastering diverse control tasks through world models",
+      "第一作者": "Danijar Hafner 等",
+      "年份": "2025",
+      "发表处": "Nature",
+      "DOI": "10.1038/s41586-025-08744-2",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12003158.1/41586_2025_8744_Fig6_HTML.jpg",
+    "credit": "原文图 6，PMC 原图，未裁切"
+  },
+  {
+    "id": "B11_F6",
+    "大类": "组合图",
+    "名称": "路径跟踪中的位置变化与姿态响应",
+    "风格要点": [
+      "在试验场景上叠加实际路径，右列按分量绘制随时间变化的状态。",
+      "同一事件在照片和曲线上沿用一致的标注色，关键区段用半透明色带标出。"
+    ],
+    "配色": [
+      {
+        "hex": "#50C3B2",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E58843",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#547F9F",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#796C97",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "运动捕捉",
+      "路径规划",
+      "实验验证"
+    ],
+    "出处": {
+      "标题": "Multi-Modal Mobility Morphobot (M4) with appendage repurposing for locomotion plasticity enhancement",
+      "第一作者": "Eric N. Sihite 等",
+      "年份": "2023",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-39018-y",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10300070.1/41467_2023_39018_Fig6_HTML.jpg",
+    "credit": "原文图 6，PMC 原图，未裁切"
+  },
+  {
+    "id": "B13_F4",
+    "大类": "组合图",
+    "名称": "三维流场中的观测点与响应曲线",
+    "风格要点": [
+      "上方用三维视图标明测点和局部流动，下方把不同响应变量并排放置。",
+      "用清晰的引线连接局部视窗，模型与参考解在各曲线图保持相同配色。"
+    ],
+    "配色": [
+      {
+        "hex": "#6082AF",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#C98256",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#99AA5A",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#8C86AA",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "流场可视化",
+      "传感器布置",
+      "时域响应"
+    ],
+    "出处": {
+      "标题": "SINDy-RL for interpretable and efficient model-based reinforcement learning",
+      "第一作者": "Nicholas Zolman 等",
+      "年份": "2025",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-025-65738-4",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663201.1/41467_2025_65738_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "B12_F5",
+    "大类": "数据图",
+    "名称": "多种控制配置的极坐标比较",
+    "风格要点": [
+      "左侧列清配置差异，右侧用等角分区对照相同配置下的多种表现。",
+      "每个配置固定角度和颜色，沿半径读数，三幅图各自标清范围。"
+    ],
+    "配色": [
+      {
+        "hex": "#DF8384",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#9D667D",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8D8A9B",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#DCAA91",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "暖色系",
+    "tasks": [
+      "极坐标",
+      "消融实验",
+      "周期耦合"
+    ],
+    "出处": {
+      "标题": "Viability leads to the emergence of gait transitions in learning agile quadrupedal locomotion on challenging terrains",
+      "第一作者": "Milad Shafiee 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-024-47443-w",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11271497.1/41467_2024_47443_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "C13_F5",
+    "大类": "数据图",
+    "名称": "语言能力的多维轮廓和逐项得分",
+    "风格要点": [
+      "上排用雷达轮廓表现各模型的强项，下排给出可直接读数的分组柱图。",
+      "让不同面板里的模型颜色与图例保持一致，重叠部分使用半透明填充。"
+    ],
+    "配色": [
+      {
+        "hex": "#DFA7C0",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#7E8CA6",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#93A3B2",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#BBA071",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "计算机视觉",
+    "tone": "多色系",
+    "tasks": [
+      "雷达图",
+      "多模型评估",
+      "分组柱图"
+    ],
+    "出处": {
+      "标题": "Efficient GPT-4V level multimodal large language model for deployment on edge devices",
+      "第一作者": "Yuan Yao 等",
+      "年份": "2025",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-025-61040-5",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12215907.1/41467_2025_61040_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "A12_F4",
+    "大类": "示意图",
+    "名称": "从异步事件到运动判断的流程",
+    "风格要点": [
+      "左侧展示事件流如何进入判断模块，右侧放三个时刻的局部几何关系。",
+      "让时间从左向右递进，用稳定的点线符号追踪同一目标。"
+    ],
+    "配色": [
+      {
+        "hex": "#CC8485",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#6A94A4",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#A8BABE",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#6D807E",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "定位与状态估计",
+    "tone": "冷色系",
+    "tasks": [
+      "事件相机",
+      "时序推理",
+      "运动检测"
+    ],
+    "出处": {
+      "标题": "Moving event detection from LiDAR point streams",
+      "第一作者": "Huajie Wu 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-44554-8",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10771495.1/41467_2023_44554_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "RV105_F4",
+    "大类": "组合图",
+    "名称": "搜索方向的逐步优化与收敛",
+    "风格要点": [
+      "从上到下对齐采样位置、观测图像和搜索曲线，用末行对比整体结果。",
+      "将相同横坐标贯穿示例与曲线，淡色区间提示搜索的不确定性。"
+    ],
+    "配色": [
+      {
+        "hex": "#4CBCC7",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E49D6F",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8D8997",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#7594C0",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "贝叶斯优化",
+      "参数搜索",
+      "置信带"
+    ],
+    "出处": {
+      "标题": "A fully autonomous robotic ultrasound system for thyroid scanning",
+      "第一作者": "Kang Su 等",
+      "年份": "2024",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-024-48421-y",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11519952.1/41467_2024_48421_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "B11_F8",
+    "大类": "组合图",
+    "名称": "越障动作的原理与实景分解",
+    "风格要点": [
+      "上排并置越障原理与真实场景，下排用相邻关键帧还原动作过程。",
+      "保持视角、缩放和运动方向一致，帧间只强调接触位置的变化。"
+    ],
+    "配色": [
+      {
+        "hex": "#A8C1D5",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#EAA761",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#60919F",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#94826E",
+        "用途": "参考色 4"
+      }
+    ],
+    "direction": "运动控制与操作",
+    "tone": "多色系",
+    "tasks": [
+      "越障实验",
+      "姿态变化",
+      "关键帧"
+    ],
+    "出处": {
+      "标题": "Multi-Modal Mobility Morphobot (M4) with appendage repurposing for locomotion plasticity enhancement",
+      "第一作者": "Eric N. Sihite 等",
+      "年份": "2023",
+      "发表处": "Nature Communications",
+      "DOI": "10.1038/s41467-023-39018-y",
+      "协议": "CC BY 4.0"
+    },
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10300070.1/41467_2023_39018_Fig8_HTML.jpg",
+    "credit": "原文图 8，PMC 原图，未裁切"
+  }
+]

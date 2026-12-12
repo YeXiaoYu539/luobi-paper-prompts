@@ -25,6 +25,10 @@
         </div>
         <details class="fig-picker" id="fig-picker">
           <summary><span id="chosen-pal"></span><span class="fig-change">换配色</span></summary>
+          <div class="pal-search">
+            <input type="search" id="pal-query" aria-label="查找配色" placeholder="搜领域、图名、色系或色号" autocomplete="off">
+            <small id="pal-count" role="status"></small>
+          </div>
           <div id="pal-list" role="group" aria-label="选择配色方案"></div>
         </details>
         <div id="v-pal" aria-label="点击复制单个色值"></div>

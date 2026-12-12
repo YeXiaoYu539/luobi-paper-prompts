@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITLE}}</title>
-<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="{{DESC}}">
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{DESC}}">
@@ -82,14 +82,18 @@
     <div class="foot-base">
       <span class="signature s6">落笔 <span>·</span> 论文提示词手册</span>
       <div class="licenses"><a href="{{REPO}}/blob/main/LICENSE-CONTENT.md" target="_blank" rel="noopener">内容 CC BY 4.0</a><a href="{{REPO}}/blob/main/LICENSE" target="_blank" rel="noopener">代码 MIT</a><span>论文原图版权归原作者</span></div>
-      <span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">全站访问 <b id="busuanzi_value_site_pv"></b> 次</span>
+
+      <div class="traffic" id="traffic" data-provider="{{COUNTER}}" hidden aria-live="polite" aria-busy="true" title="网页浏览次数按域名和页面分别统计。由第三方不蒜子服务提供，可见 IP 和公开页面路径。">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+        <span class="view-numbers" hidden>全站浏览 <b class="site-views"></b> 次<span>·</span>本页 <b class="page-views"></b> 次</span>
+        <span class="view-status">正在读取浏览量</span>
+      </div>
       <a href="#top" class="to-top">返回顶部 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a>
     </div>
   </div>
 </footer>
 {{AFTER}}
 <script src="assets/site.js"></script>
-<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 {{SCRIPTS}}
 </body>
 </html>

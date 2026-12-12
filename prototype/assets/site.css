@@ -673,7 +673,6 @@ body.lock{overflow:hidden}
   .foot-main h2{font-size:16px;margin-bottom:6px}
   .foot-main a{min-height:38px}
   .licenses{order:3;width:100%;gap:4px 12px}
-  #busuanzi_container_site_pv{order:4}
   .foot-base{gap:8px 12px;padding-top:12px}
 }
 @media(max-width:420px){
@@ -689,7 +688,20 @@ body.lock{overflow:hidden}
   .foot-write>div{grid-template-rows:auto auto;grid-auto-flow:row;grid-template-columns:repeat(3,1fr)}
   .colophon p{font-size:17px}
 }
-@media print{.foot-main,.to-top,.utilities{display:none}}
+.traffic:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;line-height:1.65}
+.traffic svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.6;fill:none}
+.traffic b{font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink)}
+.view-numbers>span{margin:0 7px;color:var(--red-ink)}
+.view-status{font-size:11.5px}
+.view-numbers:not([hidden])+.view-status{padding-left:8px;border-left:1px solid var(--rule)}
+@media(max-width:1140px){
+  .traffic:not([hidden]){order:4;flex-basis:100%}
+}
+@media(max-width:420px){
+  .traffic:not([hidden]){gap:4px 5px}
+  .view-status{font-size:11px}
+}
+@media print{.foot-main,.to-top,.utilities,.traffic:not([hidden]){display:none}}
 
 /* 关于作者 */
 .au{display:grid;grid-template-columns:auto 1fr;gap:16px 22px;align-items:center;padding:24px;background:var(--sheet);border:1px solid var(--rule);border-radius:8px;box-shadow:var(--shadow)}

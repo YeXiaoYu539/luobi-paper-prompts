@@ -71,6 +71,7 @@ def check_field(directory, field):
     assert len(cited) >= 30, (source, len(cited))
     assert identities <= papers.ids, source
     assert all(p["cites"] >= 0 and p["venue"] and p["learn"] for p in records), source
+    assert all(p["author"] and "@" not in p["author"] for p in records), source
     papers.ids.update("rule=" + key for key in papers.data["rules"])
     for key, rule in papers.data["rules"].items():
         assert set(rule["yes"]) <= identities, (source, key)
@@ -80,6 +81,9 @@ def check_field(directory, field):
     keys = [fig["id"] for fig in figures]
     assert len(keys) == len(set(keys)), gallery.path
     assert [f["id"] for f in figures if f["featured"]] == field["gallery"], gallery.path
+    assert len(set(field["gallery"])) >= 30, gallery.path
+    assert all(f["出处"]["DOI"].lower() in {p["doi"].lower() for p in records}
+               for f in figures if f["featured"]), gallery.path
     gallery.ids.update(keys + ["all"])
     for fig in figures:
         gallery.ids.add("cat=" + fig["大类"])
@@ -105,9 +109,19 @@ def main():
     pages = {}
     for field in fields:
         pages.update(check_field(root / "prototype" / field["dir"], field))
+    gallery = pages[root / "prototype" / "figures.html"].data["data"]
+    assert {f["id"] for f in gallery} == {key for field in fields for key in field["gallery"]}
+    fingerprints = set()
+    for figure in gallery:
+        photo = root / "prototype" / figure["src"]
+        assert photo.read_bytes() == (root / "content" / "figures" / figure["src"]).read_bytes(), photo
+        digest = hashlib.sha256(photo.read_bytes()).hexdigest()
+        assert digest not in fingerprints, photo
+        fingerprints.add(digest)
+    print(len(fingerprints), "张不重复原图，均与源文件一致。")
     count = 0
     for path, page in pages.items():
-        assert {"top", "theme", "gh-link"} <= page.ids, path
+        assert {"top", "theme", "gh-link", "traffic"} <= page.ids, path
         expected = {root / "prototype" / field["dir"] / path.name for field in fields}
         for nav in (["切换研究领域", "浏览研究领域"] if path.name == "index.html" else ["切换研究领域"]):
             assert {(path.parent / href).resolve() for href in page.nav_links[nav]} == expected, path

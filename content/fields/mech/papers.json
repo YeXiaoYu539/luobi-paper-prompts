@@ -122,7 +122,7 @@
           "hint": "若改进来自某项干预，可以交代哪些条件保持一致，让读者清楚结果与谁相比。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -211,7 +211,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -252,7 +252,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 0,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -300,7 +300,7 @@
           "hint": "先说明已有手段能观察到什么，再点出它漏掉的过程，以及这为什么会影响判断。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -341,7 +341,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -389,7 +389,7 @@
           "hint": "可以先展示肉眼可见的变化，再选择独立指标和明确基准，检验功能恢复到什么程度。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -471,7 +471,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -512,7 +512,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -560,7 +560,7 @@
           "hint": "若研究只验证了小规模可行性，可以从试验中已出现的偏差出发，说明扩大使用规模前需要改进什么。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -601,7 +601,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -697,7 +697,7 @@
           "hint": "可以沿一项关键约束梳理已有方案，写清放宽它能带来什么，又会影响哪项原本重要的性能。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -738,7 +738,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -786,7 +786,7 @@
           "hint": "可以先定位原方案容易失效的部位，再从这个位置出发说明新的连接方式如何起作用。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -875,7 +875,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -923,7 +923,7 @@
           "hint": "可以把复杂任务拆成基本动作，从某些动作难以分开的情形切入，提出研究要回答的问题。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -971,7 +971,7 @@
           "hint": "若多个演示基于同一规律，可以先说清可调的量和它改变的结果，再点明各场景分别用到了什么。"
         }
       },
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1060,7 +1060,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1108,7 +1108,7 @@
           "hint": "可以从使用者熟悉的任务写起，指出哪一步需要额外知识，再引出研究希望降低的门槛。"
         }
       },
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1245,7 +1245,7 @@
         ]
       ],
       "examples": {},
-      "figs": 0,
+      "figs": 1,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1286,7 +1286,7 @@
         ]
       ],
       "examples": {},
-      "figs": 1,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""
@@ -1382,7 +1382,7 @@
           "hint": "收尾时可以把已验证的场景和仍依赖的实测输入放在一起，指出换到什么条件下需要重新核验。"
         }
       },
-      "figs": 0,
+      "figs": 2,
       "review": null,
       "review_items": 0,
       "arxiv": ""

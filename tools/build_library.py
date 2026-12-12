@@ -162,7 +162,7 @@ def main():
     guides = read(LIB / "guides.json")
     revisions = read(LIB / "revisions.json")
     site = read(CONTENT / "site.json")
-    site["fields"] = [f for f in site["fields"] if f["id"] not in FIELDS]
+    areas = {f["id"]: f for f in site["fields"]}
     site["soon"] = [name for name in site["soon"] if name != "电子信息"]
     comparison_file = CONTENT / "writing" / "comparisons.json"
     comparisons = read(comparison_file)
@@ -201,18 +201,23 @@ def main():
         assert len(styles) >= 3 and set(styles) <= INTRO_STYLES.keys(), styles
         comparisons[field] = dict(topic=guide["topic"], versions={
             pid: guide["openings"][style] for style, pid in list(styles.items())[:3]})
-        by_kind = []
-        for kind in ("示意图", "数据图", "组合图"):
-            ids = [f["id"] for f in image_data if f["大类"] == kind]
-            assert len(ids) == 2, (field, ids)
-            by_kind.append(ids)
-        order = [item for trio in zip(*by_kind) for item in trio]
-        a, b, c, d, e, f = order
-        site["fields"].append(dict(id=field, name=guide["name"], dir=field + "/",
-                                   gallery=order, strips=dict(intro=[a, b, c], method=[d, a, f], experiments=[e, c, b])))
+        order = [image["id"] for image in image_data]
+        assert len(set(order)) == len(order) >= 30, field
+        areas[field]["gallery"] = order
         gallery.extend(make_figure(row, papers[row["id"].split("_")[0]]) for row in image_data)
         print(guide["name"], len(papers), "篇期刊论文，", len(order), "张原图")
     assert selected == lookup.keys()
+    # 跨领域论文可同时出现在两个论文库，图数按全站实际收录量统计。
+    originals = []
+    for filename in ("figures.json", "engineering.json", "robot.json", "energy.json"):
+        originals.extend(read(CONTENT / "figures" / filename))
+    by_doi = Counter(f["出处"]["DOI"].lower() for f in originals + gallery)
+    for field in ("eng", "rcv", "energy"):
+        target = AREAS / field / "papers.json"
+        source = read(target)
+        for paper in source["papers"]:
+            paper["figs"] = by_doi[paper["doi"].lower()]
+        target.write_text(json.dumps(source, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     dump(CONTENT / "site.json", site)
     dump(comparison_file, comparisons)
     dump(CONTENT / "figures" / "library.json", gallery)
