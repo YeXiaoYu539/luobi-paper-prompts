@@ -256,6 +256,13 @@
   filter();
   render();
   const hash = location.hash;
+  if (hash.startsWith('#sample-')) {
+    const card = $(hash.slice(1));
+    if (card && cards.includes(card)) {
+      if (card.hidden) { expanded = true; filter(); }
+      card.scrollIntoView({block:'center'});
+    }
+  }
   if (hash.includes('dark')) document.documentElement.dataset.theme = 'dark';
   if (hash.includes('who')) toggleMeter(meters.querySelector('li.has'));
   if (hash.includes('all')) meters.classList.add('all');

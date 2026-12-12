@@ -3,18 +3,20 @@ id: paper-experiments
 title: 实验
 status: 草稿 v0.1（未经真实稿件测试）
 适用范围: 材料与能源 · 材料对照实验、模型验证、性能测量与能源情景分析
-依据: 工科通用语料中的 6 篇材料与能源论文
+依据: 材料与能源方向的 30 篇论文
 ---
 
 # 实验
 
 ```page
 lead: 把**观察到的变化**和**对变化的解释**分开写，让读者看得出每个判断来自哪组数据。
-meta: 依据 6 篇高引论文 | 2 份公开评审 | 草稿 v0.1
+meta: 依据 30 篇论文 | 已整理 2 份公开评审
 desc: 整理材料实验与能源评估的对照、测试条件、不确定性和机理证据。
 ref: 粘贴目标期刊上你喜欢的结果与讨论段落
 ev_intro: 实验包括性能测试、计算验证和能源系统情景分析。
-ev_em: 材料与能源 · 6 篇
+ev_em: 材料与能源 · 30 篇
+visible_meters: 3
+more_meters: 首批 6 篇的另外 7 项观察
 ```
 
 ## 提示词
@@ -58,20 +60,20 @@ ev_em: 材料与能源 · 6 篇
 ## 写法依据
 
 ```meters
+展示失败情形或研究局限|28|30|experiments.failure
+用消融或对照分析因素的作用|27|30|experiments.ablation
+至少部分报告重复性或不确定性|19|30|experiments.variance
 各项验证都对应研究主张|6|6|experiments.claims
 交代场景、对照、指标和实施细节|6|6|experiments.setup
 说明选择对照的依据|6|6|experiments.baseline
-展示失败情形或研究局限|6|6|experiments.failure
 对多数结果解释原因|5|6|experiments.why
-用消融或对照分析因素的作用|4|6|experiments.ablation
-至少部分报告重复性或不确定性|3|6|experiments.variance
 多数结果段先讲发现再给数字|2|6|experiments.first
 开头列出实验目标或待答问题|1|6|experiments.questions
 报告运行时间或计算量|1|6|experiments.runtime
 ```
 
 ```quote
-3|6|有 3 篇至少部分交代了**重复性或不确定性**。同一试样的多次测量、不同批次的独立重复和多个模型情景各有不同含义。
+19|30|有 19 篇论文符合“**至少部分报告重复性或不确定性**”这一项。同一样品的多次测量、不同批次的独立重复和模型情景区间各有不同含义，图注里要说清误差线代表什么。
 ```
 
 ```caveat

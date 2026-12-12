@@ -14,10 +14,10 @@
 <table align="center">
   <tr>
     <td align="center"><b>3</b> 个<br><sub>研究领域</sub></td>
-    <td align="center"><b>74</b> 篇<br><sub>去重论文</sub></td>
+    <td align="center"><b>98</b> 篇<br><sub>去重论文</sub></td>
     <td align="center"><b>6</b> 章<br><sub>写作范例</sub></td>
     <td align="center"><b>421</b> 条<br><sub>公开评审意见</sub></td>
-    <td align="center"><b>25</b> 张<br><sub>论文图样</sub></td>
+    <td align="center"><b>40</b> 张<br><sub>论文图样</sub></td>
   </tr>
 </table>
 
@@ -45,7 +45,7 @@
 
 ## 照着顶刊画图
 
-图表页收录 11 篇论文的 25 张图样，包含 10 张示意图、10 张数据图、5 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
+图表页收录 26 篇论文的 40 张图样，包含 15 张示意图、15 张数据图、10 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
 
 **图样和配色可以分别选。** 喜欢一张图的布局，可以沿用原配色、从另一张图借用颜色，或让智能体自行搭配。复制图片和提示词到智能体对话框，再附上自己的草图、文字或真实数据。浏览器无法直接复制图片时，页面会尝试下载 PNG。
 
@@ -65,9 +65,9 @@
 |---|---:|---:|---:|---:|---:|
 | 工科通用（14 个方向） | 44 | 34 | 11 | 324 | 12 |
 | 机器人与计算机视觉 | 37 | 30 | 9 | 127 | 16 |
-| 材料与能源 | 6 | 24 | 2 | 32 | 9 |
+| 材料与能源 | 30 | 60 | 2 | 32 | 24 |
 
-“工科通用”和“机器人与计算机视觉”共享 7 篇论文。“材料与能源”复用工科通用中的 3 篇材料论文和 3 篇能源论文，单独汇总统计。按论文编号去重后，全站共 74 篇论文、19 份公开评审文件、421 条写作与呈现类意见。范例和推荐图样也会跨领域复用。
+“工科通用”和“机器人与计算机视觉”共享 7 篇论文。“材料与能源”在原有 6 篇基础上新增 24 篇经全文核对的研究论文，覆盖 11 个方向。各章前 3 项统计覆盖 30 篇，展开可查看仅首批 6 篇有标注的项目。被引数按各领域标明的 OpenAlex 快照统计，同一篇文章的不同快照可能有差异。按论文编号去重后，全站共 98 篇论文、19 份公开评审文件、421 条写作与呈现类意见。范例和推荐图样也会跨领域复用。
 
 <p align="center"><img src="docs/images/mobile.jpg" width="820" alt="手机版：首页、引言页和图表页"></p>
 
@@ -105,7 +105,7 @@
 | 路径 | 内容 | 能否公开 |
 |---|---|---|
 | `content/fields/<领域>/paper/<章节>.md` | 六章提示词、前后对比、自查清单、写法依据。`meters` 每行第 4 列为统计规则键 | 可以 |
-| `content/fields/<领域>/papers.json` | `eng`、`rcv` 根据标注和各自的 `meta.json` 生成。`energy` 使用工科库的材料与能源子集 | 可以 |
+| `content/fields/<领域>/papers.json` | `eng`、`rcv` 根据标注和各自的 `meta.json` 生成。`energy` 合并工科库的 6 篇和 `data/energy/` 的 24 篇标注与被引快照 | 可以 |
 | `content/intro/`、`content/writing/` | 各领域引言与其余五章的中文范例、写作建议、同题开头对照。`tools/showcase.py` 按论文编号关联写法分析和出处 | 可以 |
 | `content/site.json` | 领域、推荐图样、各章配图、作者和社交账号 | 可以 |
 | `tools/build_energy.py` | 从工科论文库和已有标注生成材料与能源论文库，按适用样本重新计算统计 | 可以 |
@@ -126,8 +126,8 @@
 | `data/review_items.csv`、`data/review_stats.md` | 评审批评逐条清单和统计 | 可以 |
 | `data/extract_report.csv` | 文字提取报告 | 可以 |
 | `prototype/`、`prototype/rcv/`、`prototype/energy/` | 分别对应工科通用、机器人与计算机视觉、材料与能源，各自有首页、六章、`papers.html` 和 `figures.html` | 可以 |
-| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 9 张材料与能源图样。`img/` 保存 WebP 图片 | 图片按原许可署名 |
-| `prototype/assets/offline-images.js` | 构建生成的 25 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
+| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 24 张材料与能源图样。`img/` 保存 WebP 和 JPEG 图片 | 图片按原许可署名 |
+| `prototype/assets/offline-images.js` | 构建生成的 40 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
 | `figures/初筛候选/` | 从 17 篇 CC 许可论文抽出的 58 张候选图的筛选页 | 仅本地 |
 | `prototype/screenshots/` | 样张的电脑版和手机版截图（旧版截图在 `_archive/`） | 可以 |
 | `docs/images/` | 本说明里的网站截图（截图中的论文原图按原论文的 CC BY 4.0 许可使用） | 可以 |

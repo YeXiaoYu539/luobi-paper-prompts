@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的结论或讨论部分">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="../conclusion.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/conclusion.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="../energy/conclusion.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="../energy/conclusion.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
-  <div class="samples"><article class="sample" data-key="A02" data-style="界定范围" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="列举有代表性的验证条件，再点出这些场景共有的前提，帮助读者判断能否迁移。">
+  <div class="samples"><article class="sample" id="sample-A02" data-key="A02" data-style="界定范围" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="列举有代表性的验证条件，再点出这些场景共有的前提，帮助读者判断能否迁移。">
   <div class="sample-tag"><b>界定范围</b><span>定位与状态估计</span></div>
   <h3 class="s6">从验证过的场景中提炼适用前提</h3>
   <p class="sample-text">从公路行驶到手持设备采集，点到点配准在不同平台上均可沿用同一组参数。应用这一方法的前提是，传感器在运动过程中按时间顺序连续采集点云。</p>
@@ -94,7 +94,7 @@
     <span>Ignacio Vizzo 等 · IEEE RA-L · 2023</span><a href="papers.html#A02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B01" data-style="回应局限" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="从一个具体失效场景出发，说明现有方法缺少什么信息，再提出可以检验的改进方向。">
+<article class="sample" id="sample-B01" data-key="B01" data-style="回应局限" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="从一个具体失效场景出发，说明现有方法缺少什么信息，再提出可以检验的改进方向。">
   <div class="sample-tag"><b>回应局限</b><span>运动控制与操作</span></div>
   <h3 class="s6">让改进方向对应一次具体的失效</h3>
   <p class="sample-text">在狭窄断崖前，遮挡可能使机器人误把地面视为连续平面，进而踏空。后续可显式估计地形的不确定性，并检验机器人能否在落脚前主动探测地面。</p>
@@ -112,7 +112,7 @@
     <span>Takahiro Miki 等 · Science Robotics · 2022</span><a href="papers.html#B01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C02" data-style="回扣问题" data-dir="计算机视觉" data-kind="会议" data-hint="回到开篇提出的问题，用最有解释力的发现作答，并标明哪些解释仍属于假设。">
+<article class="sample" id="sample-C02" data-key="C02" data-style="回扣问题" data-dir="计算机视觉" data-kind="会议" data-hint="回到开篇提出的问题，用最有解释力的发现作答，并标明哪些解释仍属于假设。">
   <div class="sample-tag"><b>回扣问题</b><span>计算机视觉</span></div>
   <h3 class="s6">把实验发现放回开篇的科学问题</h3>
   <p class="sample-text">语言中的词通常具有语义，随机截取的图块却未必如此。即便如此，模型仍能从少量可见图块重建复杂场景。这提示我们，像素重建任务也可能促使模型学习视觉概念。</p>
@@ -130,7 +130,7 @@
     <span>Kaiming He 等 · CVPR · 2022</span><a href="papers.html#C02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="A03" data-style="细化展望" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="把尚未解决的问题写成可研究的具体问题，说明分析结果将如何指导下一步设计。">
+<article class="sample" id="sample-A03" data-key="A03" data-style="细化展望" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="把尚未解决的问题写成可研究的具体问题，说明分析结果将如何指导下一步设计。">
   <div class="sample-tag"><b>细化展望</b><span>定位与状态估计</span></div>
   <h3 class="s6">把未来工作写成可以验证的研究问题</h3>
   <p class="sample-text">当部分传感器失效时，哪些状态仍能由剩余观测确定？后续将分析不同退化条件下的可观性，并据此设计能在线判断各状态可观程度的估计器。</p>
@@ -334,6 +334,6 @@
 
 <script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/section.js?v=508652765a"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

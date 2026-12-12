@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的实验部分">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="../experiments.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/experiments.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="../energy/experiments.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="../energy/experiments.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
-  <div class="samples"><article class="sample" data-key="A01" data-style="公平对照" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="先界定要比较的能力，说明各方案的设置差异，以及为保证可比性做了哪些调整。">
+  <div class="samples"><article class="sample" id="sample-A01" data-key="A01" data-style="公平对照" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="先界定要比较的能力，说明各方案的设置差异，以及为保证可比性做了哪些调整。">
   <div class="sample-tag"><b>公平对照</b><span>定位与状态估计</span></div>
   <h3 class="s6">在报告结果前说明如何统一比较条件</h3>
   <p class="sample-text">本实验比较里程计本身的定位精度。考虑到 FAST-LIO2 不含回环校正，我们在 LILI-OM 和 LIO-SAM 中关闭回环模块，保留滑动窗口优化等其余功能。</p>
@@ -94,7 +94,7 @@
     <span>Wei Dong Xu 等 · IEEE TRO · 2022</span><a href="papers.html#A01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B09" data-style="分步定位" data-dir="运动控制与操作" data-kind="会议" data-hint="把完整任务拆成可观察的阶段，用同一批样本的分步结果找出表现下降最明显的环节。">
+<article class="sample" id="sample-B09" data-key="B09" data-style="分步定位" data-dir="运动控制与操作" data-kind="会议" data-hint="把完整任务拆成可观察的阶段，用同一批样本的分步结果找出表现下降最明显的环节。">
   <div class="sample-tag"><b>分步定位</b><span>运动控制与操作</span></div>
   <h3 class="s6">分步报告成功率看清任务卡在哪里</h3>
   <p class="sample-text">在开杯盖任务中，机器人每次都能推倒杯子，随后有 96% 的试验成功抓起杯子，最终有 84% 打开杯盖。与抓取相比，撬开杯盖这一步损失了更多成功样本。</p>
@@ -112,7 +112,7 @@
     <span>Tony Z. Zhao 等 · RSS · 2023</span><a href="papers.html#B09">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B02" data-style="拆解失败" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="给出总体表现后，按有记录的原因拆解失败样本，区分直接观察和仍待验证的推测。">
+<article class="sample" id="sample-B02" data-key="B02" data-style="拆解失败" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="给出总体表现后，按有记录的原因拆解失败样本，区分直接观察和仍待验证的推测。">
   <div class="sample-tag"><b>拆解失败</b><span>运动控制与操作</span></div>
   <h3 class="s6">把失利场次按实际原因分开统计</h3>
   <p class="sample-text">Swift 在 25 场比赛中赢得 15 场。在失利的 10 场中，4 场与对手相撞，4 场撞上赛门，另有 2 场因速度落后而失利。碰撞是这组比赛中最常见的失利原因。</p>
@@ -130,7 +130,7 @@
     <span>Elia Kaufmann 等 · Nature · 2023</span><a href="papers.html#B02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C03" data-style="呈现代价" data-dir="计算机视觉" data-kind="领域期刊" data-hint="在相同测试条件下并列报告收益和代价，让读者判断不同配置各自适合什么需求。">
+<article class="sample" id="sample-C03" data-key="C03" data-style="呈现代价" data-dir="计算机视觉" data-kind="领域期刊" data-hint="在相同测试条件下并列报告收益和代价，让读者判断不同配置各自适合什么需求。">
   <div class="sample-tag"><b>呈现代价</b><span>计算机视觉</span></div>
   <h3 class="s6">把质量提升与速度变化放在一起看</h3>
   <p class="sample-text">在 Mip-NeRF360 上，迭代次数从 7 千增至 3 万后，峰值信噪比从 25.60 dB 升至 27.21 dB，渲染速度则从每秒 160 帧降至 134 帧。</p>
@@ -224,7 +224,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>呈现实验结果</em></div>
-  <div class="fstrip"><a href="figures.html#B02_FED2"><span class="plate"><img src="../img/B02_FED2.webp" alt="三维轨迹图（半透明对比）" loading="lazy"></span><span class="s6">三维轨迹图（半透明对比）<small>Nature · 2023</small></span></a><a href="figures.html#B03_F5"><span class="plate"><img src="../img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="../img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#B02_FED2"><span class="plate"><img src="../img/B02_FED2.webp" alt="三维轨迹图（半透明对比）" loading="lazy"></span><span class="s6">三维轨迹图（半透明对比）<small>Nature · 2023</small></span></a><a href="figures.html#B03_F5"><span class="plate"><img src="../img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="../img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -343,6 +343,6 @@
 
 <script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/section.js?v=508652765a"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

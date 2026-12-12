@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的引言">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="../intro.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/intro.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="../energy/intro.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="../energy/intro.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -82,7 +82,7 @@
       <p>以下是同一假设课题的三段开头，均由落笔编写。</p>
       <div class="compare-grid"><article><h3>现实场景</h3><p>巡检机器人进入隧道后，既要持续记录衬砌表面的缺陷，也要确定每处缺陷的位置。卫星信号中断后，机载传感器需要在重复的隧道结构中辨认机器人沿途的位置变化。</p><button class="adopt" data-example="A01">借鉴这种写法</button></article><article><h3>质疑假设</h3><p>扫描匹配的残差很小，机器人的位置就一定准确吗？在侧壁平直的隧道中，沿轴向稍微移动点云，墙面之间的距离几乎不变，位置误差也就很难从残差中看出来。</p><button class="adopt" data-example="B01">借鉴这种写法</button></article><article><h3>科学问题</h3><p>同样的隧道路段、相同的行驶速度下，加入反射强度信息能否减少里程计沿轴向的漂移？要回答这个问题，需要在同一批激光观测上比较两种方法。</p><button class="adopt" data-example="B02">借鉴这种写法</button></article></div>
     </dialog></div>
-  <div class="samples"><article class="sample" data-key="A12" data-style="技术机会" data-dir="定位与状态估计" data-kind="综合类期刊" data-hint="可以从现有工具已经具备的能力切入，找出流程里抵消这一优势的环节，再引出改进思路。">
+  <div class="samples"><article class="sample" id="sample-A12" data-key="A12" data-style="技术机会" data-dir="定位与状态估计" data-kind="综合类期刊" data-hint="可以从现有工具已经具备的能力切入，找出流程里抵消这一优势的环节，再引出改进思路。">
   <div class="sample-tag"><b>技术机会</b><span>定位与状态估计</span></div>
   <h3 class="s6">从雷达逐点采样中发现提速的机会</h3>
   <p class="sample-text">行人突然进入车道时，激光雷达可能已经采到了运动中的目标，检测程序却还在等这一帧点云收齐。既然雷达能以微秒级的时间间隔持续测距，能否让每个新到达的测量点都参与运动判断？</p>
@@ -100,7 +100,7 @@
     <span>Huajie Wu 等 · Nature Communications · 2024</span><a href="papers.html#A12">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B09" data-style="现实场景" data-dir="运动控制与操作" data-kind="会议" data-hint="可以选一个读者容易想象的例子，先让人看清难在哪，再回到同一个例子解释方法选择。">
+<article class="sample" id="sample-B09" data-key="B09" data-style="现实场景" data-dir="运动控制与操作" data-kind="会议" data-hint="可以选一个读者容易想象的例子，先让人看清难在哪，再回到同一个例子解释方法选择。">
   <div class="sample-tag"><b>现实场景</b><span>运动控制与操作</span></div>
   <h3 class="s6">用打开调料杯的动作讲清操作难点</h3>
   <p class="sample-text">要撬开一个调料杯的盖子，机器人的一只夹爪得先稳住杯身，另一只夹爪再沿杯缘找到能伸进去的缝隙。指尖偏了几毫米就可能错过杯盖，而撬动时杯身的形变又会改变下一步的接触位置。</p>
@@ -118,7 +118,7 @@
     <span>Tony Z. Zhao 等 · RSS · 2023</span><a href="papers.html#B09">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B12" data-style="科学问题" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以从熟悉的现象追问成因，比较几种可能的解释，再找出能让这些解释产生不同预测的条件。">
+<article class="sample" id="sample-B12" data-key="B12" data-style="科学问题" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以从熟悉的现象追问成因，比较几种可能的解释，再找出能让这些解释产生不同预测的条件。">
   <div class="sample-tag"><b>科学问题</b><span>运动控制与操作</span></div>
   <h3 class="s6">从动物换步的现象追问背后机制</h3>
   <p class="sample-text">马在加速时会从慢步转为快步，随后又开始奔跑。什么决定了它在何时切换步态？减少能量消耗和降低肢体承受的峰值载荷都是可能的解释，但遇到需要跨越的沟隙时，避免跌倒也可能影响步态选择。</p>
@@ -136,7 +136,7 @@
     <span>Milad Shafiee 等 · Nature Communications · 2024</span><a href="papers.html#B12">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C02" data-style="质疑假设" data-dir="计算机视觉" data-kind="会议" data-hint="可以比较同一种做法在不同对象上的表现，把影响效果的差异写成后续设计的理由。">
+<article class="sample" id="sample-C02" data-key="C02" data-style="质疑假设" data-dir="计算机视觉" data-kind="会议" data-hint="可以比较同一种做法在不同对象上的表现，把影响效果的差异写成后续设计的理由。">
   <div class="sample-tag"><b>质疑假设</b><span>计算机视觉</span></div>
   <h3 class="s6">追问同一种训练方法为何表现不同</h3>
   <p class="sample-text">补全一句话中缺失的词，往往需要理解整句话的意思。补全照片上缺失的一小块草地，沿用周围的颜色和纹理就可能足够。相同的遮蔽任务，究竟在多大程度上要求模型理解图像中的内容？</p>
@@ -154,7 +154,7 @@
     <span>Kaiming He 等 · CVPR · 2022</span><a href="papers.html#C02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C09" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="会议" data-hint="可以围绕最接近的一项工作展开，写清它解决了什么，再指出在哪些条件下仍有改进空间。">
+<article class="sample" id="sample-C09" data-key="C09" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="会议" data-hint="可以围绕最接近的一项工作展开，写清它解决了什么，再指出在哪些条件下仍有改进空间。">
   <div class="sample-tag"><b>方法瓶颈</b><span>计算机视觉</span></div>
   <h3 class="s6">从最接近的工作找出值得改进的一步</h3>
   <p class="sample-text">即使拍摄视角或光照发生变化，SuperGlue 也能利用两幅图像中的上下文找到对应点。在相机持续跟踪中，系统需要反复完成匹配。对于画面高度重叠、对应关系清楚的图像，能否提前结束计算？</p>
@@ -172,7 +172,7 @@
     <span>Philipp Lindenberger 等 · ICCV · 2023</span><a href="papers.html#C09">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="A01" data-style="现实场景" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="可以从实际使用者需要同时完成的任务写起，说明资源限制给各个环节带来的具体困难。">
+<article class="sample" id="sample-A01" data-key="A01" data-style="现实场景" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="可以从实际使用者需要同时完成的任务写起，说明资源限制给各个环节带来的具体困难。">
   <div class="sample-tag"><b>现实场景</b><span>定位与状态估计</span></div>
   <h3 class="s6">从机器人边走边建图的需求写起</h3>
   <p class="sample-text">机器人进入陌生环境时，需要随时知道自己在哪里，也要看清前方哪些地方可以通行。激光雷达每秒送来数十万甚至上百万个测量点，机载计算机得在处理新数据的同时，持续更新周围的地图。</p>
@@ -190,7 +190,7 @@
     <span>Wei Dong Xu 等 · IEEE TRO · 2022</span><a href="papers.html#A01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B01" data-style="质疑假设" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以用一个具体反例检验已有方法共同依赖的前提，借此说明你的研究为什么要重新考虑这个前提。">
+<article class="sample" id="sample-B01" data-key="B01" data-style="质疑假设" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以用一个具体反例检验已有方法共同依赖的前提，借此说明你的研究为什么要重新考虑这个前提。">
   <div class="sample-tag"><b>质疑假设</b><span>运动控制与操作</span></div>
   <h3 class="s6">用野外的反例检验地图可靠的假设</h3>
   <p class="sample-text">四足机器人穿过草地时，深度相机测到的草尖高度可能与足部真正落地的位置相差很远。如果控制器把地图上的每一处隆起都当成坚实的落脚点，再精细的步态规划也可能出错。</p>
@@ -208,7 +208,7 @@
     <span>Takahiro Miki 等 · Science Robotics · 2022</span><a href="papers.html#B01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B02" data-style="科学问题" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以把宽泛的研究目标改写成一个能用实验回答的问题，点明比较对象和决定比较是否公平的条件。">
+<article class="sample" id="sample-B02" data-key="B02" data-style="科学问题" data-dir="运动控制与操作" data-kind="综合类期刊" data-hint="可以把宽泛的研究目标改写成一个能用实验回答的问题，点明比较对象和决定比较是否公平的条件。">
   <div class="sample-tag"><b>科学问题</b><span>运动控制与操作</span></div>
   <h3 class="s6">把能否追上人类冠军变成可检验的问题</h3>
   <p class="sample-text">在虚拟赛场上，强化学习策略已经能与顶尖选手较量。换到真实的无人机赛道，如果拿掉场外定位系统，让自主飞行器和人类飞手都只凭机载信息判断航向，双方的圈速还会有多大差距？</p>
@@ -226,7 +226,7 @@
     <span>Elia Kaufmann 等 · Nature · 2023</span><a href="papers.html#B02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C01" data-style="技术机会" data-dir="计算机视觉" data-kind="会议" data-hint="可以从相邻领域已经实现的能力写起，说明把它引入你的研究时，哪些条件需要重新考虑。">
+<article class="sample" id="sample-C01" data-key="C01" data-style="技术机会" data-dir="计算机视觉" data-kind="会议" data-hint="可以从相邻领域已经实现的能力写起，说明把它引入你的研究时，哪些条件需要重新考虑。">
   <div class="sample-tag"><b>技术机会</b><span>计算机视觉</span></div>
   <h3 class="s6">从语言模型的提示能力想到图像分割</h3>
   <p class="sample-text">一段简短的提示就能让语言模型处理新的任务。图像分割也有类似的需求，例如在一张从未见过的照片上，用户只需点一下感兴趣的物体，模型就能沿着它的轮廓把它分出来。</p>
@@ -244,7 +244,7 @@
     <span>Alexander Kirillov 等 · ICCV · 2023</span><a href="papers.html#C01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C03" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="领域期刊" data-hint="可以并列不同路线各自擅长的部分，从难以兼顾的目标引出你的方案，并说明如何判断它有没有做到。">
+<article class="sample" id="sample-C03" data-key="C03" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="领域期刊" data-hint="可以并列不同路线各自擅长的部分，从难以兼顾的目标引出你的方案，并说明如何判断它有没有做到。">
   <div class="sample-tag"><b>方法瓶颈</b><span>计算机视觉</span></div>
   <h3 class="s6">用两条技术路线的取舍引出新方法</h3>
   <p class="sample-text">从多张照片重建场景时，网格和点云便于快速绘制，连续辐射场则便于通过优化还原场景细节。难点在于，渲染连续辐射场往往需要沿视线反复采样，用户每变换一次视角，都要为此付出计算代价。</p>
@@ -340,7 +340,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>交代问题与研究思路</em></div>
-  <div class="fstrip"><a href="figures.html#B02_F2"><span class="plate"><img src="../img/B02_F2.webp" alt="系统总览图（底色分区）" loading="lazy"></span><span class="s6">系统总览图（底色分区）<small>Nature · 2023</small></span></a><a href="figures.html#A11_F1"><span class="plate"><img src="../img/A11_F1.webp" alt="方法总览图（数据 + 网络两栏）" loading="lazy"></span><span class="s6">方法总览图（数据 + 网络两栏）<small>Nature Machine Intelligence · 2022</small></span></a><a href="figures.html#B13_F1"><span class="plate"><img src="../img/B13_F1.webp" alt="方法框架图（彩色描边分模块）" loading="lazy"></span><span class="s6">方法框架图（彩色描边分模块）<small>Nature Communications · 2025</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#B02_F2"><span class="plate"><img src="../img/B02_F2.webp" alt="系统总览图（底色分区）" loading="lazy"></span><span class="s6">系统总览图（底色分区）<small>Nature · 2023</small></span></a><a href="figures.html#A11_F1"><span class="plate"><img src="../img/A11_F1.webp" alt="方法总览图（数据 + 网络两栏）" loading="lazy"></span><span class="s6">方法总览图（数据 + 网络两栏）<small>Nature Machine Intelligence · 2022</small></span></a><a href="figures.html#B13_F1"><span class="plate"><img src="../img/B13_F1.webp" alt="方法框架图（彩色描边分模块）" loading="lazy"></span><span class="s6">方法框架图（彩色描边分模块）<small>Nature Communications · 2025</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -464,6 +464,6 @@
 
 <script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/section.js?v=508652765a"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

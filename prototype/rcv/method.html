@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的方法部分">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="../method.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/method.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="../energy/method.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="../energy/method.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
-  <div class="samples"><article class="sample" data-key="A02" data-style="顺序展开" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="先沿着输入到输出的顺序概括全流程，后文沿用相同的环节名称展开细节。">
+  <div class="samples"><article class="sample" id="sample-A02" data-key="A02" data-style="顺序展开" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="先沿着输入到输出的顺序概括全流程，后文沿用相同的环节名称展开细节。">
   <div class="sample-tag"><b>顺序展开</b><span>定位与状态估计</span></div>
   <h3 class="s6">先带读者走完一遍数据处理流程</h3>
   <p class="sample-text">每收到一帧点云，系统先根据预测运动校正扫描畸变，再对点云降采样。随后，系统在局部地图中查找对应点，通过稳健的点到点配准估计当前位姿，并更新地图。</p>
@@ -94,7 +94,7 @@
     <span>Ignacio Vizzo 等 · IEEE RA-L · 2023</span><a href="papers.html#A02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B09" data-style="解释选型" data-dir="运动控制与操作" data-kind="会议" data-hint="先说明方案需要满足的实际约束，再用这些约束解释关键选型和后续改动。">
+<article class="sample" id="sample-B09" data-key="B09" data-style="解释选型" data-dir="运动控制与操作" data-kind="会议" data-hint="先说明方案需要满足的实际约束，再用这些约束解释关键选型和后续改动。">
   <div class="sample-tag"><b>解释选型</b><span>运动控制与操作</span></div>
   <h3 class="s6">从实际约束推导硬件选择的理由</h3>
   <p class="sample-text">为了控制购置成本并方便实验室自行维修，我们选用配有平行夹爪的模块化机械臂。为让操作者看清夹持位置，我们重新设计了镂空指爪，并在接触面贴上防滑胶带。</p>
@@ -112,7 +112,7 @@
     <span>Tony Z. Zhao 等 · RSS · 2023</span><a href="papers.html#B09">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="A03" data-style="补足背景" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="照顾跨领域读者，先用直观语言解释核心量从哪里来、表示什么，再引出模型。">
+<article class="sample" id="sample-A03" data-key="A03" data-style="补足背景" data-dir="定位与状态估计" data-kind="领域期刊" data-hint="照顾跨领域读者，先用直观语言解释核心量从哪里来、表示什么，再引出模型。">
   <div class="sample-tag"><b>补足背景</b><span>定位与状态估计</span></div>
   <h3 class="s6">先解释观测量的含义再进入建模</h3>
   <p class="sample-text">接收机根据卫星信号的传播时间估算距离，所得伪距还包含钟差等影响。多普勒频移则反映卫星与接收机之间的径向相对运动。下文将分别为这两类观测建立误差模型。</p>
@@ -130,7 +130,7 @@
     <span>Shaozu Cao 等 · IEEE TRO · 2022</span><a href="papers.html#A03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C02" data-style="说明分工" data-dir="计算机视觉" data-kind="会议" data-hint="交代各模块接收和传递的内容，说明把某项操作放在这个环节的具体好处。">
+<article class="sample" id="sample-C02" data-key="C02" data-style="说明分工" data-dir="计算机视觉" data-kind="会议" data-hint="交代各模块接收和传递的内容，说明把某项操作放在这个环节的具体好处。">
   <div class="sample-tag"><b>说明分工</b><span>计算机视觉</span></div>
   <h3 class="s6">用模块之间的分工解释计算开销</h3>
   <p class="sample-text">编码器只处理保留下来的图块，因此计算量随可见图块数减少。到了解码阶段，我们才在缺失位置补入掩码标记，由轻量解码器结合位置信息重建像素。</p>
@@ -223,7 +223,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>展示方法与设计</em></div>
-  <div class="fstrip"><a href="figures.html#A11_FED2"><span class="plate"><img src="../img/A11_FED2.webp" alt="网络结构图（虚线分组）" loading="lazy"></span><span class="s6">网络结构图（虚线分组）<small>Nature Machine Intelligence · 2022</small></span></a><a href="figures.html#A12_F3"><span class="plate"><img src="../img/A12_F3.webp" alt="原理示意图（三联极简）" loading="lazy"></span><span class="s6">原理示意图（三联极简）<small>Nature Communications · 2024</small></span></a><a href="figures.html#B03_F1"><span class="plate"><img src="../img/B03_F1.webp" alt="模型结构图（时间展开、极简）" loading="lazy"></span><span class="s6">模型结构图（时间展开、极简）<small>Nature · 2025</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#A11_FED2"><span class="plate"><img src="../img/A11_FED2.webp" alt="网络结构图（虚线分组）" loading="lazy"></span><span class="s6">网络结构图（虚线分组）<small>Nature Machine Intelligence · 2022</small></span></a><a href="figures.html#A12_F3"><span class="plate"><img src="../img/A12_F3.webp" alt="原理示意图（三联极简）" loading="lazy"></span><span class="s6">原理示意图（三联极简）<small>Nature Communications · 2024</small></span></a><a href="figures.html#B03_F1"><span class="plate"><img src="../img/B03_F1.webp" alt="模型结构图（时间展开、极简）" loading="lazy"></span><span class="s6">模型结构图（时间展开、极简）<small>Nature · 2025</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -338,6 +338,6 @@
 
 <script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/section.js?v=508652765a"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

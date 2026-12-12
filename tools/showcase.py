@@ -36,6 +36,22 @@ def writing_library(root, field):
             if path.stem == field["id"]:
                 preferred.append(item["id"])
     examples["intro"] = [intro[key] for key in dict.fromkeys(preferred + list(intro)) if key in papers]
+    # 新论文的范例与标注保存在同一记录中，每章首屏优先覆盖不同方向。
+    fresh = {}
+    for paper in papers.values():
+        for chapter, entry in paper.get("examples", {}).items():
+            item = dict(entry, id=paper["id"])
+            if chapter == "intro":
+                item["style"] = INTRO_STYLES[item["style"]]
+            fresh.setdefault(chapter, []).append(item)
+    for chapter, entries in fresh.items():
+        seen = set()
+        first, rest = [], []
+        for item in entries:
+            group = item["id"][:2] if field["id"] == "energy" else papers[item["id"]]["dir"]
+            (rest if group in seen else first).append(item)
+            seen.add(group)
+        examples[chapter] = first + examples.get(chapter, []) + rest
     for chapter, items in examples.items():
         keys = [item["id"] for item in items]
         if not keys or len(keys) != len(set(keys)) or not set(keys) <= papers.keys():
@@ -78,7 +94,7 @@ def examples_html(items, chapter, papers):
         label = escape(paper["name"] or paper["short"])
         venue = escape(paper["vshort"])
         url = "https://doi.org/" + escape(paper["doi"]) if paper["doi"] else "https://arxiv.org/abs/" + escape(paper["arxiv"])
-        cards.append(f"""<article class="sample" data-key="{key}" data-style="{escape(style)}" data-dir="{escape(paper['dir'])}" data-kind="{escape(paper['vtype'])}" data-hint="{escape(item['hint'])}">
+        cards.append(f"""<article class="sample" id="sample-{key}" data-key="{key}" data-style="{escape(style)}" data-dir="{escape(paper['dir'])}" data-kind="{escape(paper['vtype'])}" data-hint="{escape(item['hint'])}">
   <div class="sample-tag"><b>{escape(style)}</b><span>{escape(paper['dir'])}</span></div>
   <h3 class="s6">{title}</h3>
   <p class="sample-text">{escape(item['example'])}</p>
@@ -114,6 +130,8 @@ def load_figures(root):
             figure.update(tags[figure["id"]])
             figure["credit"] = "从原文裁切"
         figure["brief"] = FIGURE_BRIEFS[figure["大类"]]
+        figure["image"] = figure["id"] + (".jpg" if figure.get("sourceUrl") else ".webp")
+        figure.pop("提示词", None)
     return figures
 
 

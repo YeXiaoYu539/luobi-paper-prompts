@@ -1,0 +1,372 @@
+[
+  {
+    "id": "EC01",
+    "doi": "10.1038/s41586-023-06784-0",
+    "pmcid": "PMC10733143",
+    "title": "Homogenizing out-of-plane cation composition in perovskite solar cells",
+    "author": "Zheng Liang 等",
+    "venue": "Nature",
+    "year": 2023,
+    "dir": "钙钛矿光伏",
+    "name": "钙钛矿薄膜的组分均匀化",
+    "desc": "沿薄膜厚度追踪阳离子分布，用添加剂调节结晶过程，检验器件效率和稳定性。",
+    "learn": {
+      "摘要": "从掺铯的晶格优势转到阳离子偏析，交代如何看见、如何缓解偏析，最后只报经认证的稳态效率。",
+      "引言": "先肯定甲脒和铯混合带来的好处，再追问不均匀的相分布在哪里、对器件效率有多大影响。",
+      "相关工作": "把钝化和组分调整两类提效工作放在一起，随后聚焦含铯体系中已有报道的偏析和长期衰减风险。",
+      "方法": "把膜厚方向分成表面、内部和底部，逐处比较晶面间距，配合深度剖析判断铯在哪里富集。",
+      "实验": "对未封装器件写明气氛和最大功率点跟踪时长，另报封装器件的湿热和热循环结果，便于分别比较。",
+      "结论": "用热循环后两组器件的效率保持率结束验证，再回到抑制相分离对器件走向实际应用的意义。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.titles",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact",
+      "conclusion.number"
+    ],
+    "examples": {
+      "intro": {
+        "style": "gap",
+        "title": "从掺铯的好处追问偏析发生在哪里",
+        "example": "在钙钛矿中混入铯有助于改善晶格结构，但阳离子偏析可能加快器件衰减。偏析主要发生在薄膜的什么位置？这种空间分布又会怎样影响光电转换效率？",
+        "hint": "先写清常用做法带来的收益，再从已知风险中提炼出你的研究能直接回答的问题。"
+      },
+      "experiments": {
+        "style": "条件对照",
+        "title": "让效率保持率带上完整的测试条件",
+        "example": "在氮气中对未封装器件连续跟踪最大功率点。运行 2500 小时后，经添加剂处理的器件仍保持初始效率的 92%，对照器件则降至初始效率的约 80%。",
+        "hint": "让读者看清样品状态、测试环境和持续时间，说明比例以什么为基准，再对照各组结果。"
+      }
+    }
+  },
+  {
+    "id": "EC02",
+    "doi": "10.1038/s41467-023-37526-5",
+    "pmcid": "PMC10063688",
+    "title": "19.31% binary organic solar cell and low non-radiative recombination enabled by non-monotonic intermediate state transition",
+    "author": "Jiehao Fu 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "有机光伏",
+    "name": "成膜过程中的分子聚集调控",
+    "desc": "利用结晶调节剂使分子聚集先增强再减弱，研究有机太阳能电池的非辐射复合损失。",
+    "learn": {
+      "摘要": "用先增强、再减弱解释非单调的聚集过程，把最高效率和更低损失分别写回各自的材料体系。",
+      "引言": "从有机电池与钙钛矿电池的认证效率差距切入，逐步把提效问题缩小到成膜时如何控制分子聚集。",
+      "相关工作": "回顾溶剂添加剂在富勒烯体系中的作用，再说明低挥发性添加剂为何会让非富勒烯受体过度聚集。",
+      "方法": "把旋涂中的原位光谱与成膜后的掠入射散射测量配对，分别观察聚集过程和最终分子堆积方式。",
+      "实验": "比较两种添加剂时，同时列出每组最佳效率和各自 33 个器件的均值与标准差，便于判断结果是否稳定。",
+      "结论": "先解释调节结晶为何能避免过度聚集，再分别列举两种材料组合在效率和非辐射损失上的突出表现。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "method.titles",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact",
+      "conclusion.number"
+    ],
+    "examples": {
+      "abstract": {
+        "style": "过程释义",
+        "title": "用先后两个动作讲清非单调变化",
+        "example": "我们引入结晶调节剂，使分子聚集在成膜过程中先增强、再减弱，缓解了受体的过度聚集。采用这一策略的 PM6:BTP-eC9 电池最高效率为 19.31%，认证效率为 18.93%。",
+        "hint": "把抽象的过程名称换成能观察到的变化顺序，再给出对应体系的结果和测量方式。"
+      },
+      "conclusion": {
+        "style": "分组收束",
+        "title": "把各项最佳结果写回对应的材料组合",
+        "example": "调节成膜过程中的分子聚集，有助于兼顾效率和非辐射复合损失。PM6:BTP-eC9 电池的效率达到 19.31%，而 PM1:BTP-eC9 电池的非辐射损失低至 0.168 eV。",
+        "hint": "若不同指标的最佳值出自不同样品，分别点明归属，再提炼这些结果共同支持的判断。"
+      }
+    }
+  },
+  {
+    "id": "EC03",
+    "doi": "10.1038/s41467-022-31016-w",
+    "pmcid": "PMC9192601",
+    "title": "Hydrogenated Cs2AgBiBr6 for significantly improved efficiency of lead-free inorganic double perovskite solar cell",
+    "author": "Zeyu Zhang 等",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "dir": "钙钛矿光伏",
+    "name": "无铅双钙钛矿薄膜氢化",
+    "desc": "对无铅双钙钛矿薄膜进行氢化，考察带隙、载流子输运和太阳能电池效率的变化。",
+    "learn": {
+      "摘要": "把宽带隙限制吸光写在前面，随后给出氢化前后的带隙和器件最高效率，用原子占位解释变化。",
+      "引言": "从去铅和稳定性需求引出双钙钛矿，再把材料选择的理由与器件仍受吸光不足制约的矛盾写清。",
+      "相关工作": "分开梳理改善载流子输运与缩小带隙两条路线，借单晶处理条件说明将成果移到旋涂薄膜的困难。",
+      "方法": "从氢化装置示意图交代处理过程，单列氢扩散系数的求法，让处理时长和薄膜内的氢分布相互对应。",
+      "实验": "用外量子效率积分得到的电流核对短路电流，再分环境报告稳定性，展示水汽暴露时的效率损失。",
+      "结论": "从吸收边变化写到载流子迁移率和寿命，最后落到器件表现，并为稳定性判断保留工作环境条件。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "related.closest",
+      "method.fig",
+      "method.titles",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact",
+      "conclusion.number",
+      "conclusion.limits"
+    ],
+    "examples": {
+      "related": {
+        "style": "条件迁移",
+        "title": "从单晶成果写到薄膜应用的障碍",
+        "example": "Li 等在高压下将双钙钛矿单晶的带隙从 2.19 eV 降至 1.7 eV，但卸压后带隙很快恢复。用于太阳能电池的旋涂薄膜，还需要能在器件工作条件下维持这种变化的处理方法。",
+        "hint": "交代前人取得效果时依赖的条件，再说明目标场景能否提供这些条件，指出迁移的困难。"
+      }
+    }
+  },
+  {
+    "id": "EC04",
+    "doi": "10.1038/s41467-022-31660-2",
+    "pmcid": "PMC9270335",
+    "title": "Subnanometric Ru clusters with upshifted D band center improve performance for alkaline hydrogen evolution reaction",
+    "author": "Qi Hu 等",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "dir": "电催化制氢",
+    "name": "钌团簇的尺寸与析氢活性",
+    "desc": "比较单原子、亚纳米团簇和较大钌颗粒，探究颗粒尺寸怎样影响水解离与碱性析氢。",
+    "learn": {
+      "摘要": "先划出单原子和较大颗粒之间研究较少的尺寸范围，再给出同一过电位下的转换频率及相对铂碳的倍数。",
+      "引言": "从同一铂碳催化剂在酸碱环境中的速率差异切入，把碱性析氢的困难定位到额外的水解离步骤。",
+      "相关工作": "沿着金属利用率和水解离能力两条线比较颗粒与单原子，借已有单原子研究引出考察中间尺寸的理由。",
+      "方法": "说明不同粒径样品如何保持相同负载量，并交代用一氧化碳氧化电荷估计活性面积所依据的假设。",
+      "实验": "把同一批钌催化剂移到酸性电解液中复测，利用活性排序的反转，检验水解离对碱性析氢的作用。",
+      "结论": "先用转换频率概括位点活性，再用大电流下的持续运行讨论应用潜力，分别回应机理和实用性。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "related.closest",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact",
+      "conclusion.number"
+    ],
+    "examples": {
+      "abstract": {
+        "style": "定量比较",
+        "title": "给出催化活性倍数和对应的测试点",
+        "example": "在碱性电解液中，亚纳米钌团簇比更大的钌颗粒更容易解离水。在 100 mV 过电位下，团簇的转换频率达到 43.3 s⁻¹，为商用铂碳催化剂的 36.1 倍。",
+        "hint": "把测试条件、指标的实测值和参照对象写在一起，让读者知道相对提升是如何得出的。"
+      },
+      "experiments": {
+        "style": "反向验证",
+        "title": "用酸碱环境中的排序反转检验解释",
+        "example": "若小尺寸钌团簇的优势源于水解离，换用酸性电解液后，这一优势应当减弱。复测发现，碱性条件下表现最好的团簇，在酸性条件下的活性低于两组较大的钌颗粒。",
+        "hint": "从提出的解释推导出换个条件后应有的变化，再写复测结果是否符合预期。"
+      }
+    }
+  },
+  {
+    "id": "EC05",
+    "doi": "10.1038/s41467-023-41030-1",
+    "pmcid": "PMC10468501",
+    "title": "Revealing the role of interfacial water and key intermediates at ruthenium surfaces in the alkaline hydrogen evolution reaction",
+    "author": "Xing Chen 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "电催化制氢",
+    "name": "钌表面的界面水与析氢中间体",
+    "desc": "用原位拉曼光谱和理论计算研究钌的价态、界面水结构与碱性析氢活性的关系。",
+    "learn": {
+      "摘要": "先指出钌的活性可与铂相比、机理仍待厘清，再沿钌表面价态、水解离和中间体吸附解释活性差异。",
+      "引言": "把机理问题转化成观测需求，指出要在反应进行时同步看到催化剂表面、界面水和吸附中间体。",
+      "相关工作": "分别交代电化学测量擅长的动力学分析和光谱能提供的分子信息，从同步观测的困难引出技术选择。",
+      "方法": "借金核钌壳颗粒示意图说明信号增强的来源，再解释为什么能覆盖识别含氧物种所需的低波数区间。",
+      "实验": "先用重水替换检验谱峰归属，再说明电流贡献难以分离的原因，改用气相色谱直接定量产氢。",
+      "结论": "把原位光谱捕捉到的物种和计算得到的反应能量放回同一张机理图，指出调节价态可影响哪些步骤。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.fig",
+      "method.titles",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "intro": {
+        "style": "question",
+        "title": "把未解的反应机理写成观测问题",
+        "example": "钌表面价态变化时，界面水的解离与中间体的吸附如何随之改变？要回答这个问题，需要在反应进行时同步识别表面物种、界面水和中间体，而常规光谱难以同时捕捉这些信号。",
+        "hint": "把机理上的疑问转成可以观察的现象，说明辨别不同解释还缺少哪些关键证据。"
+      }
+    }
+  },
+  {
+    "id": "EC06",
+    "doi": "10.1038/s41467-022-28995-1",
+    "pmcid": "PMC8917206",
+    "title": "Protruding Pt single-sites on hexagonal ZnIn2S4 to accelerate photocatalytic hydrogen evolution",
+    "author": "Xiaowei Shi 等",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "dir": "光催化制氢",
+    "name": "凸起式铂单原子位点",
+    "desc": "比较纳米片基面凸起与缺陷捕获两种铂位点，考察局部配位结构对光催化产氢的影响。",
+    "learn": {
+      "摘要": "先报铂的实际负载量，再和缺陷捕获的铂位点比较产氢速率，把节约贵金属和提升活性联系起来。",
+      "引言": "从贵金属成本转到如何让少量铂发挥更大作用，用高曲率结构的尖端效应引出凸起式位点设计。",
+      "相关工作": "把单原子催化提高利用率的成果与高曲率表面促进传质的发现并置，交代新位点设计的两条依据。",
+      "方法": "分别介绍普通纳米片和含硫空位纳米片的制备，再合写负载铂的操作，便于定位两组样品的差异。",
+      "实验": "先展示铂用量增加后产氢速率出现回落，再用缺陷捕获位点作对照，讨论用量之外的构型影响。",
+      "结论": "把电荷分离、析氢过电位和质子传质并列归纳，最后把尖端效应在其他反应中的用途写成待探索的方向。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "method.titles",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "method": {
+        "style": "对照制备",
+        "title": "把制备步骤中的分组依据写清楚",
+        "example": "将部分六方硫铟锌纳米片用硼氢化钠处理，引入硫空位。随后在两类纳米片上分别负载铂，比较基面凸起位点与缺陷捕获位点在可见光下的产氢表现。",
+        "hint": "从共同的起始样品写起，点明哪一步让各组产生差异，并把分组依据和比较目标联系起来。"
+      }
+    }
+  },
+  {
+    "id": "EC07",
+    "doi": "10.1038/s41586-023-06180-8",
+    "pmcid": "PMC10371865",
+    "title": "Accelerating the energy transition towards photovoltaic and wind in China",
+    "author": "Yijing Wang 等",
+    "venue": "Nature",
+    "year": 2023,
+    "dir": "风光发电与电力系统规划",
+    "name": "中国风光电站选址与建设规划",
+    "desc": "联合优化风光电站布局、输电和储能配置，估算不同建设路径下的发电量与减排成本。",
+    "learn": {
+      "摘要": "把目标所需年发电量与既有路径的预测放在一起，再给出协同优化方案的发电量、减排成本和投资要求。",
+      "引言": "用全国发电目标和现有建设速度之间的差距引出规划问题，进一步指出资源和用电需求分布不一致。",
+      "相关工作": "从欧美模型处理空间差异的做法谈起，再说明中国已有研究较少同时考虑负荷灵活性和技术学习。",
+      "方法": "先说清选址、容量和建设时点由模型决定，再定义平准化度电成本，注明电站寿命和减排目标约束。",
+      "实验": "分别调整输电、资金成本和电站寿命等假设，另用四万次蒙特卡洛模拟估计输入变化带来的不确定性。",
+      "结论": "从深度减排增加用地和基础设施需求讲起，解释为何发电技术成本下降仍可能伴随更大的投资需求。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "method": {
+        "style": "决策建模",
+        "title": "先交代模型要替规划者做哪些决定",
+        "example": "在给定年度减排目标下，模型以平准化度电成本最低为目标，按十年分期确定新建风电和光伏电站的位置、装机容量与建设时点。基准情景中，电站的平均寿命取 25 年。",
+        "hint": "用实际决策描述模型要确定的量，再交代取舍依据、约束和影响结果的关键假设。"
+      },
+      "conclusion": {
+        "style": "解释权衡",
+        "title": "解释技术降本为何仍需增加投资",
+        "example": "风电和光伏发电成本下降的同时，更深的减排仍可能需要更多投资。随着开发规模扩大，用地和配套设施需求也随之增长，评估建设路径时需要把电站和电网升级放在一起考虑。",
+        "hint": "若两个趋势看似矛盾，交代各自受什么因素影响，再说明它们对实际决策的共同含义。"
+      }
+    }
+  },
+  {
+    "id": "EC08",
+    "doi": "10.1038/s41467-023-41971-7",
+    "pmcid": "PMC10582067",
+    "title": "The momentum of the solar energy transition",
+    "author": "Femke J. M. M. Nijsse 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "能源转型与技术扩散",
+    "name": "全球光伏发电扩张趋势",
+    "desc": "模拟现有政策下投资选择和成本下降的相互作用，评估光伏成为主要电源的可能性及其限制。",
+    "learn": {
+      "摘要": "明确预测沿用既有政策，保留光伏可能跨过转折点的语气，随后列出电网、融资、供应链和政治阻力。",
+      "引言": "用早期预测低估光伏增长的实例引出疑问，再讨论成本下降与规模扩张相互促进为何会改变预测。",
+      "相关工作": "先肯定 Way 等对技术成本的预测，再点明部署速度由谁决定、地区间备选电源如何区分这两处差别。",
+      "方法": "交代投资者如何比较发电技术，区分各地区的日照条件和共同的组件成本趋势，让预测前提可检查。",
+      "实验": "把全球发电份额拆到不同地区，再让成本等输入在模拟中变化，观察哪些地区的光伏份额预测更不确定。",
+      "结论": "把光伏占主导与电力零碳化分开讨论，指出系统仍可能依赖化石燃料调峰，再提出针对具体障碍的政策。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "related.closest",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.variance",
+      "conclusion.impact",
+      "conclusion.limits"
+    ],
+    "examples": {
+      "related": {
+        "style": "承接前作",
+        "title": "对照前作写清预测模型改了什么",
+        "example": "Way 等发现，可再生能源快速普及的情景对应较低的系统成本。我们进一步考察这种普及速度如何形成，让投资者的选择决定技术部署进程，并按地区区分当地可供选择的电源。",
+        "hint": "先概括最接近工作已经回答的问题，再说明你改变了哪些设定，这些变化能回答什么新问题。"
+      }
+    }
+  }
+]

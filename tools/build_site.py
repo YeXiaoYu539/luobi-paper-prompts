@@ -217,8 +217,8 @@ def build_section(md, ch, tpl, D, figs):
     if cid in strips:
         txt, ids = FIG_CAPTIONS[cid], strips[cid]
         F = {f["id"]: f for f in figs}
-        tiles = "".join('<a href="figures.html#%s"><span class="plate"><img src="img/%s.webp" alt="%s" loading="lazy"></span><span class="s6">%s<small>%s · %s</small></span></a>' % (
-            i, i, E(F[i]["名称"]), E(F[i]["名称"]), E(F[i]["出处"]["发表处"]), F[i]["出处"]["年份"]) for i in ids)
+        tiles = "".join('<a href="figures.html#%s"><span class="plate"><img src="img/%s" alt="%s" loading="lazy"></span><span class="s6">%s<small>%s · %s</small></span></a>' % (
+            i, F[i]["image"], E(F[i]["名称"]), E(F[i]["名称"]), E(F[i]["出处"]["发表处"]), F[i]["出处"]["年份"]) for i in ids)
         fs = ('<section class="sec" id="figs">\n  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>%s</em></div>\n'
               '  <div class="fstrip">%s<a class="all" href="figures.html#all"><span><b class="s9">%d</b>张顶刊原图<br>去图表页 →</span></a></div>\n</section>') % (E(txt), tiles, len(figs))
     checks = re.findall(r"^\d+\.\s+(.+)$", section(md, "用完后自己核对"), re.M)
@@ -226,6 +226,7 @@ def build_section(md, ch, tpl, D, figs):
     # 写法依据：每条都能点开看是哪些论文
     rows = [l.split("|") for l in block(md, "meters").split("\n")]
     meters = []
+    visible = int(P.get("visible_meters", 4))
     for i, (lab, a, b, key) in enumerate(rows):
         a, b = int(a), int(b)
         r = D["rules"][key]
@@ -236,8 +237,9 @@ def build_section(md, ch, tpl, D, figs):
         who = '<div class="who"><p>做到的 %d 篇，按被引排序。<a href="papers.html#rule=%s">在论文库里看 →</a></p><div class="pc">%s</div></div>' % (a, key, chips)
         meters.append('    <li class="has%s" tabindex="0" aria-expanded="false"><span class="nm">%s<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="%d 篇里 %d 篇">%d<small>/ %d 篇</small></span>'
                       '<span class="bar" aria-hidden="true"><i style="width:%.1f%%"></i></span>%s</li>' % (
-                          " x" if i >= 4 else "", E(lab), b, a, a, b, 100 * a / b, who))
-    more = '  <button class="ev-more" id="ev-more" data-label="查看全部 %d 条">查看全部 %d 条</button>\n' % (len(rows), len(rows)) if len(rows) > 4 else ""
+                          " x" if i >= visible else "", E(lab), b, a, a, b, 100 * a / b, who))
+    reveal = P.get("more_meters", "查看全部 %d 条" % len(rows))
+    more = f'  <button class="ev-more" id="ev-more" data-label="{E(reveal)}">{E(reveal)}</button>\n' if len(rows) > visible else ""
     q = block(md, "quote")
     qh = ""
     if q:
@@ -272,14 +274,14 @@ def build_home(D, figs, metas):
     columns = [ids[:3], ids[3:6], ids[6:8]]
     covers = {cat: next(f["id"] for f in figs if f["大类"] == cat) for cat in CAT_DESC}
     wall = "".join('<div class="wc">%s</div>' % "".join(
-        '<a href="figures.html#%s" title="%s"><img src="img/%s.webp" alt="%s" width="%d" height="%d"></a>' % (i, E(F[i]["名称"]), i, E(F[i]["名称"]), F[i]["w"], F[i]["h"]) for i in col) for col in columns)
+        '<a href="figures.html#%s" title="%s"><img src="img/%s" alt="%s" width="%d" height="%d"></a>' % (i, E(F[i]["名称"]), F[i]["image"], E(F[i]["名称"]), F[i]["w"], F[i]["h"]) for i in col) for col in columns)
     top = sorted(papers, key=lambda p: -p["cites"])
     famous = top[:6]
     fam = "".join('<a href="papers.html#%s">%s<small>%s</small></a>' % (p["id"], E(name(p)), format(p["cites"], ",")) for p in famous)
     chs = "".join('<a class="ch" href="%s.html"><span class="n s9">%s</span><b class="s6">%s</b><p>%s</p></a>' % (
         cid, no, nm, TAGLINE[cid]) for no, cid, nm, _, _ in CHAPTERS)
-    cats = "".join('<a class="cat" href="figures.html#cat=%s"><img src="img/%s.webp" alt="" loading="lazy"><span class="ct"><b class="s6">%s</b><small>%d 张 · %s</small></span></a>' % (
-        c, covers[c], c, sum(1 for f in figs if f["大类"] == c), CAT_DESC[c]) for c in ["示意图", "数据图", "组合图"])
+    cats = "".join('<a class="cat" href="figures.html#cat=%s"><img src="img/%s" alt="" loading="lazy"><span class="ct"><b class="s6">%s</b><small>%d 张 · %s</small></span></a>' % (
+        c, F[covers[c]]["image"], c, sum(1 for f in figs if f["大类"] == c), CAT_DESC[c]) for c in ["示意图", "数据图", "组合图"])
     return '''<main>
 <section class="home-hero">
   <div>
@@ -355,6 +357,11 @@ def build_papers(D):
         learn = "".join("<dt>%s</dt><dd>%s</dd>" % (E(s), E(t)) for s, t in p["learn"])
         more = "".join("<li>%s%s</li>" % ("<em>%s</em>" % E(s) if s else "", E(t)) for s, t in p["good"][2:])
         links = ['<a href="https://doi.org/%s" target="_blank" rel="noopener">出版方页面</a>' % E(p["doi"])]
+        if p.get("pmcid"):
+            links.append('<a href="https://pmc.ncbi.nlm.nih.gov/articles/%s/" target="_blank" rel="noopener">开放全文</a>' % E(p["pmcid"]))
+        for _, chapter, label, *_ in CHAPTERS:
+            if chapter in p.get("examples", {}):
+                links.append('<a href="%s.html#sample-%s">%s范例</a>' % (chapter, p["id"], label))
         if p["arxiv"]: links.append('<a href="https://arxiv.org/abs/%s" target="_blank" rel="noopener">arXiv</a>' % E(p["arxiv"]))
         if p["review"]: links.append('<a href="%s" target="_blank" rel="noopener">公开评审文件%s</a>' % (E(p["review"]), "" if p["review_items"] else "（无实质意见）"))
         if p["figs"]: links.append('<a href="figures.html#%s">看收录的图</a>' % next(f for f in FIGIDS if f.startswith(p["id"] + "_")))
@@ -456,9 +463,9 @@ def main():
         f["examples"] = writing_library(root, f)
     library = load_figures(root)
     for f in library:
-        p = os.path.join(root, "content", "figures", "img", f["id"] + ".webp")
+        p = os.path.join(root, "content", "figures", "img", f["image"])
         f["w"], f["h"] = Image.open(p).size
-        shutil.copy(p, os.path.join(out, "img", f["id"] + ".webp"))
+        shutil.copy(p, os.path.join(out, "img", f["image"]))
         FIGIDS.append(f["id"])
     shell_t = T("shell.html")
     c = Collect()
@@ -499,7 +506,7 @@ def main():
                                   build_home(D, figs, metas), "home", n, attrs=' class="wide"'))
         CUR["page"] = "figures.html"
         # 双击 HTML 也能复制图片，各领域共用同一份按需加载的本地图像数据。
-        items = [dict(f, src=rel(F["dir"], "") + "img/" + f["id"] + ".webp") for f in figs]
+        items = [dict(f, src=rel(F["dir"], "") + "img/" + f["image"]) for f in figs]
         search_example = {"eng": "多面板", "rcv": "轨迹对比", "energy": "硬碳"}.get(F["id"], "对比")
         body = T("figures.html").replace("{{SEARCH_EXAMPLE}}", search_example).replace("{{N}}", str(len(items))).replace(
             "{{N_SRC}}", str(len({f["出处"]["DOI"] for f in items})))
@@ -510,14 +517,13 @@ def main():
               after=after, scripts=["figures.js"], attrs=' class="wide"'))
     images = {}
     for f in library:
-        with open(os.path.join(out, "img", f["id"] + ".webp"), "rb") as img:
-            images[f["id"]] = "data:image/webp;base64," + base64.b64encode(img.read()).decode()
+        with open(os.path.join(out, "img", f["image"]), "rb") as img:
+            mime = "image/jpeg" if f["image"].endswith(".jpg") else "image/webp"
+            images[f["id"]] = "data:" + mime + ";base64," + base64.b64encode(img.read()).decode()
     with open(os.path.join(out, "assets", "offline-images.js"), "w", encoding="utf-8") as file:
         file.write("window.luobiImages=" + json.dumps(images, separators=(",", ":")) + ";\n")
     for f in library:
         c.chars["s6"].update(f["名称"])
-        for line in f["提示词"].split("\n"):
-            if re.match(r"^(风格要点|配色方案|要求)", line): c.chars["s6"].update(line)
     c.chars["s9"].update("已复制")
     base = set("0123456789/%.,:;·—-–()（）【】《》“”‘’、，。：；！？+ →")
     for key, weight, src in (("s6", 600, "SourceHanSerifCN-SemiBold.otf"), ("s9", 900, "SourceHanSerifCN-Heavy.otf")):

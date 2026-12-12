@@ -1,0 +1,381 @@
+[
+  {
+    "id": "BT01",
+    "doi": "10.1038/s41467-023-42333-z",
+    "pmcid": "PMC10579325",
+    "title": "A biocompatible electrolyte enables highly reversible Zn anode for zinc ion battery",
+    "author": "Guanjie Li 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "水系锌电池",
+    "name": "透明质酸凝胶锌电池",
+    "desc": "用透明质酸凝胶调节锌沉积，评估电池的循环稳定性、弯折表现与电解质的生物相容性。",
+    "learn": {
+      "摘要": "分开报告锌对称电池的运行时间和软包全电池的容量保持率，让读者看清每个指标来自哪种器件。",
+      "引言": "从可穿戴设备既要贴合皮肤又要持续供电写起，把材料相容性和循环寿命放在同一应用场景中。",
+      "相关工作": "先比较液态与凝胶电解质受力后的表现，再说明水凝胶在锌沉积调控和离子传导上的不足。",
+      "方法": "液体和凝胶用不同装置测电导率，作者交代如何用液体的已知电导率标定凝胶测试装置。",
+      "实验": "图 5a 在相同电流密度和面容量下比较运行时间，把液态对照的失效时刻和可能原因分别写明。",
+      "结论": "沿氢键如何影响水的反应性、带电分子如何影响锌沉积两条线，解释凝胶改善循环稳定性的原因。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "intro": {
+        "style": "scene",
+        "title": "从贴身供电的场景引出材料要求",
+        "example": "可穿戴传感器随人体运动而弯曲，配套电池也会反复受力。电解质一旦泄漏，既会影响持续供电，也可能接触皮肤。因此，选择电解质时需要同时考察它在变形时的表现和生物相容性。",
+        "hint": "可以从使用者会遇到的具体情形切入，说明同一个问题为何会带来几项不同的设计要求。"
+      },
+      "method": {
+        "style": "校准方法",
+        "title": "两种样品用不同装置，如何让读数可比",
+        "example": "液态电解质的电导率由电导仪在室温下测定。凝胶样品采用钛片对称电池测量。为确定装置的电池常数，我们先用电导率已知的液态电解质进行标定，再根据凝胶的阻抗计算电导率。",
+        "hint": "若不同样品需要不同测量装置，可指出它们共用的参考量，并解释如何用它校准读数。"
+      }
+    }
+  },
+  {
+    "id": "BT02",
+    "doi": "10.1038/s41467-023-44615-y",
+    "pmcid": "PMC10770389",
+    "title": "A weakly solvating electrolyte towards practical rechargeable aqueous zinc-ion batteries",
+    "author": "Xin Shi 等",
+    "venue": "Nature Communications",
+    "year": 2024,
+    "dir": "水系锌电池",
+    "name": "弱溶剂化锌电解液",
+    "desc": "以丁酮降低水的溶剂化能力，比较电解液对锌负极和不同正极的影响，并验证 AA 型电池的性能。",
+    "learn": {
+      "摘要": "先说明溶剂化水如何影响两极，再把 AA 型电池的容量、倍率和循环次数放在一起报告。",
+      "引言": "从正极结构退化和负极副反应中找出共同因素，引出能否直接减弱水的溶剂化能力这一问题。",
+      "相关工作": "把提高盐浓度与引入强配位添加剂并列比较，分别指出黏度增加和锌离子脱溶剂化变慢的代价。",
+      "方法": "把正极制备和 AA 型电池装配分开写，指出哪些工序沿用前述方法、哪些参数随器件变动。",
+      "实验": "先在锌负极上比较沉积与剥离，再换用三类正极做全电池验证，最后单独报告 AA 型器件表现。",
+      "结论": "报告 AA 型电池的循环结果后，点出更高面载量正极的制造难题，说明从样机走向应用还缺什么。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "related.closest",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact",
+      "conclusion.number",
+      "conclusion.limits"
+    ],
+    "examples": {
+      "related": {
+        "style": "路线对照",
+        "title": "同一个目标，两种做法各付出什么代价",
+        "example": "提高盐浓度和引入强配位添加剂都能减少锌离子周围的水分子。高浓度盐溶液黏度较大，会影响离子扩散。部分有机添加剂又与锌离子结合得过紧，使离子在电极表面更难脱去溶剂分子。",
+        "hint": "如果几种方法追求同一目标，可以比较它们在哪个环节奏效，又分别给后续过程带来什么代价。"
+      },
+      "conclusion": {
+        "style": "应用边界",
+        "title": "样机跑通后，还有哪一步要验证",
+        "example": "采用弱溶剂化电解液的 AA 型锌电池容量为 101.7 mAh，在 0.66 C 下循环 30 次后保留了 96.1% 的容量。若要进一步提高单体容量，还需解决正极面载量超过 20 mg/cm² 时的制备问题。",
+        "hint": "可以先说明样机已经验证的性能，再指出扩大规模或提高负载会引入的具体问题。"
+      }
+    }
+  },
+  {
+    "id": "BT03",
+    "doi": "10.1038/s41467-023-38460-2",
+    "pmcid": "PMC10224959",
+    "title": "Enabling selective zinc-ion intercalation by a eutectic electrolyte for practical anodeless zinc batteries",
+    "author": "Chang Li 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "水系锌电池",
+    "name": "无负极锌电池的选择性嵌入",
+    "desc": "用环丁砜与水形成的共晶电解液调节锌离子与质子的竞争嵌入，并检验无负极电池的循环表现。",
+    "learn": {
+      "摘要": "先列出正极质子共嵌入与负极枝晶两道难题，再分别用离子选择性证据和锌沉积效率回应。",
+      "引言": "把正极面容量、倍率和锌利用率放在一起审视，解释为何低载量下的长循环难以代表实际工况。",
+      "相关工作": "先写混合溶剂如何降低水活性，再讨论部分脱水的锌离子在界面传递时可能付出的额外代价。",
+      "方法": "区分阻抗分析、间歇滴定和显微表征各自回答的问题，便于读者分辨界面过程和固相扩散。",
+      "实验": "图 5 逐步从高载量电极过渡到无负极电池，再用碘正极检验反应机制改变后电解液的表现。",
+      "结论": "把中低倍率下的稳定性增益和超高倍率下的损失并列，借两种离子的扩散差异解释取舍。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact",
+      "conclusion.number",
+      "conclusion.limits"
+    ],
+    "examples": {
+      "abstract": {
+        "style": "器件验证",
+        "title": "从单个电极的效率写到整只电池的寿命",
+        "example": "共晶电解液抑制了正极中的质子共嵌入，也改善了锌的可逆沉积。在 4 mAh/cm² 的面容量下，锌沉积与剥离的平均库仑效率达到 99.8%。同一面容量的无负极电池在 25 °C 下循环 100 次后仍保留 85% 的容量。",
+        "hint": "可以按验证层次组织数字，分别交代单个部件和完整系统各测了什么、在什么条件下测得。"
+      },
+      "conclusion": {
+        "style": "性能取舍",
+        "title": "说明哪种工作条件会改变性能优势",
+        "example": "提高锌离子嵌入的选择性，有助于稳定氧化物正极在中低倍率下的循环表现。但在水合氧化物中，锌离子的固相扩散慢于质子。这种差异限制了电池在超高倍率下的表现。",
+        "hint": "如果同一机制在不同工况下带来不同影响，可以并列说明受益和受限的情形，再解释原因。"
+      }
+    }
+  },
+  {
+    "id": "BT04",
+    "doi": "10.1038/s41467-021-25074-9",
+    "pmcid": "PMC8360981",
+    "title": "Engineering Na+-layer spacings to stabilize Mn-based layered cathodes for sodium-ion batteries",
+    "author": "Wenhua Zuo 等",
+    "venue": "Nature Communications",
+    "year": 2021,
+    "dir": "钠离子电池",
+    "name": "调节锰基正极的钠层间距",
+    "desc": "通过水介导处理扩大锰基层状氧化物的钠层间距，考察充放电中的结构变化和循环稳定性。",
+    "learn": {
+      "摘要": "把钠层间距、离子迁移和结构应变串起来，再用短时放电容量及循环寿命分别交代两类收益。",
+      "引言": "从层状氧化物的相变问题转向层间静电作用，说明为什么把钠层间距选作可调节的结构参数。",
+      "相关工作": "比较惰性元素取代与调节初始结构两类策略，明确前者提高稳定性时可能牺牲容量和能量密度。",
+      "方法": "图 2 沿制备顺序对照晶体结构与颗粒形貌，方法部分另列原位衍射的温度、电压窗口和光源。",
+      "实验": "在相同电压窗口和电流密度下对照处理前后的容量衰减，再结合原位衍射追踪结构变化。",
+      "结论": "把其他层状氧化物上的验证与耐湿性测试带回结尾，分别回应方法适用范围和材料储存需求。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "method": {
+        "style": "共同条件",
+        "title": "先写两种测量共用的条件，再交代差异",
+        "example": "原位衍射测试均使用 2025 型扣式电池，在室温和 2.0–4.45 V 的电压范围内进行。实验室衍射仪采用铜靶 Kα 辐射，同步辐射测试则在上海光源 BL14B1 线站使用能量为 18 keV 的单色光。",
+        "hint": "多套测量方案共用条件时，可以先集中交代共同设置，再分别说明影响数据解释的设备差异。"
+      }
+    }
+  },
+  {
+    "id": "BT05",
+    "doi": "10.1038/s41467-024-44855-6",
+    "pmcid": "PMC10794691",
+    "title": "Alkaline-based aqueous sodium-ion batteries for large-scale energy storage",
+    "author": "Han Wu 等",
+    "venue": "Nature Communications",
+    "year": 2024,
+    "dir": "钠离子电池",
+    "name": "碱性水系钠离子电池",
+    "desc": "通过镍碳涂层调节锰基正极表面的局部环境，考察碱性电解液中正负极副反应与电池寿命。",
+    "learn": {
+      "摘要": "把长循环和高比能量各自对应的倍率紧挨着结果写，避免读者以为两项指标来自同一次测试。",
+      "引言": "用碱性环境在两极的相反作用引出问题，负极析氢减弱时，正极析氧与溶解却会加剧。",
+      "相关工作": "围绕水的稳定性比较含氟盐与共溶剂方案，用成本、黏度及可燃性解释大规模储能的选材约束。",
+      "方法": "给出比容量和比能量各自采用的质量基准，另列估算软包电芯比能量时使用的结构假设。",
+      "实验": "把中性无涂层、碱性无涂层和碱性有涂层三组放在同一倍率下比较，区分碱度和涂层的作用。",
+      "结论": "从扣式电池的寿命转向高载量软包电池的容量保持率，再借替代涂层试验讨论方案的适用范围。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact",
+      "conclusion.number"
+    ],
+    "examples": {
+      "abstract": {
+        "style": "分列条件",
+        "title": "让循环寿命和比能量各自带上测试条件",
+        "example": "在碱性水系钠离子电池中，镍碳涂层有助于抑制正极析氧和溶解。电池在 10 C 下可循环 13,000 次。在 0.5 C 下，按正负极总质量计算的比能量为 88.9 Wh/kg。",
+        "hint": "不同指标取自不同测试时，可以让每个数字紧跟自己的工况，并交代单位中容易混淆的计算基准。"
+      },
+      "experiments": {
+        "style": "逐项对照",
+        "title": "改变电解液和加入涂层，哪一步更关键",
+        "example": "在 1 C 下循环 200 次后，未加涂层的电池无论采用中性还是碱性电解液，容量保持率都低于 60%。在碱性电解液中给正极加上镍碳涂层后，容量保持率接近 100%。",
+        "hint": "可以先比较只改变一个因素时的表现，再列出下一项改动后的结果，帮助读者判断改进来自哪一步。"
+      }
+    }
+  },
+  {
+    "id": "BT06",
+    "doi": "10.1038/s41467-023-40221-0",
+    "pmcid": "PMC10368715",
+    "title": "Temperature-dependent interphase formation and Li+ transport in lithium metal batteries",
+    "author": "Suting Weng 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "锂金属电池",
+    "name": "低温下的锂离子传输瓶颈",
+    "desc": "结合变温阻抗与低温显微表征，区分锂离子脱溶剂化和穿过界面膜两个过程对低温性能的影响。",
+    "learn": {
+      "摘要": "先指出最可能限制低温传输的环节，再把降温引起的反应路径变化和界面膜组成联系起来。",
+      "引言": "沿锂离子从电解液到电极的路径梳理各环节，把低温性能问题收窄为两种限速解释的辨别。",
+      "相关工作": "将脱溶剂化活化能的测量结果与界面膜成分的影响并读，解释两种过程为何难以单独辨认。",
+      "方法": "先用流程图标出离子经过的界面，再说明为何改用钛酸锂电极来减小界面膜对阻抗测量的干扰。",
+      "实验": "先用阻抗比较体相和界面阻力，再借低温显微图解释膜层变化，图 5 还交代了误差棒的含义。",
+      "结论": "由低温下电解液反应不完全推到界面膜传输阻力增加，再据此提出富无机组分界面膜的设计方向。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.fair",
+      "related.group",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact"
+    ],
+    "examples": {
+      "intro": {
+        "style": "question",
+        "title": "沿离子移动的路径追问哪一步最慢",
+        "example": "低温下，锂离子抵达电极表面前，既要脱去周围的溶剂分子，也要穿过电极表面的界面膜。两者都会增加传输阻力，阻抗谱中的响应还可能重叠。究竟哪一步主导了低温下的性能损失？",
+        "hint": "可以沿研究对象经历的过程找出几种竞争解释，再指出现有测量为什么难以区分它们。"
+      }
+    }
+  },
+  {
+    "id": "BT07",
+    "doi": "10.1038/s41467-022-29531-x",
+    "pmcid": "PMC8986853",
+    "title": "High-energy and durable lithium metal batteries using garnet-type solid electrolytes with tailored lithium-metal compatibility",
+    "author": "Sewon Kim 等",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "dir": "锂金属电池",
+    "name": "石榴石电解质的晶界稳定性",
+    "desc": "比较不同掺杂石榴石电解质与锂金属的相容性，并考察晶界和表面处理对固态电池循环的作用。",
+    "learn": {
+      "摘要": "在报告累计面容量之前，先交代正极面容量与运行电流密度，让读者区分单次负载和长期累计值。",
+      "引言": "从锂沿晶界形成的可能路径出发，提出掺杂元素与锂接触后的反应产物也可能影响短路风险。",
+      "相关工作": "把应力集中、接触不均和电子传导几种解释分开讨论，再追问哪些材料因素可能促进晶界导电。",
+      "方法": "说明选择四类掺杂样品的理由，并交代加热用于加速观察界面反应，区分显色试验和循环测试。",
+      "实验": "图 1 先以接触区变色和破裂展示样品差异，再用衍射与阻抗追查变化是否伴随结构和电学响应。",
+      "结论": "分开列出混合体系与全固态电池的正极负载、工作电流和累计容量，说明器件构型对比较的影响。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "related.group",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "conclusion.impact",
+      "conclusion.number"
+    ],
+    "examples": {
+      "experiments": {
+        "style": "现象与解释",
+        "title": "把看得见的变化和可能的原因分开写",
+        "example": "在 200 °C 下与锂金属接触后，铌掺杂电解质的接触区在 10 分钟内开始变暗，约 1 小时后样片发黑并破裂。相同条件下，钽掺杂和铝掺杂样片在 8 小时内仅有轻微变色。铌离子价态变化可能是变色的原因之一。",
+        "hint": "可以按相同观察条件写出各组变化的先后和程度，在证据尚未排除其他解释时保留推测语气。"
+      }
+    }
+  },
+  {
+    "id": "BT08",
+    "doi": "10.1038/s41467-023-36401-7",
+    "pmcid": "PMC9922298",
+    "title": "Surface engineering of inorganic solid-state electrolytes via interlayers strategy for developing long-cycling quasi-all-solid-state lithium batteries",
+    "author": "Ju-Sik Kim 等",
+    "venue": "Nature Communications",
+    "year": 2023,
+    "dir": "锂金属电池",
+    "name": "银碳中间层调控锂沉积",
+    "desc": "结合界面计算和软包电池测试，研究银碳中间层与银涂层如何影响锂沉积位置及准全固态电池寿命。",
+    "learn": {
+      "摘要": "把单层实验室软包、工作温度和外加压力写在循环结果旁，交代约 85% 容量保持率的适用条件。",
+      "引言": "用中间层的混合导电特性与实测沉积位置之间的矛盾，引出锂为何偏向集流体一侧的机制问题。",
+      "相关工作": "回顾银碳中间层在硫化物体系中的表现时保留温度和压力条件，再说清氧化物体系中要验证什么。",
+      "方法": "先在图 1 并列两种沉积位置，再将界面黏附计算和电池截面观察对应到两种可能情形。",
+      "实验": "固定银碳中间层，比较有无银涂层的电池何时短路，并把失效电流密度与界面黏附差异联系起来。",
+      "结论": "把单层软包的实测循环寿命与假设装配成电池组后的体积能量密度估算分开交代，注明估算前提。"
+    },
+    "yes": [
+      "abstract.cmp",
+      "abstract.number",
+      "abstract.gap",
+      "intro.contrib",
+      "intro.gap",
+      "intro.closest",
+      "related.fair",
+      "related.group",
+      "related.closest",
+      "method.fig",
+      "method.titles",
+      "method.assume",
+      "experiments.failure",
+      "experiments.ablation",
+      "experiments.variance",
+      "conclusion.impact",
+      "conclusion.number",
+      "conclusion.limits"
+    ],
+    "examples": {
+      "related": {
+        "style": "最接近的工作",
+        "title": "用温度和压力说明前人结果适用于哪里",
+        "example": "Lee 等在硫化物固态电解质与银碳中间层组合中实现了约 1,000 次可逆循环，测试温度为 60 °C，外加压力为 2 MPa。将这一设计用于石榴石型氧化物电解质时，还需弄清哪些界面条件决定了锂的沉积位置。",
+        "hint": "可以保留最接近工作的关键测试条件，说明哪些结论可以借鉴，以及换到当前体系后还需要验证什么。"
+      }
+    }
+  }
+]

@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的实验部分">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="experiments.html" class="on" aria-current="true"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="rcv/experiments.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="energy/experiments.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="energy/experiments.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
-  <div class="samples"><article class="sample" data-key="EE01" data-style="预测验证" data-dir="电气与电力" data-kind="领域期刊" data-hint="如果已有理论预测，可以先说明预期出现什么变化，再用对应的观测量检验预测，交代不一致之处。">
+  <div class="samples"><article class="sample" id="sample-EE01" data-key="EE01" data-style="预测验证" data-dir="电气与电力" data-kind="领域期刊" data-hint="如果已有理论预测，可以先说明预期出现什么变化，再用对应的观测量检验预测，交代不一致之处。">
   <div class="sample-tag"><b>预测验证</b><span>电气与电力</span></div>
   <h3 class="s6">先从理论预测变化，再看仿真响应</h3>
   <p class="sample-text">根据极点轨迹，控制参数的调整会改变系统的阻尼特性。为验证这一预测，我们在时域仿真中改变相应参数，比较调整前后的振荡幅值及其衰减过程。</p>
@@ -94,7 +94,7 @@
     <span>Yitong Li 等 · IEEE TPWRS · 2022</span><a href="papers.html#EE01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="CE02" data-style="拆解差异" data-dir="土木与交通" data-kind="综合类期刊" data-hint="从总体结果中选出与趋势不同的情形，结合分组数据说明差异出在哪里，并区分已有证据和可能解释。">
+<article class="sample" id="sample-CE02" data-key="CE02" data-style="拆解差异" data-dir="土木与交通" data-kind="综合类期刊" data-hint="从总体结果中选出与趋势不同的情形，结合分组数据说明差异出在哪里，并区分已有证据和可能解释。">
   <div class="sample-tag"><b>拆解差异</b><span>土木与交通</span></div>
   <h3 class="s6">从总体趋势中找出值得解释的例外</h3>
   <p class="sample-text">全球估算给出了替代材料的总体减排潜力，但各地可获得的材料与水泥需求并不总是匹配。分地区比较后，可以进一步判断哪些地区受到材料供应的限制。</p>
@@ -112,7 +112,7 @@
     <span>Izhar Hussain Shah 等 · Nature Communications · 2022</span><a href="papers.html#CE02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="AI01" data-style="分步对照" data-dir="人工智能" data-kind="综合类期刊" data-hint="如果保留了中间结果，可以按阶段并列比较收益和损失，避免把多个同时发生的改动归因给单个设计。">
+<article class="sample" id="sample-AI01" data-key="AI01" data-style="分步对照" data-dir="人工智能" data-kind="综合类期刊" data-hint="如果保留了中间结果，可以按阶段并列比较收益和损失，避免把多个同时发生的改动归因给单个设计。">
   <div class="sample-tag"><b>分步对照</b><span>人工智能</span></div>
   <h3 class="s6">借中间结果说明收益出现在哪一步</h3>
   <p class="sample-text">我们在相同评测任务上比较各训练阶段的模型。相邻两个检查点之间的变化，反映了这一阶段训练后的表现差异，也能显示哪些任务的收益没有延续到下一阶段。</p>
@@ -130,7 +130,7 @@
     <span>Daya Guo 等 · Nature · 2025</span><a href="papers.html#AI01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="ED03" data-style="逐层验证" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="按照各组实验能够验证的能力组织结果，让读者看清增加一项任务带来了哪些新证据。">
+<article class="sample" id="sample-ED03" data-key="ED03" data-style="逐层验证" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="按照各组实验能够验证的能力组织结果，让读者看清增加一项任务带来了哪些新证据。">
   <div class="sample-tag"><b>逐层验证</b><span>电子与半导体</span></div>
   <h3 class="s6">用不同任务分别验证系统的能力</h3>
   <p class="sample-text">图像分类用于检验网络能否完成基本推理。随后，我们将任务扩展到通信信号的编解码，并通过多波束聚焦实验考察系统在反馈条件下调整输出的能力。</p>
@@ -224,7 +224,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>呈现实验结果</em></div>
-  <div class="fstrip"><a href="figures.html#B03_F5"><span class="plate"><img src="img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#MS01_F5"><span class="plate"><img src="img/MS01_F5.webp" alt="双对数学习曲线与斜率对比" loading="lazy"></span><span class="s6">双对数学习曲线与斜率对比<small>Nature Communications · 2022</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#B03_F5"><span class="plate"><img src="img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#MS01_F5"><span class="plate"><img src="img/MS01_F5.webp" alt="双对数学习曲线与斜率对比" loading="lazy"></span><span class="s6">双对数学习曲线与斜率对比<small>Nature Communications · 2022</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -343,6 +343,6 @@
 
 <script src="assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="assets/section.js?v=508652765a"></script>
+<script src="assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

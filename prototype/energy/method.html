@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴目标期刊上你喜欢的方法部分或补充材料中的实验细节">
 <div class="wrap">
@@ -23,12 +23,12 @@
     <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
   </a>
   <details class="field">
-    <summary aria-label="切换研究领域">材料与能源<small>6 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <summary aria-label="切换研究领域">材料与能源<small>30 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
     <div class="fmenu">
       <h5>研究领域</h5>
       <a href="../method.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/method.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="../energy/method.html" class="on" aria-current="true"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="../energy/method.html" class="on" aria-current="true"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -68,16 +68,70 @@
   <div class="write-filters">
     <div class="styles" role="group" aria-label="写法">
       <button data-style="" aria-pressed="true">全部写法</button>
-      <button data-style="样品命名" aria-pressed="false">样品命名</button><button data-style="理由先行" aria-pressed="false">理由先行</button><button data-style="流程总览" aria-pressed="false">流程总览</button><button data-style="分层叙述" aria-pressed="false">分层叙述</button>
+      <button data-style="参数选取" aria-pressed="false">参数选取</button><button data-style="校准方法" aria-pressed="false">校准方法</button><button data-style="对照制备" aria-pressed="false">对照制备</button><button data-style="样品命名" aria-pressed="false">样品命名</button><button data-style="理由先行" aria-pressed="false">理由先行</button><button data-style="流程总览" aria-pressed="false">流程总览</button><button data-style="分层叙述" aria-pressed="false">分层叙述</button><button data-style="分解研究对象" aria-pressed="false">分解研究对象</button><button data-style="共同条件" aria-pressed="false">共同条件</button><button data-style="决策建模" aria-pressed="false">决策建模</button>
     </div>
     <div class="write-selects">
-      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>能源</option><option>材料</option></select>
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>结构材料</option><option>水系锌电池</option><option>光催化制氢</option><option>钠离子电池</option><option>计算材料</option><option>能源系统</option></select>
       <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option><option>领域期刊</option></select>
     </div>
   </div>
   <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
-  <div class="samples"><article class="sample" data-key="EN02" data-style="样品命名" data-dir="能源" data-kind="综合类期刊" data-hint="如果后面反复出现成组编号，可以在首次出现时解释命名规则，选一组对照示范如何读懂它。">
-  <div class="sample-tag"><b>样品命名</b><span>能源</span></div>
+  <div class="samples"><article class="sample" id="sample-MT03" data-key="MT03" data-style="参数选取" data-dir="结构材料" data-kind="综合类期刊" data-hint="可以先交代关键参数的取值依据，再说明怎样设置对照来检验这个范围是否合适。">
+  <div class="sample-tag"><b>参数选取</b><span>结构材料</span></div>
+  <h3 class="s6">先说明参数范围从何而来再写制样</h3>
+  <p class="sample-text">根据钛合金的经验成分约束，我们将氧含量上限定为 0.7%。随后模拟逐层沉积时的温度变化，在选定的热历史区间内外分别打印试样，比较所得组织。</p>
+  <a class="sample-source" href="papers.html#MT03" title="Strong and ductile titanium–oxygen–iron alloys by additive manufacturing"><b>增材制造钛氧铁合金</b> <span>Nature · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看增材制造钛氧铁合金的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先说明参数范围从何而来再写制样</h2>
+    <h3>落笔示例</h3><p class="passage">根据钛合金的经验成分约束，我们将氧含量上限定为 0.7%。随后模拟逐层沉积时的温度变化，在选定的热历史区间内外分别打印试样，比较所得组织。</p>
+    <h3>原论文怎么写</h3><p>由成分经验式限定氧含量，再用热历史模拟圈定打印温度区间，区间内外都制样，让工艺选择有据可查。</p>
+    <h3>用到自己的论文里</h3><p>可以先交代关键参数的取值依据，再说明怎样设置对照来检验这个范围是否合适。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-023-05952-6" target="_blank" rel="noopener">Strong and ductile titanium–oxygen–iron alloys by additive manufacturing ↗</a>
+    <span>Tingting Song 等 · Nature · 2023</span><a href="papers.html#MT03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-BT01" data-key="BT01" data-style="校准方法" data-dir="水系锌电池" data-kind="综合类期刊" data-hint="若不同样品需要不同测量装置，可指出它们共用的参考量，并解释如何用它校准读数。">
+  <div class="sample-tag"><b>校准方法</b><span>水系锌电池</span></div>
+  <h3 class="s6">两种样品用不同装置，如何让读数可比</h3>
+  <p class="sample-text">液态电解质的电导率由电导仪在室温下测定。凝胶样品采用钛片对称电池测量。为确定装置的电池常数，我们先用电导率已知的液态电解质进行标定，再根据凝胶的阻抗计算电导率。</p>
+  <a class="sample-source" href="papers.html#BT01" title="A biocompatible electrolyte enables highly reversible Zn anode for zinc ion battery"><b>透明质酸凝胶锌电池</b> <span>Nature Communications · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看透明质酸凝胶锌电池的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">两种样品用不同装置，如何让读数可比</h2>
+    <h3>落笔示例</h3><p class="passage">液态电解质的电导率由电导仪在室温下测定。凝胶样品采用钛片对称电池测量。为确定装置的电池常数，我们先用电导率已知的液态电解质进行标定，再根据凝胶的阻抗计算电导率。</p>
+    <h3>原论文怎么写</h3><p>液体和凝胶用不同装置测电导率，作者交代如何用液体的已知电导率标定凝胶测试装置。</p>
+    <h3>用到自己的论文里</h3><p>若不同样品需要不同测量装置，可指出它们共用的参考量，并解释如何用它校准读数。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-023-42333-z" target="_blank" rel="noopener">A biocompatible electrolyte enables highly reversible Zn anode for zinc ion battery ↗</a>
+    <span>Guanjie Li 等 · Nature Communications · 2023</span><a href="papers.html#BT01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-EC06" data-key="EC06" data-style="对照制备" data-dir="光催化制氢" data-kind="综合类期刊" data-hint="从共同的起始样品写起，点明哪一步让各组产生差异，并把分组依据和比较目标联系起来。">
+  <div class="sample-tag"><b>对照制备</b><span>光催化制氢</span></div>
+  <h3 class="s6">把制备步骤中的分组依据写清楚</h3>
+  <p class="sample-text">将部分六方硫铟锌纳米片用硼氢化钠处理，引入硫空位。随后在两类纳米片上分别负载铂，比较基面凸起位点与缺陷捕获位点在可见光下的产氢表现。</p>
+  <a class="sample-source" href="papers.html#EC06" title="Protruding Pt single-sites on hexagonal ZnIn2S4 to accelerate photocatalytic hydrogen evolution"><b>凸起式铂单原子位点</b> <span>Nature Communications · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看凸起式铂单原子位点的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把制备步骤中的分组依据写清楚</h2>
+    <h3>落笔示例</h3><p class="passage">将部分六方硫铟锌纳米片用硼氢化钠处理，引入硫空位。随后在两类纳米片上分别负载铂，比较基面凸起位点与缺陷捕获位点在可见光下的产氢表现。</p>
+    <h3>原论文怎么写</h3><p>分别介绍普通纳米片和含硫空位纳米片的制备，再合写负载铂的操作，便于定位两组样品的差异。</p>
+    <h3>用到自己的论文里</h3><p>从共同的起始样品写起，点明哪一步让各组产生差异，并把分组依据和比较目标联系起来。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-022-28995-1" target="_blank" rel="noopener">Protruding Pt single-sites on hexagonal ZnIn2S4 to accelerate photocatalytic hydrogen evolution ↗</a>
+    <span>Xiaowei Shi 等 · Nature Communications · 2022</span><a href="papers.html#EC06">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-EN02" data-key="EN02" data-style="样品命名" data-dir="钠离子电池" data-kind="综合类期刊" data-hint="如果后面反复出现成组编号，可以在首次出现时解释命名规则，选一组对照示范如何读懂它。">
+  <div class="sample-tag"><b>样品命名</b><span>钠离子电池</span></div>
   <h3 class="s6">让读者从样品编号读出对照条件</h3>
   <p class="sample-text">各组硬碳样品按前驱体类型和碳化温度命名。编号中的字母用于区分前驱体，数字表示碳化温度。例如，H-1500 与 M-1500 的碳化温度相同，前驱体不同。</p>
   <a class="sample-source" href="papers.html#EN02" title="Revealing the closed pore formation of waste wood-derived hard carbon for advanced sodium-ion battery"><b>Hard Carbon for Na-ion</b> <span>Nature Communications · 2023</span></a>
@@ -94,8 +148,8 @@
     <span>Zheng Tang 等 · Nature Communications · 2023</span><a href="papers.html#EN02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="MS02" data-style="理由先行" data-dir="材料" data-kind="综合类期刊" data-hint="关键步骤看起来很普通时，可以先举出常规处理可能引入的偏差，再写实际采用的处理方式。">
-  <div class="sample-tag"><b>理由先行</b><span>材料</span></div>
+<article class="sample" id="sample-MS02" data-key="MS02" data-style="理由先行" data-dir="计算材料" data-kind="综合类期刊" data-hint="关键步骤看起来很普通时，可以先举出常规处理可能引入的偏差，再写实际采用的处理方式。">
+  <div class="sample-tag"><b>理由先行</b><span>计算材料</span></div>
   <h3 class="s6">先说明随机划分数据会带来什么偏差</h3>
   <p class="sample-text">组成相同的晶体可以具有不同的结构。若随机划分结构，同一组成可能同时出现在训练集与测试集，造成误差低估。我们按化学组成的哈希值分组，使同一组成的结构归入同一子集。</p>
   <a class="sample-source" href="papers.html#MS02" title="Scaling deep learning for materials discovery"><b>GNoME</b> <span>Nature · 2023</span></a>
@@ -112,8 +166,8 @@
     <span>Amil Merchant 等 · Nature · 2023</span><a href="papers.html#MS02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="EN03" data-style="流程总览" data-dir="能源" data-kind="领域期刊" data-hint="如果方法涉及多个环节，可沿着数据的流向写出每一步产生什么结果，以及下一步怎样使用。">
-  <div class="sample-tag"><b>流程总览</b><span>能源</span></div>
+<article class="sample" id="sample-EN03" data-key="EN03" data-style="流程总览" data-dir="能源系统" data-kind="领域期刊" data-hint="如果方法涉及多个环节，可沿着数据的流向写出每一步产生什么结果，以及下一步怎样使用。">
+  <div class="sample-tag"><b>流程总览</b><span>能源系统</span></div>
   <h3 class="s6">说明优化模型的输出如何进入后续评估</h3>
   <p class="sample-text">我们将各地的气象数据和电价序列输入优化模型，求得不同制氢系统的设备容量和运行安排。随后依据这些配置与运行结果，分别核算单位产氢成本和生命周期环境影响。</p>
   <a class="sample-source" href="papers.html#EN03" title="Large-scale hydrogen production via water electrolysis: a techno-economic and environmental assessment"><b>Electrolysis Techno-Economics</b> <span>EES · 2022</span></a>
@@ -130,8 +184,8 @@
     <span>Tom Terlouw 等 · EES · 2022</span><a href="papers.html#EN03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="MS01" data-style="分层叙述" data-dir="材料" data-kind="综合类期刊" data-hint="可以把理解设计所需的信息留在原理说明中，将便于复现的参数集中呈现并给出查找位置。">
-  <div class="sample-tag"><b>分层叙述</b><span>材料</span></div>
+<article class="sample" id="sample-MS01" data-key="MS01" data-style="分层叙述" data-dir="计算材料" data-kind="综合类期刊" data-hint="可以把理解设计所需的信息留在原理说明中，将便于复现的参数集中呈现并给出查找位置。">
+  <div class="sample-tag"><b>分层叙述</b><span>计算材料</span></div>
   <h3 class="s6">让理解模型和复现实验各有查找入口</h3>
   <p class="sample-text">模型以原子间的相对位置向量描述局部环境，利用等变卷积更新原子特征。各体系所用的数据集、分子动力学设置和训练流程见方法部分，网络超参数汇总于表中。</p>
   <a class="sample-source" href="papers.html#MS01" title="E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials"><b>NequIP</b> <span>Nature Communications · 2022</span></a>
@@ -146,6 +200,60 @@
     <h3>用到自己的论文里</h3><p>可以把理解设计所需的信息留在原理说明中，将便于复现的参数集中呈现并给出查找位置。</p>
     <div class="original"><a href="https://doi.org/10.1038/s41467-022-29939-5" target="_blank" rel="noopener">E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials ↗</a>
     <span>Simon Batzner 等 · Nature Communications · 2022</span><a href="papers.html#MS01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-MT07" data-key="MT07" data-style="分解研究对象" data-dir="计算材料" data-kind="综合类期刊" data-hint="可以把研究对象拆成性质不同的部分，挑出影响处理方式的差异，解释关键设计为何这样安排。">
+  <div class="sample-tag"><b>分解研究对象</b><span>计算材料</span></div>
+  <h3 class="s6">按对象的不同性质解释方法设计</h3>
+  <p class="sample-text">我们用原子类型、坐标和晶格描述晶胞。原子类型是离散变量，可逐步遮蔽原子类别。坐标则受周期边界约束，加噪后越过晶胞边界的位置需映回对应的周期位置。</p>
+  <a class="sample-source" href="papers.html#MT07" title="A generative model for inorganic materials design"><b>MatterGen</b> <span>Nature · 2025</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看MatterGen的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">按对象的不同性质解释方法设计</h2>
+    <h3>落笔示例</h3><p class="passage">我们用原子类型、坐标和晶格描述晶胞。原子类型是离散变量，可逐步遮蔽原子类别。坐标则受周期边界约束，加噪后越过晶胞边界的位置需映回对应的周期位置。</p>
+    <h3>原论文怎么写</h3><p>把晶胞拆成原子类型、坐标和晶格，逐项解释为什么要采用不同的加噪方式，尤其说明坐标怎样处理周期边界。</p>
+    <h3>用到自己的论文里</h3><p>可以把研究对象拆成性质不同的部分，挑出影响处理方式的差异，解释关键设计为何这样安排。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-025-08628-5" target="_blank" rel="noopener">A generative model for inorganic materials design ↗</a>
+    <span>Claudio Zeni 等 · Nature · 2025</span><a href="papers.html#MT07">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-BT04" data-key="BT04" data-style="共同条件" data-dir="钠离子电池" data-kind="综合类期刊" data-hint="多套测量方案共用条件时，可以先集中交代共同设置，再分别说明影响数据解释的设备差异。">
+  <div class="sample-tag"><b>共同条件</b><span>钠离子电池</span></div>
+  <h3 class="s6">先写两种测量共用的条件，再交代差异</h3>
+  <p class="sample-text">原位衍射测试均使用 2025 型扣式电池，在室温和 2.0–4.45 V 的电压范围内进行。实验室衍射仪采用铜靶 Kα 辐射，同步辐射测试则在上海光源 BL14B1 线站使用能量为 18 keV 的单色光。</p>
+  <a class="sample-source" href="papers.html#BT04" title="Engineering Na+-layer spacings to stabilize Mn-based layered cathodes for sodium-ion batteries"><b>调节锰基正极的钠层间距</b> <span>Nature Communications · 2021</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看调节锰基正极的钠层间距的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先写两种测量共用的条件，再交代差异</h2>
+    <h3>落笔示例</h3><p class="passage">原位衍射测试均使用 2025 型扣式电池，在室温和 2.0–4.45 V 的电压范围内进行。实验室衍射仪采用铜靶 Kα 辐射，同步辐射测试则在上海光源 BL14B1 线站使用能量为 18 keV 的单色光。</p>
+    <h3>原论文怎么写</h3><p>图 2 沿制备顺序对照晶体结构与颗粒形貌，方法部分另列原位衍射的温度、电压窗口和光源。</p>
+    <h3>用到自己的论文里</h3><p>多套测量方案共用条件时，可以先集中交代共同设置，再分别说明影响数据解释的设备差异。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-021-25074-9" target="_blank" rel="noopener">Engineering Na+-layer spacings to stabilize Mn-based layered cathodes for sodium-ion batteries ↗</a>
+    <span>Wenhua Zuo 等 · Nature Communications · 2021</span><a href="papers.html#BT04">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-EC07" data-key="EC07" data-style="决策建模" data-dir="能源系统" data-kind="综合类期刊" data-hint="用实际决策描述模型要确定的量，再交代取舍依据、约束和影响结果的关键假设。">
+  <div class="sample-tag"><b>决策建模</b><span>能源系统</span></div>
+  <h3 class="s6">先交代模型要替规划者做哪些决定</h3>
+  <p class="sample-text">在给定年度减排目标下，模型以平准化度电成本最低为目标，按十年分期确定新建风电和光伏电站的位置、装机容量与建设时点。基准情景中，电站的平均寿命取 25 年。</p>
+  <a class="sample-source" href="papers.html#EC07" title="Accelerating the energy transition towards photovoltaic and wind in China"><b>中国风光电站选址与建设规划</b> <span>Nature · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看中国风光电站选址与建设规划的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先交代模型要替规划者做哪些决定</h2>
+    <h3>落笔示例</h3><p class="passage">在给定年度减排目标下，模型以平准化度电成本最低为目标，按十年分期确定新建风电和光伏电站的位置、装机容量与建设时点。基准情景中，电站的平均寿命取 25 年。</p>
+    <h3>原论文怎么写</h3><p>先说清选址、容量和建设时点由模型决定，再定义平准化度电成本，注明电站寿命和减排目标约束。</p>
+    <h3>用到自己的论文里</h3><p>用实际决策描述模型要确定的量，再交代取舍依据、约束和影响结果的关键假设。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-023-06180-8" target="_blank" rel="noopener">Accelerating the energy transition towards photovoltaic and wind in China ↗</a>
+    <span>Yijing Wang 等 · Nature · 2023</span><a href="papers.html#EC07">论文库 · 各章可学之处 →</a></div>
   </template>
 </article></div>
   <div class="sample-tail">
@@ -223,7 +331,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>展示方法与设计</em></div>
-  <div class="fstrip"><a href="figures.html#MS01_F2"><span class="plate"><img src="../img/MS01_F2.webp" alt="原子结构局部放大与表面状态序列" loading="lazy"></span><span class="s6">原子结构局部放大与表面状态序列<small>Nature Communications · 2022</small></span></a><a href="figures.html#EN01_F1"><span class="plate"><img src="../img/EN01_F1.webp" alt="材料制备流程与显微表征组图" loading="lazy"></span><span class="s6">材料制备流程与显微表征组图<small>Nature Communications · 2022</small></span></a><a href="figures.html#EN02_F5"><span class="plate"><img src="../img/EN02_F5.webp" alt="闭孔形成机理图（分支与温度演化）" loading="lazy"></span><span class="s6">闭孔形成机理图（分支与温度演化）<small>Nature Communications · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#EC02_F5"><span class="plate"><img src="../img/EC02_F5.jpg" alt="两条制备路线的形貌演化" loading="lazy"></span><span class="s6">两条制备路线的形貌演化<small>Nature Communications · 2023</small></span></a><a href="figures.html#BT08_F1"><span class="plate"><img src="../img/BT08_F1.jpg" alt="器件剖面与原子尺度界面模型" loading="lazy"></span><span class="s6">器件剖面与原子尺度界面模型<small>Nature Communications · 2023</small></span></a><a href="figures.html#EN02_F5"><span class="plate"><img src="../img/EN02_F5.webp" alt="闭孔形成机理图（分支与温度演化）" loading="lazy"></span><span class="s6">闭孔形成机理图（分支与温度演化）<small>Nature Communications · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -242,26 +350,26 @@
   </details>
 </section>
 <section class="sec" id="evidence">
-  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>材料与能源 · 6 篇</em></div>
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>材料与能源 · 30 篇</em></div>
   <p class="ev-intro">以下统计展示样本怎样安排步骤、图示和关键参数。点任意一条，看是哪些论文做到了。</p>
   <ul class="meters" id="meters">
-    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">使用总览图说明研究过程<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 5 篇">5<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:83.3%"></i></span><div class="who"><p>做到的 5 篇，按被引排序。<a href="papers.html#rule=method.fig">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
-    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开头先交代整体思路<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.overview">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
-    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">小节标题说明具体内容<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.titles">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
-    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">为多数关键设计说明理由<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.why">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
-    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">说明假设或适用条件<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.assume">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">小节标题说明具体内容<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 28 篇">28<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:93.3%"></i></span><div class="who"><p>做到的 28 篇，按被引排序。<a href="papers.html#rule=method.titles">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MT07">MatterGen<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#EC01">钙钛矿薄膜的组分均匀化<small>Nature</small></a><a href="papers.html#EC07">中国风光电站选址与建设规划<small>Nature</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EC04">钌团簇的尺寸与析氢活性<small>Nature Communications</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a><a href="papers.html#EC05">钌表面的界面水与析氢中间体<small>Nature Communications</small></a><a href="papers.html#EC02">成膜过程中的分子聚集调控<small>Nature Communications</small></a><a href="papers.html#EC06">凸起式铂单原子位点<small>Nature Communications</small></a><a href="papers.html#EC08">全球光伏发电扩张趋势<small>Nature Communications</small></a><a href="papers.html#EC03">无铅双钙钛矿薄膜氢化<small>Nature Communications</small></a><a href="papers.html#BT01">透明质酸凝胶锌电池<small>Nature Communications</small></a><a href="papers.html#MT04">耐低温纤维素水凝胶<small>Nature Communications</small></a><a href="papers.html#MT06">高缠结双网络水凝胶<small>Nature Communications</small></a><a href="papers.html#MT05">自黏导电聚合物<small>Nature Communications</small></a><a href="papers.html#MT01">低矫顽力软磁合金<small>Nature</small></a><a href="papers.html#BT02">弱溶剂化锌电解液<small>Nature Communications</small></a><a href="papers.html#BT06">低温下的锂离子传输瓶颈<small>Nature Communications</small></a><a href="papers.html#BT04">调节锰基正极的钠层间距<small>Nature Communications</small></a><a href="papers.html#MT03">增材制造钛氧铁合金<small>Nature</small></a><a href="papers.html#BT03">无负极锌电池的选择性嵌入<small>Nature Communications</small></a><a href="papers.html#MT02">仿生镁钛复合材料<small>Nature Communications</small></a><a href="papers.html#MT08">PET-MAD<small>Nature Communications</small></a><a href="papers.html#BT05">碱性水系钠离子电池<small>Nature Communications</small></a><a href="papers.html#BT07">石榴石电解质的晶界稳定性<small>Nature Communications</small></a><a href="papers.html#BT08">银碳中间层调控锂沉积<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">说明假设或适用条件<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 23 篇">23<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:76.7%"></i></span><div class="who"><p>做到的 23 篇，按被引排序。<a href="papers.html#rule=method.assume">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MT07">MatterGen<small>Nature</small></a><a href="papers.html#EC07">中国风光电站选址与建设规划<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EC04">钌团簇的尺寸与析氢活性<small>Nature Communications</small></a><a href="papers.html#EC08">全球光伏发电扩张趋势<small>Nature Communications</small></a><a href="papers.html#BT01">透明质酸凝胶锌电池<small>Nature Communications</small></a><a href="papers.html#MT04">耐低温纤维素水凝胶<small>Nature Communications</small></a><a href="papers.html#MT06">高缠结双网络水凝胶<small>Nature Communications</small></a><a href="papers.html#MT05">自黏导电聚合物<small>Nature Communications</small></a><a href="papers.html#MT01">低矫顽力软磁合金<small>Nature</small></a><a href="papers.html#BT02">弱溶剂化锌电解液<small>Nature Communications</small></a><a href="papers.html#BT06">低温下的锂离子传输瓶颈<small>Nature Communications</small></a><a href="papers.html#BT04">调节锰基正极的钠层间距<small>Nature Communications</small></a><a href="papers.html#MT03">增材制造钛氧铁合金<small>Nature</small></a><a href="papers.html#BT03">无负极锌电池的选择性嵌入<small>Nature Communications</small></a><a href="papers.html#MT02">仿生镁钛复合材料<small>Nature Communications</small></a><a href="papers.html#MT08">PET-MAD<small>Nature Communications</small></a><a href="papers.html#BT05">碱性水系钠离子电池<small>Nature Communications</small></a><a href="papers.html#BT07">石榴石电解质的晶界稳定性<small>Nature Communications</small></a><a href="papers.html#BT08">银碳中间层调控锂沉积<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">使用总览图说明研究过程<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 19 篇">19<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:63.3%"></i></span><div class="who"><p>做到的 19 篇，按被引排序。<a href="papers.html#rule=method.fig">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MT07">MatterGen<small>Nature</small></a><a href="papers.html#EC07">中国风光电站选址与建设规划<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a><a href="papers.html#EC05">钌表面的界面水与析氢中间体<small>Nature Communications</small></a><a href="papers.html#EC03">无铅双钙钛矿薄膜氢化<small>Nature Communications</small></a><a href="papers.html#MT04">耐低温纤维素水凝胶<small>Nature Communications</small></a><a href="papers.html#MT06">高缠结双网络水凝胶<small>Nature Communications</small></a><a href="papers.html#MT05">自黏导电聚合物<small>Nature Communications</small></a><a href="papers.html#BT02">弱溶剂化锌电解液<small>Nature Communications</small></a><a href="papers.html#BT06">低温下的锂离子传输瓶颈<small>Nature Communications</small></a><a href="papers.html#BT04">调节锰基正极的钠层间距<small>Nature Communications</small></a><a href="papers.html#MT03">增材制造钛氧铁合金<small>Nature</small></a><a href="papers.html#MT02">仿生镁钛复合材料<small>Nature Communications</small></a><a href="papers.html#BT05">碱性水系钠离子电池<small>Nature Communications</small></a><a href="papers.html#BT08">银碳中间层调控锂沉积<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">开头先交代整体思路<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.overview">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">为多数关键设计说明理由<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.why">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
     <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">较完整地列出模型或工艺参数<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=method.hparams">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
     <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">先定义问题和符号<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 2 篇">2<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:33.3%"></i></span><div class="who"><p>做到的 2 篇，按被引排序。<a href="papers.html#rule=method.notation">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
   </ul>
-  <button class="ev-more" id="ev-more" data-label="查看全部 7 条">查看全部 7 条</button>
+  <button class="ev-more" id="ev-more" data-label="首批 6 篇的另外 4 项观察">首批 6 篇的另外 4 项观察</button>
   <div class="quote">
-    <div class="big s9">5<small> / 6</small></div>
-    <p>样本里有 5 篇使用了<b>总览图</b>。可以先用图说明有哪些样品或数据流，再在正文交代关键参数。</p>
+    <div class="big s9">19<small> / 30</small></div>
+    <p>有 19 篇论文符合“<b>使用总览图说明研究过程</b>”这一项。涉及多种样品时，先给读者一张流程图，说明各组从哪一步开始分开处理。</p>
   </div>
   <p class="caveat">方法内容可能分散在正文、Methods 和补充材料中。参数项按论文类型分别记录制备条件、模型超参数或技术经济参数。</p>
 </section>
 <div class="write-source">
-  <a class="proof" href="papers.html"><span class="pf-n s9">6</span><span class="pf-t">篇高引论文<small>合计被引 0.9 万次 · 32 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>1</b></span><span class="vt gold">Nature 子刊 <b>3</b></span><span class="vt gold">Science <b>1</b></span><span class="vt">EES <b>1</b></span></span><span class="pf-go">看论文库 →</span></a>
+  <a class="proof" href="papers.html"><span class="pf-n s9">30</span><span class="pf-t">篇高引论文<small>合计被引 2.2 万次 · 32 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>6</b></span><span class="vt gold">Nature 子刊 <b>22</b></span><span class="vt gold">Science <b>1</b></span><span class="vt">EES <b>1</b></span></span><span class="pf-go">看论文库 →</span></a>
   <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
 </div>
 <nav class="pn" aria-label="上一章和下一章">
@@ -306,6 +414,6 @@
 
 <script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/section.js?v=508652765a"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
 </body>
 </html>

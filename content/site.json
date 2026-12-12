@@ -45,11 +45,11 @@
       "id": "energy",
       "name": "材料与能源",
       "dir": "energy/",
-      "gallery": ["EN02_F5","MS02_F2","EN01_F1","MS01_F1","EN02_F6","MS02_F1","MS01_F5","EN02_F7","MS01_F2"],
+      "gallery": ["BT06_F1","MT03_F2","EC05_F1","MT07_F1","EC08_F1","MT06_F5","EC02_F5","MT08_F1","BT03_F3","EN02_F5","EC04_F3","MS02_F1","BT08_F1","EN02_F6","EC01_F4","MS01_F1","MS02_F2","MT04_F4","BT04_F1","BT05_F5","EN01_F1","MS01_F2","MS01_F5","EN02_F7"],
       "strips": {
-        "intro": ["EN02_F5","MS02_F1","MS01_F1"],
-        "method": ["MS01_F2","EN01_F1","EN02_F5"],
-        "experiments": ["EN02_F6","MS01_F5","EN02_F7"]
+        "intro": ["BT06_F1","EC08_F1","MT07_F1"],
+        "method": ["EC02_F5","BT08_F1","EN02_F5"],
+        "experiments": ["MT03_F2","EC04_F3","BT03_F3"]
       }
     }
   ],

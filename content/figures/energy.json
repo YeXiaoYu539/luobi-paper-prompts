@@ -34,7 +34,7 @@
       "DOI": "10.1038/s41467-023-39637-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "能源",
+    "direction": "钠离子电池",
     "tone": "暖色系",
     "tasks": [
       "钠离子电池",
@@ -87,7 +87,7 @@
       "DOI": "10.1038/s41467-022-29939-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "材料",
+    "direction": "计算材料",
     "tone": "冷色系",
     "tasks": [
       "原子结构",
@@ -136,7 +136,7 @@
       "DOI": "10.1038/s41467-022-29939-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "材料",
+    "direction": "计算材料",
     "tone": "蓝色系",
     "tasks": [
       "材料结构",
@@ -181,7 +181,7 @@
       "DOI": "10.1038/s41467-023-39637-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "能源",
+    "direction": "钠离子电池",
     "tone": "多色系",
     "tasks": [
       "电池性能",
@@ -231,7 +231,7 @@
       "DOI": "10.1038/s41467-022-29939-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "材料",
+    "direction": "计算材料",
     "tone": "多色系",
     "tasks": [
       "学习曲线",
@@ -276,7 +276,7 @@
       "DOI": "10.1038/s41586-023-06735-9",
       "协议": "CC BY 4.0"
     },
-    "direction": "材料",
+    "direction": "计算材料",
     "tone": "冷色系",
     "tasks": [
       "材料发现",
@@ -330,7 +330,7 @@
       "DOI": "10.1038/s41467-022-29875-4",
       "协议": "CC BY 4.0"
     },
-    "direction": "能源",
+    "direction": "电催化制氢",
     "tone": "多色系",
     "tasks": [
       "水电解",
@@ -382,7 +382,7 @@
       "DOI": "10.1038/s41467-023-39637-5",
       "协议": "CC BY 4.0"
     },
-    "direction": "能源",
+    "direction": "钠离子电池",
     "tone": "多色系",
     "tasks": [
       "钠离子电池",
@@ -432,7 +432,7 @@
       "DOI": "10.1038/s41586-023-06735-9",
       "协议": "CC BY 4.0"
     },
-    "direction": "材料",
+    "direction": "计算材料",
     "tone": "冷色系",
     "tasks": [
       "材料发现",
@@ -446,5 +446,730 @@
       "GNoME"
     ],
     "credit": "原文图 1，期刊原图转为 WebP，未裁切"
+  },
+  {
+    "id": "MT03_F2",
+    "大类": "数据图",
+    "名称": "多组样品的应力–应变曲线",
+    "风格要点": [
+      "每条曲线保留自己的断点，读者可以同时比较峰值和延伸范围。",
+      "把各组共用的加工条件写在图内空白处，图例只列变化的成分。"
+    ],
+    "配色": [
+      {
+        "hex": "#00A04E",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#684099",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#2A35E7",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#C3232B",
+        "用途": "参考色 4"
+      },
+      {
+        "hex": "#191919",
+        "用途": "参考色 5"
+      }
+    ],
+    "出处": {
+      "标题": "Strong and ductile titanium–oxygen–iron alloys by additive manufacturing",
+      "第一作者": "Tingting Song 等",
+      "发表处": "Nature",
+      "年份": "2023",
+      "DOI": "10.1038/s41586-023-05952-6",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "结构材料",
+    "tone": "多色系",
+    "tasks": [
+      "拉伸性能",
+      "应力应变曲线",
+      "断裂伸长率",
+      "增材制造",
+      "钛合金",
+      "成分对比"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10232360.1/41586_2023_5952_Fig2_HTML.jpg",
+    "credit": "原文图 2，PMC 原图，未裁切"
+  },
+  {
+    "id": "MT06_F5",
+    "大类": "组合图",
+    "名称": "裂纹演化与网络变形对照",
+    "风格要点": [
+      "每行放一种材料，中间按拉伸进程排照片，两端用线图解释局部变形。",
+      "迁移到老化或磨损实验时，保留相同视野，并逐帧标注各自的载荷或时刻。"
+    ],
+    "配色": [
+      {
+        "hex": "#DBE4ED",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#6E8094",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#323B4C",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#837DA3",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Tough double network hydrogels with rapid self-reinforcement and low hysteresis based on highly entangled networks",
+      "第一作者": "Ruixin Zhu 等",
+      "发表处": "Nature Communications",
+      "年份": "2024",
+      "DOI": "10.1038/s41467-024-45485-8",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "高分子材料",
+    "tone": "冷色系",
+    "tasks": [
+      "水凝胶",
+      "裂纹扩展",
+      "偏光图像",
+      "损伤演变",
+      "结构示意",
+      "拉伸试验"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10864390.1/41467_2024_45485_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "MT07_F1",
+    "大类": "示意图",
+    "名称": "从随机晶体到目标材料的生成流程",
+    "风格要点": [
+      "将结构如何变化、模型如何训练、目标如何输入分成三个独立区域。",
+      "用同一套结构符号贯穿各区，读者可以从最终例子回看对应的输入条件。"
+    ],
+    "配色": [
+      {
+        "hex": "#FFCF77",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#B6DFD1",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#83A49B",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#ABD452",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "A generative model for inorganic materials design",
+      "第一作者": "Claudio Zeni 等",
+      "发表处": "Nature",
+      "年份": "2025",
+      "DOI": "10.1038/s41586-025-08628-5",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "计算材料",
+    "tone": "暖色系",
+    "tasks": [
+      "MatterGen",
+      "生成模型",
+      "扩散模型",
+      "材料逆向设计",
+      "预训练",
+      "条件生成"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11922738.1/41586_2025_8628_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "MT08_F1",
+    "大类": "数据图",
+    "名称": "精度与训练规模的帕累托前沿",
+    "风格要点": [
+      "横纵轴比较投入与误差，色条补充第三个量，虚线只连接处于前沿的点。",
+      "重点模型单独换点形，次要参照点降低饱和度，便于读者复核相对位置。"
+    ],
+    "配色": [
+      {
+        "hex": "#432064",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#2D698B",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#208F86",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#69CA61",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "PET-MAD as a lightweight universal interatomic potential for advanced materials modeling",
+      "第一作者": "Arslan Mazitov 等",
+      "发表处": "Nature Communications",
+      "年份": "2025",
+      "DOI": "10.1038/s41467-025-65662-7",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "计算材料",
+    "tone": "冷色系",
+    "tasks": [
+      "模型对比",
+      "帕累托前沿",
+      "训练数据",
+      "计算效率",
+      "性能权衡",
+      "散点图"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12660877.1/41467_2025_65662_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "MT04_F4",
+    "大类": "组合图",
+    "名称": "把实物变形与力学测试放在一起",
+    "风格要点": [
+      "上排照片展示样品受力时的变化，下排曲线和统计图量化这些变化。",
+      "挑选能对应同一项测量的照片，按载荷顺序排，方便从现象定位到曲线。"
+    ],
+    "配色": [
+      {
+        "hex": "#B87D41",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E0B593",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#DA5149",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#3962BE",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Strong, tough, ionic conductive, and freezing-tolerant all-natural hydrogel enabled by cellulose-bentonite coordination interactions",
+      "第一作者": "Siheng Wang 等",
+      "发表处": "Nature Communications",
+      "年份": "2022",
+      "DOI": "10.1038/s41467-022-30224-8",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "高分子材料",
+    "tone": "暖色系",
+    "tasks": [
+      "实物照片",
+      "形变",
+      "水凝胶",
+      "拉伸压缩",
+      "模量",
+      "断裂韧性"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9213515.1/41467_2022_30224_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "BT06_F1",
+    "大类": "示意图",
+    "名称": "两种温度下的界面传输路径",
+    "风格要点": [
+      "上下两行沿用相同界面和图例，读者可以直接找出温度改变后受阻的环节。",
+      "用编号串起各步骤，强调符号只放在两个条件出现差异的位置。"
+    ],
+    "配色": [
+      {
+        "hex": "#B7D7EC",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#BBD8AA",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#FFE395",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#EFB084",
+        "用途": "参考色 4"
+      },
+      {
+        "hex": "#D3A5E5",
+        "用途": "参考色 5"
+      }
+    ],
+    "出处": {
+      "标题": "Temperature-dependent interphase formation and Li+ transport in lithium metal batteries",
+      "第一作者": "Suting Weng 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-40221-0",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "锂金属电池",
+    "tone": "冷色系",
+    "tasks": [
+      "低温",
+      "离子传输",
+      "反应路径",
+      "电极界面",
+      "机理对照",
+      "界面膜"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10368715.1/41467_2023_40221_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "BT03_F3",
+    "大类": "组合图",
+    "名称": "元素分布与局部谱线相互印证",
+    "风格要点": [
+      "先用全貌图定位，再按相同顺序放元素分布和谱线，保留标尺与元素标签。",
+      "在对照组和实验组之间复用边框色，让读者能沿着颜色找到对应的局部证据。"
+    ],
+    "配色": [
+      {
+        "hex": "#DB372E",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#204FFD",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#159D93",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#EFBE35",
+        "用途": "参考色 4"
+      },
+      {
+        "hex": "#28164A",
+        "用途": "参考色 5"
+      }
+    ],
+    "出处": {
+      "标题": "Enabling selective zinc-ion intercalation by a eutectic electrolyte for practical anodeless zinc batteries",
+      "第一作者": "Chang Li 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-38460-2",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "水系锌电池",
+    "tone": "多色系",
+    "tasks": [
+      "显微表征",
+      "元素分布",
+      "EDS",
+      "能谱",
+      "EELS",
+      "高分辨率",
+      "显微图"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10224959.1/41467_2023_38460_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "BT04_F1",
+    "大类": "示意图",
+    "名称": "层间距变化的晶体结构对照",
+    "风格要点": [
+      "并列展示两种层状结构，保持晶体朝向和相同元素的颜色一致。",
+      "用尺寸线标出需要比较的间距，电荷或受力方向留在层间空白处。"
+    ],
+    "配色": [
+      {
+        "hex": "#9DC2DC",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#E273D2",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#8E41A7",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#E5C230",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Engineering Na+-layer spacings to stabilize Mn-based layered cathodes for sodium-ion batteries",
+      "第一作者": "Wenhua Zuo 等",
+      "发表处": "Nature Communications",
+      "年份": "2021",
+      "DOI": "10.1038/s41467-021-25074-9",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "钠离子电池",
+    "tone": "冷色系",
+    "tasks": [
+      "晶体结构",
+      "层间距",
+      "锰基层状正极",
+      "静电相互作用",
+      "结构对照"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8360981.1/41467_2021_25074_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "BT05_F5",
+    "大类": "数据图",
+    "名称": "用原位谱图追踪充放电过程",
+    "风格要点": [
+      "把电压曲线贴在衍射热图一侧，沿同一进程对齐两张图，便于定位峰位变化。",
+      "下方单列关键状态的谱线，保留各图横轴范围、强度标度和峰位注释。"
+    ],
+    "配色": [
+      {
+        "hex": "#0018D1",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#1655EE",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#1B9CC4",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#FF9208",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Alkaline-based aqueous sodium-ion batteries for large-scale energy storage",
+      "第一作者": "Han Wu 等",
+      "发表处": "Nature Communications",
+      "年份": "2024",
+      "DOI": "10.1038/s41467-024-44855-6",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "钠离子电池",
+    "tone": "蓝色系",
+    "tasks": [
+      "原位表征",
+      "XRD",
+      "衍射",
+      "热力图",
+      "充放电",
+      "晶相演化"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10794691.1/41467_2024_44855_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "BT08_F1",
+    "大类": "示意图",
+    "名称": "器件剖面与原子尺度界面模型",
+    "风格要点": [
+      "左侧在同一个器件剖面里比较两种沉积位置，右侧把关键界面放大到原子尺度。",
+      "跨尺度展示时让层次和颜色相互对应，另用图例解释新增的局部符号。"
+    ],
+    "配色": [
+      {
+        "hex": "#CF6F22",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#64963F",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#1F56A8",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#1C7271",
+        "用途": "参考色 4"
+      },
+      {
+        "hex": "#B8A191",
+        "用途": "参考色 5"
+      }
+    ],
+    "出处": {
+      "标题": "Surface engineering of inorganic solid-state electrolytes via interlayers strategy for developing long-cycling quasi-all-solid-state lithium batteries",
+      "第一作者": "Ju-Sik Kim 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-36401-7",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "锂金属电池",
+    "tone": "多色系",
+    "tasks": [
+      "电池结构",
+      "固态电解质",
+      "锂沉积",
+      "原子模型",
+      "跨尺度",
+      "失效机理"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9922298.1/41467_2023_36401_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "EC02_F5",
+    "大类": "示意图",
+    "名称": "两条制备路线的形貌演化",
+    "风格要点": [
+      "横向按旋涂进程推进，纵向比较两种处理，顶部统一标明工艺节点。",
+      "只画关键节点间变化的结构，让读者看出两条路线从哪一步开始分化。"
+    ],
+    "配色": [
+      {
+        "hex": "#E5A8D2",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#8AAAD3",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#AF6CCD",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#EFCAE9",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "19.31% binary organic solar cell and low non-radiative recombination enabled by non-monotonic intermediate state transition",
+      "第一作者": "Jiehao Fu 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-37526-5",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "有机光伏",
+    "tone": "冷色系",
+    "tasks": [
+      "有机太阳能电池",
+      "薄膜制备",
+      "旋涂",
+      "形貌演化",
+      "工艺对照",
+      "时间序列"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10063688.1/41467_2023_37526_Fig5_HTML.jpg",
+    "credit": "原文图 5，PMC 原图，未裁切"
+  },
+  {
+    "id": "EC04_F3",
+    "大类": "数据图",
+    "名称": "从极化曲线到催化性能对标",
+    "风格要点": [
+      "原始曲线、指定工况的读数、拟合斜率与文献对标分列四格，样品颜色贯穿前三格。",
+      "先注明提取单值的工况，再用突出点形把自有数据放回可比的文献范围。"
+    ],
+    "配色": [
+      {
+        "hex": "#F5B25B",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#632DA7",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#1628D2",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#F276BE",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Subnanometric Ru clusters with upshifted D band center improve performance for alkaline hydrogen evolution reaction",
+      "第一作者": "Qi Hu 等",
+      "发表处": "Nature Communications",
+      "年份": "2022",
+      "DOI": "10.1038/s41467-022-31660-2",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "电催化制氢",
+    "tone": "多色系",
+    "tasks": [
+      "电催化",
+      "析氢",
+      "极化曲线",
+      "Tafel斜率",
+      "过电位",
+      "文献对比"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9270335.1/41467_2022_31660_Fig3_HTML.jpg",
+    "credit": "原文图 3，PMC 原图，未裁切"
+  },
+  {
+    "id": "EC01_F4",
+    "大类": "组合图",
+    "名称": "光伏器件的效率、尺寸与稳定性",
+    "风格要点": [
+      "上半部汇集器件性能与样品照片，下半部留给时间跨度更长的稳定性曲线。",
+      "不同测试沿用相同组色，样品面积、持续时间和误差棒含义分别写清。"
+    ],
+    "配色": [
+      {
+        "hex": "#1B3894",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#A2284D",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#6483C4",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#D4667F",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Homogenizing out-of-plane cation composition in perovskite solar cells",
+      "第一作者": "Zheng Liang 等",
+      "发表处": "Nature",
+      "年份": "2023",
+      "DOI": "10.1038/s41586-023-06784-0",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "钙钛矿光伏",
+    "tone": "冷色系",
+    "tasks": [
+      "光伏器件",
+      "电流电压",
+      "效率",
+      "稳定性",
+      "寿命测试",
+      "误差棒"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10733143.1/41586_2023_6784_Fig4_HTML.jpg",
+    "credit": "原文图 4，PMC 原图，未裁切"
+  },
+  {
+    "id": "EC05_F1",
+    "大类": "组合图",
+    "名称": "界面反应示意与颗粒成分实证",
+    "风格要点": [
+      "主画面说明反应发生的位置，右上角用显微图和元素分布验证颗粒结构。",
+      "把实测小图放在主图留白处，明确区分模型中的颜色约定和仪器测得的信号。"
+    ],
+    "配色": [
+      {
+        "hex": "#1E3E91",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#48A9DE",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#A32346",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#E6832E",
+        "用途": "参考色 4"
+      }
+    ],
+    "出处": {
+      "标题": "Revealing the role of interfacial water and key intermediates at ruthenium surfaces in the alkaline hydrogen evolution reaction",
+      "第一作者": "Xing Chen 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-41030-1",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "电催化制氢",
+    "tone": "多色系",
+    "tasks": [
+      "拉曼光谱",
+      "电催化",
+      "核壳结构",
+      "元素映射",
+      "机理模型",
+      "显微照片"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10468501.1/41467_2023_41030_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
+  },
+  {
+    "id": "EC08_F1",
+    "大类": "数据图",
+    "名称": "多种发电技术占比随时间变化",
+    "风格要点": [
+      "总量固定为百分之百，每一条色带代表一种技术，带宽反映该年的发电占比。",
+      "让关注的类别贴近上沿或下沿，读者更容易比较起止年份。图注写明情景假设。"
+    ],
+    "配色": [
+      {
+        "hex": "#F88070",
+        "用途": "参考色 1"
+      },
+      {
+        "hex": "#81B7F5",
+        "用途": "参考色 2"
+      },
+      {
+        "hex": "#2C9B3D",
+        "用途": "参考色 3"
+      },
+      {
+        "hex": "#868686",
+        "用途": "参考色 4"
+      },
+      {
+        "hex": "#A05126",
+        "用途": "参考色 5"
+      }
+    ],
+    "出处": {
+      "标题": "The momentum of the solar energy transition",
+      "第一作者": "Femke J. M. M. Nijsse 等",
+      "发表处": "Nature Communications",
+      "年份": "2023",
+      "DOI": "10.1038/s41467-023-41971-7",
+      "协议": "CC BY 4.0"
+    },
+    "direction": "能源系统",
+    "tone": "多色系",
+    "tasks": [
+      "堆叠面积",
+      "占比趋势",
+      "情景预测",
+      "电力结构",
+      "能源转型",
+      "时间演化"
+    ],
+    "sourceUrl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10582067.1/41467_2023_41971_Fig1_HTML.jpg",
+    "credit": "原文图 1，PMC 原图，未裁切"
   }
 ]

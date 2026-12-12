@@ -12,7 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="assets/site.css?v=f216f87c7c">
-<link rel="stylesheet" href="assets/section.css?v=410ca1e688">
+<link rel="stylesheet" href="assets/section.css?v=f4d6359ea1">
 </head>
 <body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的引言">
 <div class="wrap">
@@ -28,7 +28,7 @@
       <h5>研究领域</h5>
       <a href="intro.html" class="on" aria-current="true"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="rcv/intro.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
-      <a href="energy/intro.html"><b>材料与能源</b><small>6 篇论文</small></a>
+      <a href="energy/intro.html"><b>材料与能源</b><small>30 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
@@ -82,7 +82,7 @@
       <p>以下是同一假设课题的三段开头，均由落笔编写。</p>
       <div class="compare-grid"><article><h3>现实场景</h3><p>实验室常在恒定室温下测试电池散热。到了夏季的户外储能站，环境温度与充放电功率同时变化，冷却系统还要在有限的用电预算内控制电芯温差。</p><button class="adopt" data-example="BM03">借鉴这种写法</button></article><article><h3>方法瓶颈</h3><p>提高冷却液流量可以加快电池散热，却也增加了泵的功耗。随着储能系统规模增大，如何在控制温差的同时降低冷却能耗，成为运行策略设计的一个难点。</p><button class="adopt" data-example="MS01">借鉴这种写法</button></article><article><h3>科学问题</h3><p>同一电池模组中的电芯即便以相同电流充放电，温升也可能不同。要判断这类差异能否通过调整冷却液流量来缓解，需要厘清局部流动如何影响各处的换热。</p><button class="adopt" data-example="EN02">借鉴这种写法</button></article></div>
     </dialog></div>
-  <div class="samples"><article class="sample" data-key="BM03" data-style="现实场景" data-dir="生物医学工程" data-kind="综合类期刊" data-hint="可以把研究对象放回真实使用场景，看看哪些实验条件随之改变，再从这些变化引出设计动机。">
+  <div class="samples"><article class="sample" id="sample-BM03" data-key="BM03" data-style="现实场景" data-dir="生物医学工程" data-kind="综合类期刊" data-hint="可以把研究对象放回真实使用场景，看看哪些实验条件随之改变，再从这些变化引出设计动机。">
   <div class="sample-tag"><b>现实场景</b><span>生物医学工程</span></div>
   <h3 class="s6">从走下跑步机后遇到的难题写起</h3>
   <p class="sample-text">在实验室里，研究人员可以让佩戴者在跑步机上匀速行走，反复调整外骨骼的助力参数。走进街巷，行人时走时停，步速也随之变化。怎样在这样短促、多变的步行过程中找到适合个人的助力方式？</p>
@@ -100,7 +100,7 @@
     <span>Patrick Slade 等 · Nature · 2022</span><a href="papers.html#BM03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="MS01" data-style="方法瓶颈" data-dir="材料" data-kind="综合类期刊" data-hint="顺着已有方法解决问题的过程，找出它留下或转移到别处的代价，用它引出本文的改进。">
+<article class="sample" id="sample-MS01" data-key="MS01" data-style="方法瓶颈" data-dir="材料" data-kind="综合类期刊" data-hint="顺着已有方法解决问题的过程，找出它留下或转移到别处的代价，用它引出本文的改进。">
   <div class="sample-tag"><b>方法瓶颈</b><span>材料</span></div>
   <h3 class="s6">追问计算提速后，代价转移到了哪里</h3>
   <p class="sample-text">分子动力学模拟需要反复计算原子间的作用力。采用机器学习势可降低单次计算的成本，但要达到接近第一性原理计算的精度，训练时往往还要用到大量成本高昂的第一性原理数据。</p>
@@ -118,7 +118,7 @@
     <span>Simon Batzner 等 · Nature Communications · 2022</span><a href="papers.html#MS01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="EN02" data-style="科学问题" data-dir="能源" data-kind="综合类期刊" data-hint="可以从已测得的性能出发，借助已有研究揭示的关联，逐步收窄到本文要解释的机制。">
+<article class="sample" id="sample-EN02" data-key="EN02" data-style="科学问题" data-dir="能源" data-kind="综合类期刊" data-hint="可以从已测得的性能出发，借助已有研究揭示的关联，逐步收窄到本文要解释的机制。">
   <div class="sample-tag"><b>科学问题</b><span>能源</span></div>
   <h3 class="s6">从电池容量追问材料内部的孔如何形成</h3>
   <p class="sample-text">硬碳用作钠离子电池负极时，其低电压平台容量与材料内部的闭孔有关。要在制备时调控这些孔，就需要弄清它们的来源。以木材为原料时，不同组分在碳化过程中如何影响闭孔的形成？</p>
@@ -136,7 +136,7 @@
     <span>Zheng Tang 等 · Nature Communications · 2023</span><a href="papers.html#EN02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="EV02" data-style="质疑假设" data-dir="环境工程" data-kind="领域期刊" data-hint="追溯一个常见判断的证据来源，看看研究条件发生了哪些变化，再把尚存的争议写成能检验的问题。">
+<article class="sample" id="sample-EV02" data-key="EV02" data-style="质疑假设" data-dir="环境工程" data-kind="领域期刊" data-hint="追溯一个常见判断的证据来源，看看研究条件发生了哪些变化，再把尚存的争议写成能检验的问题。">
   <div class="sample-tag"><b>质疑假设</b><span>环境工程</span></div>
   <h3 class="s6">常见的担忧，在新模型上还成立吗</h3>
   <p class="sample-text">深度学习模型在降雨径流模拟中表现出较高的精度，但人们仍担心，洪峰一旦超出训练样本的范围，预测就会失准。这一判断主要来自早期浅层网络的实验，它对今天的深度模型是否仍然适用？</p>
@@ -154,7 +154,7 @@
     <span>Jonathan Frame 等 · HESS · 2022</span><a href="papers.html#EV02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="ED03" data-style="技术机会" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="从现有方案缺少的能力出发，解释一项技术进展怎样补上它，让读者看出新方案为何可行。">
+<article class="sample" id="sample-ED03" data-key="ED03" data-style="技术机会" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="从现有方案缺少的能力出发，解释一项技术进展怎样补上它，让读者看出新方案为何可行。">
   <div class="sample-tag"><b>技术机会</b><span>电子与半导体</span></div>
   <h3 class="s6">先解释新技术能补上哪项能力</h3>
   <p class="sample-text">无源衍射神经网络可利用波的传播并行计算，但器件制成后，网络的功能也随之固定。数字编码超表面能够实时调控电磁波，这为衍射网络在运行中调整节点权重提供了可能。</p>
@@ -172,7 +172,7 @@
     <span>Che Liu 等 · Nature Electronics · 2022</span><a href="papers.html#ED03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="MS02" data-style="技术机会" data-dir="材料" data-kind="综合类期刊" data-hint="可以关注工作中反复产生却未充分利用的信息，说明它如何帮助下一轮决策，并给出可比较的指标。">
+<article class="sample" id="sample-MS02" data-key="MS02" data-style="技术机会" data-dir="材料" data-kind="综合类期刊" data-hint="可以关注工作中反复产生却未充分利用的信息，说明它如何帮助下一轮决策，并给出可比较的指标。">
   <div class="sample-tag"><b>技术机会</b><span>材料</span></div>
   <h3 class="s6">让本轮计算结果指导下一轮材料筛选</h3>
   <p class="sample-text">在大量候选晶体中筛选稳定结构，需要反复进行成本高昂的第一性原理计算。每次计算既能检验一个候选结构，也能为模型提供新的训练样本。能否用这些样本指导下一轮筛选？</p>
@@ -190,7 +190,7 @@
     <span>Amil Merchant 等 · Nature · 2023</span><a href="papers.html#MS02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="MS03" data-style="质疑假设" data-dir="材料" data-kind="综合类期刊" data-hint="如果方法依赖简化假设，可以在介绍研究对象时解释它为何适合检验这项假设，以及适用条件。">
+<article class="sample" id="sample-MS03" data-key="MS03" data-style="质疑假设" data-dir="材料" data-kind="综合类期刊" data-hint="如果方法依赖简化假设，可以在介绍研究对象时解释它为何适合检验这项假设，以及适用条件。">
   <div class="sample-tag"><b>质疑假设</b><span>材料</span></div>
   <h3 class="s6">忽略微观结构，什么情况下仍能筛选合金</h3>
   <p class="sample-text">高熵合金的成分组合繁多，实验能覆盖的范围却很有限。仅凭成分信息筛选合金，可以减少对微观组织数据的依赖，但这样的简化适用于哪些设计目标？低热膨胀因瓦合金提供了一个检验机会。</p>
@@ -208,7 +208,7 @@
     <span>Ziyuan Rao 等 · Science · 2022</span><a href="papers.html#MS03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="EN01" data-style="科学问题" data-dir="能源" data-kind="综合类期刊" data-hint="试着从已有共识向上游追溯，找到尚未解释的影响因素，再区分支持性能变化和解释原因的证据。">
+<article class="sample" id="sample-EN01" data-key="EN01" data-style="科学问题" data-dir="能源" data-kind="综合类期刊" data-hint="试着从已有共识向上游追溯，找到尚未解释的影响因素，再区分支持性能变化和解释原因的证据。">
   <div class="sample-tag"><b>科学问题</b><span>能源</span></div>
   <h3 class="s6">从已知的活性变化追溯到制备起点</h3>
   <p class="sample-text">在部分过渡金属氧化物催化剂中，晶格氧也会参与析氧反应。反应过程中，催化剂表面还可能发生重构。若要通过制备过程调控晶格氧活性，就需要了解前驱体如何影响重构后的催化剂。</p>
@@ -226,7 +226,7 @@
     <span>Zuyun He 等 · Nature Communications · 2022</span><a href="papers.html#EN01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="EN03" data-style="现实场景" data-dir="能源" data-kind="领域期刊" data-hint="从实际决策者需要权衡的指标出发，看看已有评估固定了哪些条件，再说明本文怎样处理这些变化。">
+<article class="sample" id="sample-EN03" data-key="EN03" data-style="现实场景" data-dir="能源" data-kind="领域期刊" data-hint="从实际决策者需要权衡的指标出发，看看已有评估固定了哪些条件，再说明本文怎样处理这些变化。">
   <div class="sample-tag"><b>现实场景</b><span>能源</span></div>
   <h3 class="s6">从制氢项目选址写到成本与排放的取舍</h3>
   <p class="sample-text">在风能和太阳能资源丰富的地区，电解水制氢可以利用富余电力。面对不同的候选地点，项目方需要同时估算每千克氢的生产成本和全生命周期排放。电价随时间变化时，这两项指标又会怎样改变？</p>
@@ -244,7 +244,7 @@
     <span>Tom Terlouw 等 · EES · 2022</span><a href="papers.html#EN03">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="A01" data-style="现实场景" data-dir="控制与机器人" data-kind="领域期刊" data-hint="可以从实际使用者需要同时完成的任务写起，说明资源限制给各个环节带来的具体困难。">
+<article class="sample" id="sample-A01" data-key="A01" data-style="现实场景" data-dir="控制与机器人" data-kind="领域期刊" data-hint="可以从实际使用者需要同时完成的任务写起，说明资源限制给各个环节带来的具体困难。">
   <div class="sample-tag"><b>现实场景</b><span>控制与机器人</span></div>
   <h3 class="s6">从机器人边走边建图的需求写起</h3>
   <p class="sample-text">机器人进入陌生环境时，需要随时知道自己在哪里，也要看清前方哪些地方可以通行。激光雷达每秒送来数十万甚至上百万个测量点，机载计算机得在处理新数据的同时，持续更新周围的地图。</p>
@@ -262,7 +262,7 @@
     <span>Wei Dong Xu 等 · IEEE TRO · 2022</span><a href="papers.html#A01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B01" data-style="质疑假设" data-dir="控制与机器人" data-kind="综合类期刊" data-hint="可以用一个具体反例检验已有方法共同依赖的前提，借此说明你的研究为什么要重新考虑这个前提。">
+<article class="sample" id="sample-B01" data-key="B01" data-style="质疑假设" data-dir="控制与机器人" data-kind="综合类期刊" data-hint="可以用一个具体反例检验已有方法共同依赖的前提，借此说明你的研究为什么要重新考虑这个前提。">
   <div class="sample-tag"><b>质疑假设</b><span>控制与机器人</span></div>
   <h3 class="s6">用野外的反例检验地图可靠的假设</h3>
   <p class="sample-text">四足机器人穿过草地时，深度相机测到的草尖高度可能与足部真正落地的位置相差很远。如果控制器把地图上的每一处隆起都当成坚实的落脚点，再精细的步态规划也可能出错。</p>
@@ -280,7 +280,7 @@
     <span>Takahiro Miki 等 · Science Robotics · 2022</span><a href="papers.html#B01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="B02" data-style="科学问题" data-dir="控制与机器人" data-kind="综合类期刊" data-hint="可以把宽泛的研究目标改写成一个能用实验回答的问题，点明比较对象和决定比较是否公平的条件。">
+<article class="sample" id="sample-B02" data-key="B02" data-style="科学问题" data-dir="控制与机器人" data-kind="综合类期刊" data-hint="可以把宽泛的研究目标改写成一个能用实验回答的问题，点明比较对象和决定比较是否公平的条件。">
   <div class="sample-tag"><b>科学问题</b><span>控制与机器人</span></div>
   <h3 class="s6">把能否追上人类冠军变成可检验的问题</h3>
   <p class="sample-text">在虚拟赛场上，强化学习策略已经能与顶尖选手较量。换到真实的无人机赛道，如果拿掉场外定位系统，让自主飞行器和人类飞手都只凭机载信息判断航向，双方的圈速还会有多大差距？</p>
@@ -298,7 +298,7 @@
     <span>Elia Kaufmann 等 · Nature · 2023</span><a href="papers.html#B02">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C01" data-style="技术机会" data-dir="计算机视觉" data-kind="会议" data-hint="可以从相邻领域已经实现的能力写起，说明把它引入你的研究时，哪些条件需要重新考虑。">
+<article class="sample" id="sample-C01" data-key="C01" data-style="技术机会" data-dir="计算机视觉" data-kind="会议" data-hint="可以从相邻领域已经实现的能力写起，说明把它引入你的研究时，哪些条件需要重新考虑。">
   <div class="sample-tag"><b>技术机会</b><span>计算机视觉</span></div>
   <h3 class="s6">从语言模型的提示能力想到图像分割</h3>
   <p class="sample-text">一段简短的提示就能让语言模型处理新的任务。图像分割也有类似的需求，例如在一张从未见过的照片上，用户只需点一下感兴趣的物体，模型就能沿着它的轮廓把它分出来。</p>
@@ -316,7 +316,7 @@
     <span>Alexander Kirillov 等 · ICCV · 2023</span><a href="papers.html#C01">论文库 · 各章可学之处 →</a></div>
   </template>
 </article>
-<article class="sample" data-key="C03" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="领域期刊" data-hint="可以并列不同路线各自擅长的部分，从难以兼顾的目标引出你的方案，并说明如何判断它有没有做到。">
+<article class="sample" id="sample-C03" data-key="C03" data-style="方法瓶颈" data-dir="计算机视觉" data-kind="领域期刊" data-hint="可以并列不同路线各自擅长的部分，从难以兼顾的目标引出你的方案，并说明如何判断它有没有做到。">
   <div class="sample-tag"><b>方法瓶颈</b><span>计算机视觉</span></div>
   <h3 class="s6">用两条技术路线的取舍引出新方法</h3>
   <p class="sample-text">从多张照片重建场景时，网格和点云便于快速绘制，连续辐射场则便于通过优化还原场景细节。难点在于，渲染连续辐射场往往需要沿视线反复采样，用户每变换一次视角，都要为此付出计算代价。</p>
@@ -412,7 +412,7 @@
 </section>
 <section class="sec" id="figs">
   <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>交代问题与研究思路</em></div>
-  <div class="fstrip"><a href="figures.html#B02_F2"><span class="plate"><img src="img/B02_F2.webp" alt="系统总览图（底色分区）" loading="lazy"></span><span class="s6">系统总览图（底色分区）<small>Nature · 2023</small></span></a><a href="figures.html#MS02_F1"><span class="plate"><img src="img/MS02_F1.webp" alt="材料筛选流程与发现结果总览" loading="lazy"></span><span class="s6">材料筛选流程与发现结果总览<small>Nature · 2023</small></span></a><a href="figures.html#A11_F1"><span class="plate"><img src="img/A11_F1.webp" alt="方法总览图（数据 + 网络两栏）" loading="lazy"></span><span class="s6">方法总览图（数据 + 网络两栏）<small>Nature Machine Intelligence · 2022</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="fstrip"><a href="figures.html#B02_F2"><span class="plate"><img src="img/B02_F2.webp" alt="系统总览图（底色分区）" loading="lazy"></span><span class="s6">系统总览图（底色分区）<small>Nature · 2023</small></span></a><a href="figures.html#MS02_F1"><span class="plate"><img src="img/MS02_F1.webp" alt="材料筛选流程与发现结果总览" loading="lazy"></span><span class="s6">材料筛选流程与发现结果总览<small>Nature · 2023</small></span></a><a href="figures.html#A11_F1"><span class="plate"><img src="img/A11_F1.webp" alt="方法总览图（数据 + 网络两栏）" loading="lazy"></span><span class="s6">方法总览图（数据 + 网络两栏）<small>Nature Machine Intelligence · 2022</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">40</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
@@ -536,6 +536,6 @@
 
 <script src="assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="assets/section.js?v=508652765a"></script>
+<script src="assets/section.js?v=2043a482cd"></script>
 </body>
 </html>
