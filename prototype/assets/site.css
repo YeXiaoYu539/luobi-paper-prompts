@@ -669,3 +669,12 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}
 }
+/* 首页可直接浏览八个领域。菜单在低矮视窗内单独滚动。 */
+.fmenu{max-height:min(72dvh,590px);overflow:auto;overscroll-behavior:contain}
+.field-strip{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:14px;color:var(--ink2)}
+.field-strip a{padding:6px 3px}
+.field-strip a[aria-current],.field-strip a:hover{color:var(--red-ink)}
+.field-strip a[aria-current]{font-weight:600}
+.field-strip a[aria-current]::before{content:'◆';font-size:10px;margin-right:6px}
+@media(max-width:940px){.field-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-size:13px}}
+@media(max-width:660px){.field-strip{display:flex;justify-content:flex-start;column-gap:14px;row-gap:0;padding-block:7px;font-size:12.5px}.field-strip a{padding:5px 0}}

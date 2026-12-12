@@ -14,7 +14,7 @@
   const names = new Map(figures.map(figure => [
     figure.id,
     [figure.名称, figure.大类, figure.direction, figure.tone, ...figure.tasks,
-      figure.出处.标题, figure.出处.发表处, figure.出处.第一作者].join(' ').toLowerCase()
+      ...figure.风格要点, figure.出处.标题, figure.出处.发表处, figure.出处.第一作者].join(' ').toLowerCase()
   ]));
   let scope = featuredCount ? 'featured' : 'all';
   let type = '';
@@ -213,8 +213,9 @@
     $('v-src').innerHTML = cite(figure);
     $('v-cat').textContent = [figure.大类, figure.direction].filter(Boolean).join(' · ');
     $('v-name').textContent = figure.名称;
-    $('v-style').innerHTML = figure.风格要点.map(note => '<li>' + esc(note) + '</li>').join('');
-    $('style-notes').hidden = !figure.风格要点.length;
+    $('v-use').textContent = figure.风格要点[0] || '';
+    $('v-style').innerHTML = figure.风格要点.slice(1).map(note => '<li>' + esc(note) + '</li>').join('');
+    $('style-notes').hidden = figure.风格要点.length < 2;
     $('style-notes').open = picker.open = false;
     $('hint').textContent = '';
     renderPalette();

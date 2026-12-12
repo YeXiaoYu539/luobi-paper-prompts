@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引言 · 人工智能 · 落笔 论文提示词手册</title>
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="人工智能论文的引言写法、来源与中文范例。从真实任务或模型失效的条件写起，说明已有评测遗漏了什么，以及本文如何检验改进。">
+<meta property="og:title" content="引言 · 人工智能 · 落笔 论文提示词手册">
+<meta property="og:description" content="人工智能论文的引言写法、来源与中文范例。从真实任务或模型失效的条件写起，说明已有评测遗漏了什么，以及本文如何检验改进。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css?v=76da03ee39">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
+</head>
+<body class="wide write-page" data-ref="粘贴你想借鉴的论文引言片段">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">人工智能<small>30 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../intro.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/intro.html"><b>机器人与计算机视觉</b><small>41 篇论文</small></a>
+      <a href="../energy/intro.html"><b>材料与能源</b><small>30 篇论文</small></a>
+      <a href="../ai/intro.html" class="on" aria-current="true"><b>人工智能</b><small>30 篇论文</small></a>
+      <a href="../ece/intro.html"><b>电子与通信</b><small>30 篇论文</small></a>
+      <a href="../mech/intro.html"><b>机械与制造</b><small>30 篇论文</small></a>
+      <a href="../climate/intro.html"><b>环境与气候</b><small>30 篇论文</small></a>
+      <a href="../bme/intro.html"><b>生物医学工程</b><small>30 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="intro.html" class="on" aria-current="page">写作</a>
+    <a href="figures.html" class="fig">图表</a>
+    <a href="papers.html">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
+      <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
+      <li class="s6 on" aria-current="page"><a href="intro.html"><span>02</span>引言</a></li>
+      <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
+      <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
+      <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
+      <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">引言</h1>
+    <p>从哪里写起，读者才会关心你的研究问题？</p>
+  </div>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="现实场景" aria-pressed="false">现实场景</button><button data-style="质疑假设" aria-pressed="false">质疑假设</button><button data-style="科学问题" aria-pressed="false">科学问题</button>
+    </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>科学机器学习</option><option>大模型评测</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span><button class="compare-open" aria-haspopup="dialog">同一课题，三种开头 ↗</button>
+    <dialog id="compare" aria-labelledby="compare-title">
+      <button class="dismiss" aria-label="关闭对照">×</button>
+      <h2 class="s6" id="compare-title">街景分类模型跨城市测试</h2>
+      <p>以下是同一假设课题的三段开头，均由落笔编写。</p>
+      <div class="compare-grid"><article><h3>现实场景</h3><p>导航系统换到另一座城市后，同一个路口类别可能出现在完全不同的建筑和光照背景中。采集车能带回大量图像，逐张补齐当地标注却需要时间。</p><button class="adopt" data-example="AI103">借鉴这种写法</button></article><article><h3>质疑假设</h3><p>测试集准确率很高，就说明模型学会了道路类别吗？当路牌样式与城市高度相关时，识别拍摄城市也可能帮助模型猜中标签。</p><button class="adopt" data-example="AI216">借鉴这种写法</button></article><article><h3>科学问题</h3><p>如果训练时从未见过目标城市，分类模型还能识别多少种道路场景？这个问题可以在逐城留出的划分下检验。</p><button class="adopt" data-example="AI317">借鉴这种写法</button></article></div>
+    </dialog></div>
+  <div class="samples"><article class="sample" id="sample-AI103" data-key="AI103" data-style="现实场景" data-dir="科学机器学习" data-kind="综合类期刊" data-hint="可以从读者熟悉的决策场景切入，说明已有结果能回答什么，还有哪条信息会改变判断。">
+  <div class="sample-tag"><b>现实场景</b><span>科学机器学习</span></div>
+  <h3 class="s6">从决策者还缺哪条信息写起</h3>
+  <p class="sample-text">规划风电出力时，调度人员既关心各地未来的风速，也关心多座风场会不会同时遇到低风速。单条天气预报即使平均误差较小，也难以告诉使用者这种情况有多大概率发生。</p>
+  <a class="sample-source" href="papers.html#AI103" title="Probabilistic weather forecasting with machine learning"><b>概率天气预报模型</b> <span>Nature · 2024</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看概率天气预报模型的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">从决策者还缺哪条信息写起</h2>
+    <h3>落笔示例</h3><p class="passage">规划风电出力时，调度人员既关心各地未来的风速，也关心多座风场会不会同时遇到低风速。单条天气预报即使平均误差较小，也难以告诉使用者这种情况有多大概率发生。</p>
+    <h3>原论文怎么写</h3><p>由预警和能源调度都需要知道多种可能结果写起，解释单次预报误差变小后为什么还要评估不确定性。</p>
+    <h3>用到自己的论文里</h3><p>可以从读者熟悉的决策场景切入，说明已有结果能回答什么，还有哪条信息会改变判断。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-024-08252-9" target="_blank" rel="noopener">Probabilistic weather forecasting with machine learning ↗</a>
+    <span>Ilan Price 等 · Nature · 2024</span><a href="papers.html#AI103">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-AI216" data-key="AI216" data-style="质疑假设" data-dir="大模型评测" data-kind="综合类期刊" data-hint="可以从一项按常理不该影响结果的变化写起，再用观察到的偏差引出待检验的解释。">
+  <div class="sample-tag"><b>质疑假设</b><span>大模型评测</span></div>
+  <h3 class="s6">规则没变，为什么换个答案就更难</h3>
+  <p class="sample-text">一道按固定规则还原字母的题目，答案是否常见，按理说不会改变解题步骤。语言模型却更容易还原常见句子。这种差异提示我们，除了题目本身的规则，模型训练时要预测的内容也可能影响解题表现。</p>
+  <a class="sample-source" href="papers.html#AI216" title="Embers of autoregression show how large language models are shaped by the problem they are trained to solve"><b>预测目标与模型表现</b> <span>PNAS · 2024</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看预测目标与模型表现的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">规则没变，为什么换个答案就更难</h2>
+    <h3>落笔示例</h3><p class="passage">一道按固定规则还原字母的题目，答案是否常见，按理说不会改变解题步骤。语言模型却更容易还原常见句子。这种差异提示我们，除了题目本身的规则，模型训练时要预测的内容也可能影响解题表现。</p>
+    <h3>原论文怎么写</h3><p>用规则明确的任务也会受答案常见程度影响这一现象，引出从语言模型训练目标推导行为假设的思路。</p>
+    <h3>用到自己的论文里</h3><p>可以从一项按常理不该影响结果的变化写起，再用观察到的偏差引出待检验的解释。</p>
+    <div class="original"><a href="https://doi.org/10.1073/pnas.2322420121" target="_blank" rel="noopener">Embers of autoregression show how large language models are shaped by the problem they are trained to solve ↗</a>
+    <span>R. Thomas McCoy 等 · PNAS · 2024</span><a href="papers.html#AI216">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-AI317" data-key="AI317" data-style="科学问题" data-dir="科学机器学习" data-kind="综合类期刊" data-hint="可以从研究对象中两类性质不同的变化入手，说明任务为什么需要同时处理它们。">
+  <div class="sample-tag"><b>科学问题</b><span>科学机器学习</span></div>
+  <h3 class="s6">两类变化能否用同一种方式描述</h3>
+  <p class="sample-text">设计桁架时，移动节点可以连续改变杆件长度，增减一根杆件却会直接改变连接关系。若想从目标刚度出发寻找结构，怎样把几何尺寸和连接关系放进同一种表示中，让搜索过程能够同时调整这两类变量？</p>
+  <a class="sample-source" href="papers.html#AI317" title="Unifying the design space and optimizing linear and nonlinear truss metamaterials by generative modeling"><b>桁架结构生成设计</b> <span>Nature Communications · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看桁架结构生成设计的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">两类变化能否用同一种方式描述</h2>
+    <h3>落笔示例</h3><p class="passage">设计桁架时，移动节点可以连续改变杆件长度，增减一根杆件却会直接改变连接关系。若想从目标刚度出发寻找结构，怎样把几何尺寸和连接关系放进同一种表示中，让搜索过程能够同时调整这两类变量？</p>
+    <h3>原论文怎么写</h3><p>由桁架连接关系是离散的、几何尺寸却能连续变化这一差别，引出怎样统一表示并搜索两类变量的问题。</p>
+    <h3>用到自己的论文里</h3><p>可以从研究对象中两类性质不同的变化入手，说明任务为什么需要同时处理它们。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-023-42068-x" target="_blank" rel="noopener">Unifying the design space and optimizing linear and nonlinear truss metamaterials by generative modeling ↗</a>
+    <span>Li Zheng 等 · Nature Communications · 2023</span><a href="papers.html#AI317">论文库 · 写法导读 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的引言提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
+  </div>
+</section>
+
+
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
+<section class="sec" id="ba">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p><del>街景图像分类应用广泛，提升模型泛化能力十分重</del><span class="nb"><del>要。</del><span class="mk">1</span></span></p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p><ins>同样是商业街，一座城市的店招多用暖色，另一座城市却可能以冷色为主。分类器如果依赖这些地方性的色彩线索，换座城市还能识别出相同的街道类型</ins><span class="nb"><ins>吗？</ins><span class="mk">1</span></span></p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span>改写要点　<b>借同一类别在不同城市的外观差异，把泛化能力落到一个可以检验的问题上。</b></span></li>
+  </ol>
+  <p class="cap">本例为虚构课题“街景分类模型跨城市测试”，设定与数值仅用于展示写法。</p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="figs">
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>交代问题与研究思路</em></div>
+  <div class="fstrip"><a href="figures.html#AI205_F1"><span class="plate"><img src="../img/AI205_F1.jpg" alt="语言模型生成与筛选程序的循环" loading="lazy"></span><span class="s6">语言模型生成与筛选程序的循环<small>Nature · 2023</small></span></a><a href="figures.html#AI305_F3"><span class="plate"><img src="../img/AI305_F3.jpg" alt="消融实验分组柱状图" loading="lazy"></span><span class="s6">消融实验分组柱状图<small>Nature Communications · 2022</small></span></a><a href="figures.html#AI112_F3"><span class="plate"><img src="../img/AI112_F3.jpg" alt="训练流程与两种训练方法的效果" loading="lazy"></span><span class="s6">训练流程与两种训练方法的效果<small>Nature · 2022</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">70</b>张顶刊原图<br>去图表页 →</span></a></div>
+</section>
+<section class="sec" id="check">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>引出的局限与论文真正验证的任务一致吗？</span></label></li>
+    <li><label><input type="checkbox"><span>数据集、指标方向和评测划分是否与原始记录一致？</span></label></li>
+    <li><label><input type="checkbox"><span>关键判断能否在原稿、文献或数据中找到依据？</span></label></li>
+  </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">查材料</h3><p>核对任务定义、训练与测试划分、模型配置和对比结果。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">理思路</h3><p>从真实任务或模型失效的条件写起，说明已有评测遗漏了什么，以及本文如何检验改进。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">查依据</h3><p>区分模型在留出集上的表现与新环境的实际表现。</p></li>
+  </ol>
+  </details>
+</section>
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>人工智能 · 30 篇期刊论文</em></div>
+  <p class="ev-intro">下列项目按论文 XML 的正文结构和词形自动统计，供查找范例。点任意一条，看是哪些论文做到了。</p>
+  <ul class="meters" id="meters">
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇至少分成三段<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 28 篇">28<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:93.3%"></i></span><div class="who"><p>做到的 28 篇，按被引排序。<a href="papers.html#rule=intro.paragraphs">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI201">医学问答多维评测<small>Nature</small></a><a href="papers.html#AI101">盘古全球天气预报<small>Nature</small></a><a href="papers.html#AI205">语言模型程序搜索<small>Nature</small></a><a href="papers.html#AI301">雷达降水临近预报<small>Nature</small></a><a href="papers.html#AI103">概率天气预报模型<small>Nature</small></a><a href="papers.html#AI104">数据与量子学习优势<small>Nature Communications</small></a><a href="papers.html#AI208">论文结构化信息抽取<small>Nature Communications</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI302">等离子体形状控制<small>Nature</small></a><a href="papers.html#AI108">电池健康状态估计<small>Nature Communications</small></a><a href="papers.html#AI304">矩阵乘法算法搜索<small>Nature</small></a><a href="papers.html#AI111">阻抗谱电池寿命预测<small>Nature Communications</small></a><a href="papers.html#AI112">物理神经网络训练<small>Nature</small></a><a href="papers.html#AI113">量子前馈神经网络<small>Nature Communications</small></a><a href="papers.html#AI305">联邦学习通信压缩<small>Nature Communications</small></a><a href="papers.html#AI115">迁移学习原子势<small>Nature Communications</small></a><a href="papers.html#AI116">小样本量子学习<small>Nature Communications</small></a><a href="papers.html#AI211">语言模型社会推理<small>Nature Human Behaviour</small></a><a href="papers.html#AI118">持续学习中的内部回放<small>Nature Communications</small></a><a href="papers.html#AI214">对话式论文数据抽取<small>Nature Communications</small></a><a href="papers.html#AI215">大模型重复博弈<small>Nature Human Behaviour</small></a><a href="papers.html#AI216">预测目标与模型表现<small>PNAS</small></a><a href="papers.html#AI217">生成文本水印评测<small>Nature</small></a><a href="papers.html#AI309">联邦图个性化学习<small>Nature Communications</small></a><a href="papers.html#AI311">自动发现排序算法<small>Nature</small></a><a href="papers.html#AI312">强化学习形式化证明<small>Nature</small></a><a href="papers.html#AI313">双层强化学习模拟<small>Science Advances</small></a><a href="papers.html#AI317">桁架结构生成设计<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇首段标有参考文献<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 28 篇">28<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:93.3%"></i></span><div class="who"><p>做到的 28 篇，按被引排序。<a href="papers.html#rule=intro.cite">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI201">医学问答多维评测<small>Nature</small></a><a href="papers.html#AI101">盘古全球天气预报<small>Nature</small></a><a href="papers.html#AI203">文本标注人机对照<small>PNAS</small></a><a href="papers.html#AI301">雷达降水临近预报<small>Nature</small></a><a href="papers.html#AI103">概率天气预报模型<small>Nature</small></a><a href="papers.html#AI104">数据与量子学习优势<small>Nature Communications</small></a><a href="papers.html#AI208">论文结构化信息抽取<small>Nature Communications</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI302">等离子体形状控制<small>Nature</small></a><a href="papers.html#AI108">电池健康状态估计<small>Nature Communications</small></a><a href="papers.html#AI304">矩阵乘法算法搜索<small>Nature</small></a><a href="papers.html#AI111">阻抗谱电池寿命预测<small>Nature Communications</small></a><a href="papers.html#AI112">物理神经网络训练<small>Nature</small></a><a href="papers.html#AI113">量子前馈神经网络<small>Nature Communications</small></a><a href="papers.html#AI305">联邦学习通信压缩<small>Nature Communications</small></a><a href="papers.html#AI115">迁移学习原子势<small>Nature Communications</small></a><a href="papers.html#AI116">小样本量子学习<small>Nature Communications</small></a><a href="papers.html#AI211">语言模型社会推理<small>Nature Human Behaviour</small></a><a href="papers.html#AI118">持续学习中的内部回放<small>Nature Communications</small></a><a href="papers.html#AI214">对话式论文数据抽取<small>Nature Communications</small></a><a href="papers.html#AI215">大模型重复博弈<small>Nature Human Behaviour</small></a><a href="papers.html#AI216">预测目标与模型表现<small>PNAS</small></a><a href="papers.html#AI217">生成文本水印评测<small>Nature</small></a><a href="papers.html#AI309">联邦图个性化学习<small>Nature Communications</small></a><a href="papers.html#AI219">大模型可靠性评估<small>Nature</small></a><a href="papers.html#AI311">自动发现排序算法<small>Nature</small></a><a href="papers.html#AI313">双层强化学习模拟<small>Science Advances</small></a><a href="papers.html#AI317">桁架结构生成设计<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇使用 Here 或 In this study 引入工作<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 10 篇">10<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:33.3%"></i></span><div class="who"><p>做到的 10 篇，按被引排序。<a href="papers.html#rule=intro.here">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI101">盘古全球天气预报<small>Nature</small></a><a href="papers.html#AI301">雷达降水临近预报<small>Nature</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI304">矩阵乘法算法搜索<small>Nature</small></a><a href="papers.html#AI112">物理神经网络训练<small>Nature</small></a><a href="papers.html#AI113">量子前馈神经网络<small>Nature Communications</small></a><a href="papers.html#AI211">语言模型社会推理<small>Nature Human Behaviour</small></a><a href="papers.html#AI118">持续学习中的内部回放<small>Nature Communications</small></a><a href="papers.html#AI214">对话式论文数据抽取<small>Nature Communications</small></a><a href="papers.html#AI317">桁架结构生成设计<small>Nature Communications</small></a></div></div></li>
+  </ul>
+  <p class="caveat">开篇取 Introduction 或 Main 的直接段落。无对应标题时取正文首组段落，Main 也可能包含部分结果。 统计只描述这组论文。无法定位相应段落的记录不计入该项分母。</p>
+</section>
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">30</span><span class="pf-t">篇高引论文<small>合计被引 4 万次 · 附开放全文</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>15</b></span><span class="vt">PNAS <b>2</b></span><span class="vt">Science Advances <b>1</b></span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="abstract.html"><small>上一章</small><b class="s6">摘要</b></a>
+  <a class="nx" href="related.html"><small>下一章</small><b class="s6">相关工作</b></a>
+</nav>
+</main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制引言提示词</button>
+</div>
+
+<script type="text/plain" id="p-full">
+请帮我起草或修改一篇人工智能论文的引言，沿用原稿语言。
+
+我的材料
+【粘贴草稿、研究笔记或上传相关文件】
+
+投稿去向：【期刊名称】
+参考论文：【粘贴想借鉴的引言片段】
+
+第一步：核对可用材料
+按本章需要查看任务定义、训练与测试划分、模型配置和对比结果。如果缺少会改变论断的关键信息，先向我确认。
+
+第二步：组织本章
+从真实任务或模型失效的条件写起，说明已有评测遗漏了什么，以及本文如何检验改进。按研究内容决定详略。保留原文中的定义和引用，核对数据集、指标方向和评测划分。区分模型在留出集上的表现与新环境的实际表现。
+
+第三步：给出改稿
+给出完整的引言，标明需要补证的地方。数据和文献只使用我提供的材料。
+</script>
+<script type="text/plain" id="p-short">
+请根据我的材料撰写或润色引言。从真实任务或模型失效的条件写起，说明已有评测遗漏了什么，以及本文如何检验改进。沿用已有事实和术语，关键信息不足时先问我。
+</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js?v=5e185b370e"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验 · 人工智能 · 落笔 论文提示词手册</title>
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="人工智能论文的实验写法、来源与中文范例。围绕待检验的主张组织基线、消融和失败案例，保留划分方式、重复试验和计算成本。">
+<meta property="og:title" content="实验 · 人工智能 · 落笔 论文提示词手册">
+<meta property="og:description" content="人工智能论文的实验写法、来源与中文范例。围绕待检验的主张组织基线、消融和失败案例，保留划分方式、重复试验和计算成本。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css?v=76da03ee39">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
+</head>
+<body class="wide write-page" data-ref="粘贴你想借鉴的论文实验片段">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">人工智能<small>30 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../experiments.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/experiments.html"><b>机器人与计算机视觉</b><small>41 篇论文</small></a>
+      <a href="../energy/experiments.html"><b>材料与能源</b><small>30 篇论文</small></a>
+      <a href="../ai/experiments.html" class="on" aria-current="true"><b>人工智能</b><small>30 篇论文</small></a>
+      <a href="../ece/experiments.html"><b>电子与通信</b><small>30 篇论文</small></a>
+      <a href="../mech/experiments.html"><b>机械与制造</b><small>30 篇论文</small></a>
+      <a href="../climate/experiments.html"><b>环境与气候</b><small>30 篇论文</small></a>
+      <a href="../bme/experiments.html"><b>生物医学工程</b><small>30 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="intro.html" class="on" aria-current="page">写作</a>
+    <a href="figures.html" class="fig">图表</a>
+    <a href="papers.html">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
+      <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
+      <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
+      <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
+      <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
+      <li class="s6 on" aria-current="page"><a href="experiments.html"><span>05</span>实验</a></li>
+      <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">实验</h1>
+    <p>如何让实验数据回答你提出的问题？</p>
+  </div>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="双向消融" aria-pressed="false">双向消融</button><button data-style="反向检验" aria-pressed="false">反向检验</button><button data-style="先易后难" aria-pressed="false">先易后难</button>
+    </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>深度与联邦学习</option><option>大模型评测</option><option>强化学习</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option><option>领域期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
+  <div class="samples"><article class="sample" id="sample-AI118" data-key="AI118" data-style="双向消融" data-dir="深度与联邦学习" data-kind="综合类期刊" data-hint="若几个组件可能互相影响，可以同时考察单独加入和从完整方案中移除它们的效果。">
+  <div class="sample-tag"><b>双向消融</b><span>深度与联邦学习</span></div>
+  <h3 class="s6">加上一个模块和拿掉它，答案一样吗</h3>
+  <p class="sample-text">在 CIFAR-100 类别增量学习中，我们分别向基线加入单项改动，再从完整方法中逐项移除。内部回放对表现影响最大，而多项改动共同带来的准确率增益超过各项单独增益之和。</p>
+  <a class="sample-source" href="papers.html#AI118" title="Brain-inspired replay for continual learning with artificial neural networks"><b>持续学习中的内部回放</b> <span>Nature Communications · 2020</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看持续学习中的内部回放的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">加上一个模块和拿掉它，答案一样吗</h2>
+    <h3>落笔示例</h3><p class="passage">在 CIFAR-100 类别增量学习中，我们分别向基线加入单项改动，再从完整方法中逐项移除。内部回放对表现影响最大，而多项改动共同带来的准确率增益超过各项单独增益之和。</p>
+    <h3>原论文怎么写</h3><p>图 8 同时报告向基线逐项加入改动和从完整方法逐项移除改动的结果，检验各组件能否相互补充。</p>
+    <h3>用到自己的论文里</h3><p>若几个组件可能互相影响，可以同时考察单独加入和从完整方案中移除它们的效果。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-020-17866-2" target="_blank" rel="noopener">Brain-inspired replay for continual learning with artificial neural networks ↗</a>
+    <span>Gido M. van de Ven 等 · Nature Communications · 2020</span><a href="papers.html#AI118">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-AI211" data-key="AI211" data-style="反向检验" data-dir="大模型评测" data-kind="领域期刊" data-hint="如果简单的固定策略也能取得好成绩，可以设计会让它失效的对照，检验原来的解释是否成立。">
+  <div class="sample-tag"><b>反向检验</b><span>大模型评测</span></div>
+  <h3 class="s6">满分也可能来自一种固定的答法</h3>
+  <p class="sample-text">原失言测试中，每道题的正确回答都是说话者不知情。因此，总是选择不知情也能得到满分。为检验模型是否会根据语境调整判断，我们改写故事线索，分别暗示说话者不知情、未提供明确线索或暗示其知情。</p>
+  <a class="sample-source" href="papers.html#AI211" title="Testing theory of mind in large language models and humans"><b>语言模型社会推理</b> <span>Nature Human Behaviour · 2024</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看语言模型社会推理的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">满分也可能来自一种固定的答法</h2>
+    <h3>落笔示例</h3><p class="passage">原失言测试中，每道题的正确回答都是说话者不知情。因此，总是选择不知情也能得到满分。为检验模型是否会根据语境调整判断，我们改写故事线索，分别暗示说话者不知情、未提供明确线索或暗示其知情。</p>
+    <h3>原论文怎么写</h3><p>发现失言测试满分也可能来自固定作答后，设计只改变说话者知情线索的故事变体来检验这一解释。</p>
+    <h3>用到自己的论文里</h3><p>如果简单的固定策略也能取得好成绩，可以设计会让它失效的对照，检验原来的解释是否成立。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41562-024-01882-z" target="_blank" rel="noopener">Testing theory of mind in large language models and humans ↗</a>
+    <span>James W. A. Strachan 等 · Nature Human Behaviour · 2024</span><a href="papers.html#AI211">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-AI313" data-key="AI313" data-style="先易后难" data-dir="强化学习" data-kind="综合类期刊" data-hint="如果复杂任务缺少标准答案，可以先在有理论解的简化情形中核验方法，再逐步加入关键因素。">
+  <div class="sample-tag"><b>先易后难</b><span>强化学习</span></div>
+  <h3 class="s6">先在已知答案的环境中验证方法</h3>
+  <p class="sample-text">我们先在单步经济模型中检验双层强化学习，所得规则与理论给出的最优方案相符。随后，我们在模拟环境中加入采集、交易和建造活动，让个体可以分工并调整行为，再比较不同规则下的整体表现。</p>
+  <a class="sample-source" href="papers.html#AI313" title="The AI Economist: Taxation policy design via two-level deep multiagent reinforcement learning"><b>双层强化学习模拟</b> <span>Science Advances · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看双层强化学习模拟的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先在已知答案的环境中验证方法</h2>
+    <h3>落笔示例</h3><p class="passage">我们先在单步经济模型中检验双层强化学习，所得规则与理论给出的最优方案相符。随后，我们在模拟环境中加入采集、交易和建造活动，让个体可以分工并调整行为，再比较不同规则下的整体表现。</p>
+    <h3>原论文怎么写</h3><p>先在理论已有解的简单环境里验证框架，再加入空间、时间和个体互动，观察复杂行为出现后结果怎样变化。</p>
+    <h3>用到自己的论文里</h3><p>如果复杂任务缺少标准答案，可以先在有理论解的简化情形中核验方法，再逐步加入关键因素。</p>
+    <div class="original"><a href="https://doi.org/10.1126/sciadv.abk2607" target="_blank" rel="noopener">The AI Economist: Taxation policy design via two-level deep multiagent reinforcement learning ↗</a>
+    <span>Stephan Zheng 等 · Science Advances · 2022</span><a href="papers.html#AI313">论文库 · 写法导读 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的实验提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
+  </div>
+</section>
+
+
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
+<section class="sec" id="ba">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p><del>实验表明，改进后的模型明显优于基线模</del><span class="nb"><del>型。</del><span class="mk">1</span></span></p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p><ins>丙市测试集含住宅街、商业街和工业街图像各 400 张。基线模型正确分类 912 张，加入色彩扰动后正确分类 984 张，准确率从 76% 提高到 82%，相差 6 个百分</ins><span class="nb"><ins>点。</ins><span class="mk">1</span></span></p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span>改写要点　<b>同时给出样本构成和正确分类数，让读者能自行核对准确率差值。</b></span></li>
+  </ol>
+  <p class="cap">本例为虚构课题“街景分类模型跨城市测试”，设定与数值仅用于展示写法。</p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="figs">
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>呈现实验结果</em></div>
+  <div class="fstrip"><a href="figures.html#AI203_F1"><span class="plate"><img src="../img/AI203_F1.jpg" alt="文本标注准确率与一致性对照" loading="lazy"></span><span class="s6">文本标注准确率与一致性对照<small>PNAS · 2023</small></span></a><a href="figures.html#AI112_F3"><span class="plate"><img src="../img/AI112_F3.jpg" alt="训练流程与两种训练方法的效果" loading="lazy"></span><span class="s6">训练流程与两种训练方法的效果<small>Nature · 2022</small></span></a><a href="figures.html#AI305_F3"><span class="plate"><img src="../img/AI305_F3.jpg" alt="消融实验分组柱状图" loading="lazy"></span><span class="s6">消融实验分组柱状图<small>Nature Communications · 2022</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">70</b>张顶刊原图<br>去图表页 →</span></a></div>
+</section>
+<section class="sec" id="check">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>基线共享评测协议吗？是否把单次波动写成了稳定优势？</span></label></li>
+    <li><label><input type="checkbox"><span>数据集、指标方向和评测划分是否与原始记录一致？</span></label></li>
+    <li><label><input type="checkbox"><span>关键判断能否在原稿、文献或数据中找到依据？</span></label></li>
+  </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">查材料</h3><p>核对任务定义、训练与测试划分、模型配置和对比结果。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">理思路</h3><p>围绕待检验的主张组织基线、消融和失败案例，保留划分方式、重复试验和计算成本。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">查依据</h3><p>区分模型在留出集上的表现与新环境的实际表现。</p></li>
+  </ol>
+  </details>
+</section>
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>人工智能 · 30 篇期刊论文</em></div>
+  <p class="ev-intro">下列项目按论文 XML 的正文结构和词形自动统计，供查找范例。点任意一条，看是哪些论文做到了。</p>
+  <ul class="meters" id="meters">
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">正文包含至少四幅编号图<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 25 篇">25<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:83.3%"></i></span><div class="who"><p>做到的 25 篇，按被引排序。<a href="papers.html#rule=experiments.charts">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI201">医学问答多维评测<small>Nature</small></a><a href="papers.html#AI101">盘古全球天气预报<small>Nature</small></a><a href="papers.html#AI205">语言模型程序搜索<small>Nature</small></a><a href="papers.html#AI301">雷达降水临近预报<small>Nature</small></a><a href="papers.html#AI103">概率天气预报模型<small>Nature</small></a><a href="papers.html#AI104">数据与量子学习优势<small>Nature Communications</small></a><a href="papers.html#AI208">论文结构化信息抽取<small>Nature Communications</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI302">等离子体形状控制<small>Nature</small></a><a href="papers.html#AI108">电池健康状态估计<small>Nature Communications</small></a><a href="papers.html#AI304">矩阵乘法算法搜索<small>Nature</small></a><a href="papers.html#AI111">阻抗谱电池寿命预测<small>Nature Communications</small></a><a href="papers.html#AI112">物理神经网络训练<small>Nature</small></a><a href="papers.html#AI305">联邦学习通信压缩<small>Nature Communications</small></a><a href="papers.html#AI115">迁移学习原子势<small>Nature Communications</small></a><a href="papers.html#AI116">小样本量子学习<small>Nature Communications</small></a><a href="papers.html#AI118">持续学习中的内部回放<small>Nature Communications</small></a><a href="papers.html#AI215">大模型重复博弈<small>Nature Human Behaviour</small></a><a href="papers.html#AI216">预测目标与模型表现<small>PNAS</small></a><a href="papers.html#AI309">联邦图个性化学习<small>Nature Communications</small></a><a href="papers.html#AI219">大模型可靠性评估<small>Nature</small></a><a href="papers.html#AI311">自动发现排序算法<small>Nature</small></a><a href="papers.html#AI312">强化学习形式化证明<small>Nature</small></a><a href="papers.html#AI313">双层强化学习模拟<small>Science Advances</small></a><a href="papers.html#AI317">桁架结构生成设计<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">正文至少一幅图的图注明示分图 a 与 b<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 27 篇">27<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:90.0%"></i></span><div class="who"><p>做到的 27 篇，按被引排序。<a href="papers.html#rule=experiments.multi">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI201">医学问答多维评测<small>Nature</small></a><a href="papers.html#AI101">盘古全球天气预报<small>Nature</small></a><a href="papers.html#AI203">文本标注人机对照<small>PNAS</small></a><a href="papers.html#AI205">语言模型程序搜索<small>Nature</small></a><a href="papers.html#AI301">雷达降水临近预报<small>Nature</small></a><a href="papers.html#AI103">概率天气预报模型<small>Nature</small></a><a href="papers.html#AI104">数据与量子学习优势<small>Nature Communications</small></a><a href="papers.html#AI208">论文结构化信息抽取<small>Nature Communications</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI302">等离子体形状控制<small>Nature</small></a><a href="papers.html#AI108">电池健康状态估计<small>Nature Communications</small></a><a href="papers.html#AI304">矩阵乘法算法搜索<small>Nature</small></a><a href="papers.html#AI111">阻抗谱电池寿命预测<small>Nature Communications</small></a><a href="papers.html#AI112">物理神经网络训练<small>Nature</small></a><a href="papers.html#AI113">量子前馈神经网络<small>Nature Communications</small></a><a href="papers.html#AI305">联邦学习通信压缩<small>Nature Communications</small></a><a href="papers.html#AI115">迁移学习原子势<small>Nature Communications</small></a><a href="papers.html#AI116">小样本量子学习<small>Nature Communications</small></a><a href="papers.html#AI211">语言模型社会推理<small>Nature Human Behaviour</small></a><a href="papers.html#AI118">持续学习中的内部回放<small>Nature Communications</small></a><a href="papers.html#AI214">对话式论文数据抽取<small>Nature Communications</small></a><a href="papers.html#AI215">大模型重复博弈<small>Nature Human Behaviour</small></a><a href="papers.html#AI217">生成文本水印评测<small>Nature</small></a><a href="papers.html#AI311">自动发现排序算法<small>Nature</small></a><a href="papers.html#AI312">强化学习形式化证明<small>Nature</small></a><a href="papers.html#AI313">双层强化学习模拟<small>Science Advances</small></a><a href="papers.html#AI317">桁架结构生成设计<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">正文设有表格<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 14 篇">14<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:46.7%"></i></span><div class="who"><p>做到的 14 篇，按被引排序。<a href="papers.html#rule=experiments.table">在论文库里看 →</a></p><div class="pc"><a href="papers.html#AI205">语言模型程序搜索<small>Nature</small></a><a href="papers.html#AI208">论文结构化信息抽取<small>Nature Communications</small></a><a href="papers.html#AI106">地震检测与震相拾取<small>Nature Communications</small></a><a href="papers.html#AI108">电池健康状态估计<small>Nature Communications</small></a><a href="papers.html#AI305">联邦学习通信压缩<small>Nature Communications</small></a><a href="papers.html#AI115">迁移学习原子势<small>Nature Communications</small></a><a href="papers.html#AI211">语言模型社会推理<small>Nature Human Behaviour</small></a><a href="papers.html#AI214">对话式论文数据抽取<small>Nature Communications</small></a><a href="papers.html#AI215">大模型重复博弈<small>Nature Human Behaviour</small></a><a href="papers.html#AI216">预测目标与模型表现<small>PNAS</small></a><a href="papers.html#AI309">联邦图个性化学习<small>Nature Communications</small></a><a href="papers.html#AI219">大模型可靠性评估<small>Nature</small></a><a href="papers.html#AI311">自动发现排序算法<small>Nature</small></a><a href="papers.html#AI312">强化学习形式化证明<small>Nature</small></a></div></div></li>
+  </ul>
+  <p class="caveat">按正文编号图和表格记录计数，补充文件不计。部分期刊把扩展图编入正文。分图字母按图注中的独立标记识别。 统计只描述这组论文。无法定位相应段落的记录不计入该项分母。</p>
+</section>
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">30</span><span class="pf-t">篇高引论文<small>合计被引 4 万次 · 附开放全文</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>15</b></span><span class="vt">PNAS <b>2</b></span><span class="vt">Science Advances <b>1</b></span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="method.html"><small>上一章</small><b class="s6">方法</b></a>
+  <a class="nx" href="conclusion.html"><small>下一章</small><b class="s6">结论</b></a>
+</nav>
+</main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制实验提示词</button>
+</div>
+
+<script type="text/plain" id="p-full">
+请帮我起草或修改一篇人工智能论文的实验，沿用原稿语言。
+
+我的材料
+【粘贴草稿、研究笔记或上传相关文件】
+
+投稿去向：【期刊名称】
+参考论文：【粘贴想借鉴的实验片段】
+
+第一步：核对可用材料
+按本章需要查看任务定义、训练与测试划分、模型配置和对比结果。如果缺少会改变论断的关键信息，先向我确认。
+
+第二步：组织本章
+围绕待检验的主张组织基线、消融和失败案例，保留划分方式、重复试验和计算成本。按研究内容决定详略。保留原文中的定义和引用，核对数据集、指标方向和评测划分。区分模型在留出集上的表现与新环境的实际表现。
+
+第三步：给出改稿
+给出完整的实验，标明需要补证的地方。数据和文献只使用我提供的材料。
+</script>
+<script type="text/plain" id="p-short">
+请根据我的材料撰写或润色实验。围绕待检验的主张组织基线、消融和失败案例，保留划分方式、重复试验和计算成本。沿用已有事实和术语，关键信息不足时先问我。
+</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js?v=5e185b370e"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
+</body>
+</html>

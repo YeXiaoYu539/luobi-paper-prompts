@@ -22,7 +22,8 @@ def read(path):
 
 def writing_library(root, field):
     content = Path(root) / "content"
-    examples = read(content / "writing" / (field["id"] + ".json"))
+    legacy = content / "writing" / (field["id"] + ".json")
+    examples = read(legacy) if legacy.exists() else {}
     papers = {paper["id"]: paper for paper in field["D"]["papers"]}
     # 共有语料只存一份，用本领域论文库确定名称、方向、出处和排序。
     intro = {}
@@ -52,6 +53,8 @@ def writing_library(root, field):
             (rest if group in seen else first).append(item)
             seen.add(group)
         examples[chapter] = first + examples.get(chapter, []) + rest
+    if set(examples) != {"abstract", "intro", "related", "method", "experiments", "conclusion"}:
+        raise ValueError(f"{field['id']} 缺少写作章节")
     for chapter, items in examples.items():
         keys = [item["id"] for item in items]
         if not keys or len(keys) != len(set(keys)) or not set(keys) <= papers.keys():
@@ -109,7 +112,7 @@ def examples_html(items, chapter, papers):
     <h3>原论文怎么写</h3><p>{escape(analysis)}</p>
     <h3>用到自己的论文里</h3><p>{escape(item['hint'])}</p>
     <div class="original"><a href="{url}" target="_blank" rel="noopener">{escape(paper['title'])} ↗</a>
-    <span>{escape(paper['author'])} · {venue} · {paper['year']}</span><a href="papers.html#{key}">论文库 · 各章可学之处 →</a></div>
+    <span>{escape(paper['author'])} · {venue} · {paper['year']}</span><a href="papers.html#{key}">论文库 · 写法导读 →</a></div>
   </template>
 </article>""")
     return {
@@ -125,6 +128,9 @@ def load_figures(root):
     folder = Path(root) / "content" / "figures"
     tags = read(folder / "tags.json")
     figures = read(folder / "figures.json") + read(folder / "energy.json")
+    figures.extend(read(folder / "library.json"))
+    if len(set(f["id"] for f in figures)) != len(figures):
+        raise ValueError("图样编号重复")
     for figure in figures:
         if figure["id"] in tags:
             figure.update(tags[figure["id"]])

@@ -48,7 +48,20 @@ def check_field(directory, field):
     names = ("abstract", "intro", "related", "method", "experiments", "conclusion")
     pages = {name: Page(directory / f"{name}.html") for name in (*names, "index", "papers", "figures")}
     papers = pages["papers"]
+    source = Path(__file__).resolve().parents[1] / "content" / "fields" / field["id"] / "papers.json"
+    library = json.loads(source.read_text(encoding="utf-8"))
+    records = library["papers"]
+    identities = {p["id"] for p in records}
+    journals = {p["doi"].strip().lower() for p in records if p["vtype"] != "会议"}
+    assert len(records) == len(identities) == library["summary"]["n"], source
+    assert len({p["doi"].lower() for p in records}) == len(records), source
+    assert "" not in journals and len(journals) >= 30, (source, len(journals))
+    assert identities <= papers.ids, source
+    assert all(p["cites"] >= 0 and p["venue"] and p["learn"] for p in records), source
     papers.ids.update("rule=" + key for key in papers.data["rules"])
+    for key, rule in papers.data["rules"].items():
+        assert set(rule["yes"]) <= identities, (source, key)
+        assert len(set(rule["yes"])) == len(rule["yes"]) <= rule["n"] <= len(identities), (source, key)
     gallery = pages["figures"]
     figures = gallery.data["data"]
     keys = [fig["id"] for fig in figures]
@@ -58,14 +71,18 @@ def check_field(directory, field):
     for fig in figures:
         gallery.ids.add("cat=" + fig["大类"])
         gallery.links.append(fig["src"])
-        assert fig["出处"]["DOI"] and fig["配色"] and fig["brief"], fig["id"]
+        assert fig["出处"]["DOI"] and fig["配色"] and fig["brief"] and fig["风格要点"], fig["id"]
+        assert fig["出处"]["协议"] and fig["credit"] and fig["出处"]["第一作者"], fig["id"]
+        if fig.get("sourceUrl"):
+            assert fig["sourceUrl"].startswith("https://pmc-oa-opendata.s3.amazonaws.com/"), fig["id"]
     for chapter in names:
         page = pages[chapter]
-        assert page.examples and set(page.examples) <= papers.ids, page.path
+        assert len(page.examples) >= 3 and set(page.examples) <= identities, page.path
+        assert len(set(page.examples)) == len(page.examples), page.path
         assert {"p-full", "p-short", "copy", "prompt", "reading"} <= page.ids, page.path
         if chapter == "intro":
             assert len(set(page.comparison)) == 3 and set(page.comparison) <= set(page.examples), page.path
-    print(field["name"], sum(len(p.examples) for p in pages.values()), "个范例，", len(field["gallery"]), "张推荐图")
+    print(field["name"], len(journals), "篇期刊论文，", sum(len(p.examples) for p in pages.values()), "个范例，", len(field["gallery"]), "张推荐图")
     return {page.path: page for page in pages.values()}
 
 

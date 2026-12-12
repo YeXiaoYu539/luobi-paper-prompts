@@ -270,3 +270,6 @@ dialog.viewer::backdrop { background: rgb(23 19 14 / 60%); backdrop-filter: blur
   .fig-prompt .fig-subhead { padding-inline: 10px; }
   .fig-prompt .copy { padding: 8px 10px; }
 }
+.viewer .vside h2{margin-bottom:8px;text-wrap:balance}
+#v-use{margin:0 0 19px;font-size:14px;color:var(--ink2);line-height:1.75}
+.figures .tile .nm{text-wrap:balance}

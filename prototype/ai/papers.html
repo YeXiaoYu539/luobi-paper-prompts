@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>论文库 · 人工智能 · 落笔 论文提示词手册</title>
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="落笔 人工智能 的写作规则来自这 30 篇高引论文：出处、被引次数和每篇的可学之处。">
+<meta property="og:title" content="论文库 · 人工智能 · 落笔 论文提示词手册">
+<meta property="og:description" content="落笔 人工智能 的写作规则来自这 30 篇高引论文：出处、被引次数和每篇的可学之处。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css?v=76da03ee39">
+
+</head>
+<body class="wide">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">人工智能<small>30 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../papers.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/papers.html"><b>机器人与计算机视觉</b><small>41 篇论文</small></a>
+      <a href="../energy/papers.html"><b>材料与能源</b><small>30 篇论文</small></a>
+      <a href="../ai/papers.html" class="on" aria-current="true"><b>人工智能</b><small>30 篇论文</small></a>
+      <a href="../ece/papers.html"><b>电子与通信</b><small>30 篇论文</small></a>
+      <a href="../mech/papers.html"><b>机械与制造</b><small>30 篇论文</small></a>
+      <a href="../climate/papers.html"><b>环境与气候</b><small>30 篇论文</small></a>
+      <a href="../bme/papers.html"><b>生物医学工程</b><small>30 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="intro.html">写作</a>
+    <a href="figures.html" class="fig">图表</a>
+    <a href="papers.html" class="on" aria-current="page">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<main>
+<section class="ph">
+  <div class="kicker">论文库 · PAPERS</div>
+  <h1 class="s9">本领域的 30 篇论文</h1>
+  <p class="lead">按方向筛选可查全文的高被引期刊研究。每篇精选两处写法，并列出便于回查原文的结构标记。　30 篇期刊论文。</p>
+  <div class="stats">
+    <div><b class="s9">30<small>篇</small></b><span>2019 到 2025 年的高引论文</span></div>
+    <div><b class="s9">39,883</b><span>合计被引（OpenAlex，2026-12-13）</span></div>
+    <div><b class="s9">970.0</b><span>每篇被引中位数</span></div>
+    <div><b class="s9">5<small>个</small></b><span>细分研究方向 · 可查开放全文</span></div>
+  </div>
+  <div class="vrow"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>15</b></span><span class="vt">PNAS <b>2</b></span><span class="vt">Science Advances <b>1</b></span></div>
+  <p class="beta"><b>测试版</b><span>一句话介绍和可学之处由智能体阅读原文后整理，还没有逐条人工核对。发现与原文不符的地方，欢迎在 GitHub 提问题反馈。</span></p>
+</section>
+
+<div class="pfil">
+  <div class="seg" role="group" aria-label="按方向筛选"><button data-d="全部" aria-pressed="true">全部<sup>30</sup></button><button data-d="科学机器学习" aria-pressed="false">科学机器学习<sup>8</sup></button><button data-d="深度与联邦学习" aria-pressed="false">深度与联邦学习<sup>7</sup></button><button data-d="大模型评测" aria-pressed="false">大模型评测<sup>5</sup></button><button data-d="大模型应用" aria-pressed="false">大模型应用<sup>5</sup></button><button data-d="强化学习" aria-pressed="false">强化学习<sup>5</sup></button></div>
+  <div class="seg" role="group" aria-label="按发表类型筛选"><button data-v="全部" aria-pressed="true">全部<sup>30</sup></button><button data-v="综合类期刊" aria-pressed="false">综合类期刊<sup>28</sup></button><button data-v="领域期刊" aria-pressed="false">领域期刊<sup>2</sup></button></div>
+  <div class="sort" role="group" aria-label="排序">排序 <button data-s="cites" aria-pressed="true">被引最多</button><button data-s="year" aria-pressed="false">最新</button></div>
+</div>
+<div class="rulebar" id="rulebar"><span id="rb-t"></span><button id="rb-x">看全部论文</button></div>
+<p class="pnote">当前显示 <b id="pcount">30</b> 篇。</p>
+<ol class="plist" id="plist">
+<li class="pp" id="AI101" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="3193" data-year="2023">
+  <div class="cit"><b class="s9">3,193</b><small>次被引</small><i style="width:64%"></i></div>
+  <div>
+    <h3 class="s6">盘古全球天气预报</h3>
+    <p class="tt" lang="en">Accurate medium-range global weather forecasting with 3D neural networks</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2023</span><span>科学机器学习</span><span>Kaifeng Bi 等</span></div>
+    <p class="ds">以三维神经网络学习不同高度的气象场，组合多个预报步长以减小连续推演中的误差累积。</p>
+    <ul class="good"><li><em>方法</em>先说明单次网络输入和输出各代表哪个时刻，再用图 1 展示如何拼接不同步长的模型得到目标时效。</li><li><em>实验</em>从全球气象变量的误差转到热带气旋路径，把逐格点的平均表现与对关键天气过程的追踪分开检验。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06185-3" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10356604/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI103" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="1560" data-year="2024">
+  <div class="cit"><b class="s9">1,560</b><small>次被引</small><i style="width:45%"></i></div>
+  <div>
+    <h3 class="s6">概率天气预报模型</h3>
+    <p class="tt" lang="en">Probabilistic weather forecasting with machine learning</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2024</span><span>科学机器学习</span><span>Ilan Price 等</span></div>
+    <p class="ds">用扩散模型生成多条未来天气演变轨迹，评估集合预报对局地天气、区域风电和气旋路径的刻画。</p>
+    <ul class="good"><li><em>引言</em>由预警和能源调度都需要知道多种可能结果写起，解释单次预报误差变小后为什么还要评估不确定性。</li><li><em>实验</em>先考察各地点的预报分布，再把多地点风速和多时刻路径连起来，检查样本能否保留时空关联。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文单列 Conclusion 或 Conclusions 标题</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-024-08252-9" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/" target="_blank" rel="noopener">开放全文</a> · <a href="intro.html#sample-AI103">引言范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI104" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="1544" data-year="2021">
+  <div class="cit"><b class="s9">1,544</b><small>次被引</small><i style="width:44%"></i></div>
+  <div>
+    <h3 class="s6">数据与量子学习优势</h3>
+    <p class="tt" lang="en">Power of data in quantum machine learning</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2021</span><span>深度与联邦学习</span><span>Hsin-Yuan Huang 等</span></div>
+    <p class="ds">利用预测误差界分析训练数据如何改变量子模型与经典学习模型的相对优势。</p>
+    <ul class="good"><li><em>相关工作</em>先区分用量子计算加速已有训练过程和用量子模型表示复杂关联两条路线，再追问训练数据起什么作用。</li><li><em>结论</em>指出有利于展示量子优势的数据集经过专门构造，同时把贴近真实应用的数据留作下一步验证。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-021-22539-9" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8113501/" target="_blank" rel="noopener">开放全文</a> · <a href="related.html#sample-AI104">相关工作范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI106" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="1463" data-year="2020">
+  <div class="cit"><b class="s9">1,463</b><small>次被引</small><i style="width:43%"></i></div>
+  <div>
+    <h3 class="s6">地震检测与震相拾取</h3>
+    <p class="tt" lang="en">Earthquake transformer—an attentive deep-learning model for simultaneous earthquake detection and phase picking</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2020</span><span>科学机器学习</span><span>S. Mostafa Mousavi 等</span></div>
+    <p class="ds">用共享编码器和分层注意力联合检测地震事件、定位两类震相的到达时间。</p>
+    <ul class="good"><li><em>方法</em>从整段波形的共同表示写到事件检测、纵波拾取和横波拾取三个输出，说明为何保留各自的解码分支。</li><li><em>实验</em>先在测试集上比较检测与拾取结果，再用日本鸟取的连续记录验证，交代观测时长和使用的台站比例。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-020-17591-w" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7415159/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI108" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="1292" data-year="2024">
+  <div class="cit"><b class="s9">1,292</b><small>次被引</small><i style="width:41%"></i></div>
+  <div>
+    <h3 class="s6">电池健康状态估计</h3>
+    <p class="tt" lang="en">Physics-informed neural network for lithium-ion battery degradation stable modeling and prognosis</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2024</span><span>科学机器学习</span><span>Fujin Wang 等</span></div>
+    <p class="ds">将退化动力学约束与短时充电特征结合，在不同类型和充放电工况下估计电池健康状态。</p>
+    <ul class="good"><li><em>摘要</em>分开交代自建数据集包含多少电池、合并公开数据后有多少电池和样本，让读者看清误差统计的规模。</li><li><em>方法</em>用图 6 并排展示训练和微调阶段，明确换用数据集后哪部分继续学习、哪部分保持已有的退化规律。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-024-48779-z" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11109204/" target="_blank" rel="noopener">开放全文</a> · <a href="abstract.html#sample-AI108">摘要范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI111" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="1057" data-year="2020">
+  <div class="cit"><b class="s9">1,057</b><small>次被引</small><i style="width:37%"></i></div>
+  <div>
+    <h3 class="s6">阻抗谱电池寿命预测</h3>
+    <p class="tt" lang="en">Identifying degradation patterns of lithium ion batteries from impedance spectroscopy using machine learning</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2020</span><span>科学机器学习</span><span>Yunwei Zhang 等</span></div>
+    <p class="ds">以完整电化学阻抗谱作为高斯过程模型的输入，估计电池当前容量和剩余使用寿命。</p>
+    <ul class="good"><li><em>实验</em>先设定温度和荷电状态已知的场景，再逐步减少提供给模型的工况信息，检验未知条件下的预测能力。</li><li><em>结论</em>明确区分训练样本覆盖多种固定温度和同一电池在使用中经历温度变化，指出后者仍需更多训练数据。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-020-15235-7" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7136228/" target="_blank" rel="noopener">开放全文</a> · <a href="conclusion.html#sample-AI111">结论范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI112" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="1044" data-year="2022">
+  <div class="cit"><b class="s9">1,044</b><small>次被引</small><i style="width:36%"></i></div>
+  <div>
+    <h3 class="s6">物理神经网络训练</h3>
+    <p class="tt" lang="en">Deep physical neural networks trained with backpropagation</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2022</span><span>深度与联邦学习</span><span>图表收录 1 张</span><span>Logan G. Wright 等</span></div>
+    <p class="ds">让真实物理系统完成前向计算，借助可微数字模型反向传播误差，更新物理系统的可控参数。</p>
+    <ul class="good"><li><em>方法</em>沿着图 3 中信号与误差的不同流向，说明哪些读数来自真实装置、哪些梯度由数字模型近似计算。</li><li><em>实验</em>比较两种训练方法时，同时画出训练过程中的验证准确率和网络深度变化后的测试准确率。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-021-04223-6" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8791835/" target="_blank" rel="noopener">开放全文</a> · <a href="method.html#sample-AI112">方法范例</a> · <a href="figures.html#AI112_F3">看收录的图</a></div>
+  </div>
+</li>
+<li class="pp" id="AI113" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="999" data-year="2020">
+  <div class="cit"><b class="s9">999</b><small>次被引</small><i style="width:36%"></i></div>
+  <div>
+    <h3 class="s6">量子前馈神经网络</h3>
+    <p class="tt" lang="en">Training deep quantum neural networks</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2020</span><span>深度与联邦学习</span><span>Kerstin Beer 等</span></div>
+    <p class="ds">从量子感知机构造前馈网络，以保真度衡量学习结果，并测试网络学习未知酉变换的能力。</p>
+    <ul class="good"><li><em>方法</em>先定义单个感知机的输入和输出量子比特，再说明感知机如何组成层，最后给出训练整网的目标函数。</li><li><em>实验</em>围绕同一个未知变换分别改变训练数据量和噪声水平，让泛化能力与抗噪表现各有对应的检验。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-020-14454-2" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7010779/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI115" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="817" data-year="2019">
+  <div class="cit"><b class="s9">817</b><small>次被引</small><i style="width:32%"></i></div>
+  <div>
+    <h3 class="s6">迁移学习原子势</h3>
+    <p class="tt" lang="en">Approaching coupled cluster accuracy with a general-purpose neural network potential through transfer learning</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2019</span><span>科学机器学习</span><span>Justin S. Smith 等</span></div>
+    <p class="ds">用大规模低成本计算结果预训练神经网络势，再利用较少的高精度计算数据微调并检验能量预测。</p>
+    <ul class="good"><li><em>实验</em>除只用低精度数据的模型外，还加入只用高精度数据从头训练的模型，借此区分数据精度与迁移学习的作用。</li><li><em>结论</em>区分扩大训练集可能改善的覆盖范围和需修改理论方法才能处理的长程相互作用，给出不同后续方向。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-019-10827-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6602931/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI116" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="805" data-year="2022">
+  <div class="cit"><b class="s9">805</b><small>次被引</small><i style="width:32%"></i></div>
+  <div>
+    <h3 class="s6">小样本量子学习</h3>
+    <p class="tt" lang="en">Generalization in quantum machine learning from few training data</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2022</span><span>深度与联邦学习</span><span>Matthias C. Caro 等</span></div>
+    <p class="ds">分析量子电路可训练门数、实际发生显著变化的门数与训练样本量如何共同影响泛化误差界。</p>
+    <ul class="good"><li><em>摘要</em>先给所有可训练门都计入时的误差界，再补充只有部分门明显变化时如何收紧估计，说明额外条件的价值。</li><li><em>方法</em>把可调参数与电路结构选择分开定义，再讨论训练后的预测误差，帮助读者辨认理论结果所覆盖的模型。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-022-32550-3" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9395350/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI118" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="751" data-year="2020">
+  <div class="cit"><b class="s9">751</b><small>次被引</small><i style="width:31%"></i></div>
+  <div>
+    <h3 class="s6">持续学习中的内部回放</h3>
+    <p class="tt" lang="en">Brain-inspired replay for continual learning with artificial neural networks</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2020</span><span>深度与联邦学习</span><span>Gido M. van de Ven 等</span></div>
+    <p class="ds">让神经网络重放以往任务的内部表示，考察在不保存原始样本的情况下能否减轻灾难性遗忘。</p>
+    <ul class="good"><li><em>引言</em>从普通生成回放在简单任务中的效果转向复杂输入下的困难，解释为什么考虑在网络内部重放表示。</li><li><em>实验</em>图 8 同时报告向基线逐项加入改动和从完整方法逐项移除改动的结果，检验各组件能否相互补充。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-020-17866-2" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7426273/" target="_blank" rel="noopener">开放全文</a> · <a href="experiments.html#sample-AI118">实验范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI201" data-dir="大模型评测" data-vt="综合类期刊" data-rv="0" data-cites="7852" data-year="2023">
+  <div class="cit"><b class="s9">7,852</b><small>次被引</small><i style="width:100%"></i></div>
+  <div>
+    <h3 class="s6">医学问答多维评测</h3>
+    <p class="tt" lang="en">Large language models encode clinical knowledge</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2023</span><span>大模型评测</span><span>Karan Singhal 等</span></div>
+    <p class="ds">将多个问答数据集与人工评审结合，比较语言模型答对选择题的能力与生成长回答时的表现。</p>
+    <ul class="good"><li><em>相关工作</em>把既有自动评分能测出的选项正确性，与开放回答中仍需评估的理解、推理和偏差分开讨论。</li><li><em>实验</em>在选择题准确率之后引入专业评审和普通读者的评价，分别考察回答的可靠程度与读者是否容易理解。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文单列 Conclusion 或 Conclusions 标题</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06291-2" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10396962/" target="_blank" rel="noopener">开放全文</a> · <a href="related.html#sample-AI201">相关工作范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI203" data-dir="大模型应用" data-vt="综合类期刊" data-rv="0" data-cites="2899" data-year="2023">
+  <div class="cit"><b class="s9">2,899</b><small>次被引</small><i style="width:61%"></i></div>
+  <div>
+    <h3 class="s6">文本标注人机对照</h3>
+    <p class="tt" lang="en">ChatGPT outperforms crowd workers for text-annotation tasks</p>
+    <div class="mt"><span class="vt gold">PNAS</span><span>2023</span><span>大模型应用</span><span>图表收录 1 张</span><span>Fabrizio Gilardi 等</span></div>
+    <p class="ds">在四组社交媒体和新闻文本上，对比语言模型、众包人员与受训标注者的标注结果。</p>
+    <ul class="good"><li><em>摘要</em>把文本总数和具体标注任务写在比较结果前，随后分开报告相对参考标签的准确率与标注者间一致性。</li><li><em>实验</em>图 1 把准确率与一致性并排呈现，说明受训标注者的结果既是参考标签，也可用于评估人与人之间的差异。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>方法</dt><dd>设有数据或代码可用性标题</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1073/pnas.2305016120" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10372638/" target="_blank" rel="noopener">开放全文</a> · <a href="abstract.html#sample-AI203">摘要范例</a> · <a href="figures.html#AI203_F1">看收录的图</a></div>
+  </div>
+</li>
+<li class="pp" id="AI205" data-dir="大模型应用" data-vt="综合类期刊" data-rv="0" data-cites="2568" data-year="2023">
+  <div class="cit"><b class="s9">2,568</b><small>次被引</small><i style="width:57%"></i></div>
+  <div>
+    <h3 class="s6">语言模型程序搜索</h3>
+    <p class="tt" lang="en">Mathematical discoveries from program search with large language models</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2023</span><span>大模型应用</span><span>图表收录 1 张</span><span>Bernardino Romera-Paredes 等</span></div>
+    <p class="ds">让语言模型编写候选程序，由评价函数筛选并给出反馈，用于寻找组合数学构造与在线装箱策略。</p>
+    <ul class="good"><li><em>方法</em>沿一个搜索周期交代问题说明、示例程序、语言模型和评价函数如何配合，指出筛选结果怎样影响下轮输入。</li><li><em>实验</em>先用组合数学问题检验能否找到更大的构造，再转到在线装箱问题，与常用启发式策略比较。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06924-6" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145/" target="_blank" rel="noopener">开放全文</a> · <a href="method.html#sample-AI205">方法范例</a> · <a href="figures.html#AI205_F1">看收录的图</a></div>
+  </div>
+</li>
+<li class="pp" id="AI208" data-dir="大模型应用" data-vt="综合类期刊" data-rv="0" data-cites="1507" data-year="2024">
+  <div class="cit"><b class="s9">1,507</b><small>次被引</small><i style="width:44%"></i></div>
+  <div>
+    <h3 class="s6">论文结构化信息抽取</h3>
+    <p class="tt" lang="en">Structured information extraction from scientific text with large language models</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2024</span><span>大模型应用</span><span>John Dagdelen 等</span></div>
+    <p class="ds">微调语言模型，将材料论文中的实体及其关系直接整理为自然语言记录或结构化数据。</p>
+    <ul class="good"><li><em>方法</em>图 2 将人工标注、模型辅助修正和最终推理分段展示，同一实体在原句和输出字段中使用相同颜色。</li><li><em>实验</em>先按材料信息抽取任务报告结果，再比较不同输出格式和人工标注时间，揭示准确率以外的使用成本。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-024-45563-x" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10869356/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI211" data-dir="大模型评测" data-vt="领域期刊" data-rv="0" data-cites="762" data-year="2024">
+  <div class="cit"><b class="s9">762</b><small>次被引</small><i style="width:31%"></i></div>
+  <div>
+    <h3 class="s6">语言模型社会推理</h3>
+    <p class="tt" lang="en">Testing theory of mind in large language models and humans</p>
+    <div class="mt"><span class="vt">Nature Human Behaviour</span><span>2024</span><span>大模型评测</span><span>James W. A. Strachan 等</span></div>
+    <p class="ds">用多类社会推理任务比较语言模型与人类，再改变故事线索检验模型高分是否来自固定回答倾向。</p>
+    <ul class="good"><li><em>引言</em>围绕模型能否推断他人心理状态的争论，把笼统的社会推理能力分解成反讽、失言和间接请求等任务。</li><li><em>实验</em>发现失言测试满分也可能来自固定作答后，设计只改变说话者知情线索的故事变体来检验这一解释。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41562-024-01882-z" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11272575/" target="_blank" rel="noopener">开放全文</a> · <a href="experiments.html#sample-AI211">实验范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI214" data-dir="大模型应用" data-vt="综合类期刊" data-rv="0" data-cites="632" data-year="2024">
+  <div class="cit"><b class="s9">632</b><small>次被引</small><i style="width:28%"></i></div>
+  <div>
+    <h3 class="s6">对话式论文数据抽取</h3>
+    <p class="tt" lang="en">Extracting accurate materials data from research papers with conversational language models and prompt engineering</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2024</span><span>大模型应用</span><span>Maciej P. Polak 等</span></div>
+    <p class="ds">通过筛选含数据的句子、提取记录和多轮追问核对，从研究论文中整理材料性能数据。</p>
+    <ul class="good"><li><em>方法</em>先用简图讲清数据抽取主线，再展开句中含单个或多个数值时如何追问，避免读者一开始就陷入分支细节。</li><li><em>实验</em>把不同模型的精确率与召回率对照后，再单独讨论表格、图片和实际文献应用中的抽取表现。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-024-45914-8" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10882009/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI215" data-dir="大模型评测" data-vt="领域期刊" data-rv="0" data-cites="568" data-year="2025">
+  <div class="cit"><b class="s9">568</b><small>次被引</small><i style="width:27%"></i></div>
+  <div>
+    <h3 class="s6">大模型重复博弈</h3>
+    <p class="tt" lang="en">Playing repeated games with large language models</p>
+    <div class="mt"><span class="vt">Nature Human Behaviour</span><span>2025</span><span>大模型评测</span><span>Elif Akata 等</span></div>
+    <p class="ds">用多轮博弈比较语言模型与不同对手互动时的合作与协调表现，并检验补充对手信息的影响。</p>
+    <ul class="good"><li><em>方法</em>先固定博弈轮次与收益规则，再区分对手是另一模型、模拟人类的策略还是真实参与者。</li><li><em>实验</em>从多类博弈的总体结果转到两种代表性游戏，分别解释模型追求自身收益和配合对手时的表现差异。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41562-025-02172-y" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12283376/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI216" data-dir="大模型评测" data-vt="综合类期刊" data-rv="0" data-cites="553" data-year="2024">
+  <div class="cit"><b class="s9">553</b><small>次被引</small><i style="width:27%"></i></div>
+  <div>
+    <h3 class="s6">预测目标与模型表现</h3>
+    <p class="tt" lang="en">Embers of autoregression show how large language models are shaped by the problem they are trained to solve</p>
+    <div class="mt"><span class="vt gold">PNAS</span><span>2024</span><span>大模型评测</span><span>R. Thomas McCoy 等</span></div>
+    <p class="ds">从预测下一词的训练目标出发，检验任务、输入和预期输出的常见程度如何影响语言模型的准确率。</p>
+    <ul class="good"><li><em>引言</em>用规则明确的任务也会受答案常见程度影响这一现象，引出从语言模型训练目标推导行为假设的思路。</li><li><em>实验</em>按输出、输入和任务的出现概率组织实验，让多种不同任务共同检验一个假设，避免逐个罗列模型成绩。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>方法</dt><dd>设有数据或代码可用性标题</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1073/pnas.2322420121" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11474099/" target="_blank" rel="noopener">开放全文</a> · <a href="intro.html#sample-AI216">引言范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI217" data-dir="大模型应用" data-vt="综合类期刊" data-rv="0" data-cites="523" data-year="2024">
+  <div class="cit"><b class="s9">523</b><small>次被引</small><i style="width:26%"></i></div>
+  <div>
+    <h3 class="s6">生成文本水印评测</h3>
+    <p class="tt" lang="en">Scalable watermarking for identifying large language model outputs</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2024</span><span>大模型应用</span><span>Sumanth Dathathri 等</span></div>
+    <p class="ds">结合标准基准、人类成对评价和线上部署测试，评估文本水印的可检测性、生成质量和计算开销。</p>
+    <ul class="good"><li><em>引言</em>将大规模使用水印的难点分成文本质量、识别表现和推理开销，让读者提前知道一项可用方案要经受哪些检验。</li><li><em>实验</em>把内容质量交给基准测试和人工对比共同评价，再单列水印识别与计算代价，避免用单项结果代表整体表现。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-024-08025-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11499265/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI219" data-dir="大模型评测" data-vt="综合类期刊" data-rv="0" data-cites="453" data-year="2024">
+  <div class="cit"><b class="s9">453</b><small>次被引</small><i style="width:24%"></i></div>
+  <div>
+    <h3 class="s6">大模型可靠性评估</h3>
+    <p class="tt" lang="en">Larger and more instructable language models become less reliable</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2024</span><span>大模型评测</span><span>Lexin Zhou 等</span></div>
+    <p class="ds">比较语言模型扩大规模和接受指令调整后，答错、回避问题和随提问措辞变化的表现。</p>
+    <ul class="good"><li><em>实验</em>把人类判断问题难度和人类复核模型答案分成两项研究，分别检验难度感知是否一致、错误能否被发现。</li><li><em>结论</em>将回答意愿提高与错误更难发现的结果放在一起讨论，提出训练模型判断何时应当暂缓作答的方向。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-024-07930-y" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11446866/" target="_blank" rel="noopener">开放全文</a> · <a href="conclusion.html#sample-AI219">结论范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI301" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="1619" data-year="2021">
+  <div class="cit"><b class="s9">1,619</b><small>次被引</small><i style="width:45%"></i></div>
+  <div>
+    <h3 class="s6">雷达降水临近预报</h3>
+    <p class="tt" lang="en">Skilful precipitation nowcasting using deep generative models of radar</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2021</span><span>科学机器学习</span><span>Suman Ravuri 等</span></div>
+    <p class="ds">用深度生成模型从雷达序列生成多个未来降水场，并通过统计指标和预报员评价考察实用价值。</p>
+    <ul class="good"><li><em>相关工作</em>把雷达外推和直接预测雨强的模型放在不同天气变化下考察，指出前者难跟踪新生对流、后者容易模糊强降水。</li><li><em>实验</em>先比较不同预报时效和雨强下的统计表现，再由预报员判断对工作是否有用，区分精度与使用价值。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文单列 Conclusion 或 Conclusions 标题</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-021-03854-z" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8481123/" target="_blank" rel="noopener">开放全文</a> · <a href="related.html#sample-AI301">相关工作范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI302" data-dir="强化学习" data-vt="综合类期刊" data-rv="0" data-cites="1438" data-year="2022">
+  <div class="cit"><b class="s9">1,438</b><small>次被引</small><i style="width:43%"></i></div>
+  <div>
+    <h3 class="s6">等离子体形状控制</h3>
+    <p class="tt" lang="en">Magnetic control of tokamak plasmas through deep reinforcement learning</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2022</span><span>强化学习</span><span>Jonas Degrave 等</span></div>
+    <p class="ds">在模拟器中训练控制策略，再于托卡马克实验装置上检验对多种等离子体形状的跟踪效果。</p>
+    <ul class="good"><li><em>方法</em>把目标设定、模拟器中的策略学习和真实装置运行分成三个阶段，说明哪些过程在仿真中完成。</li><li><em>实验</em>先验证基本的位置、电流和形状跟踪，再展示更复杂构型，帮助读者区分基础控制能力和任务适应性。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-021-04301-9" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8850200/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI304" data-dir="强化学习" data-vt="综合类期刊" data-rv="0" data-cites="1080" data-year="2022">
+  <div class="cit"><b class="s9">1,080</b><small>次被引</small><i style="width:37%"></i></div>
+  <div>
+    <h3 class="s6">矩阵乘法算法搜索</h3>
+    <p class="tt" lang="en">Discovering faster matrix multiplication algorithms with reinforcement learning</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2022</span><span>强化学习</span><span>图表收录 1 张</span><span>Alhussein Fawzi 等</span></div>
+    <p class="ds">将矩阵乘法算法的寻找转化为张量分解游戏，用强化学习搜索乘法次数较少或实际运行更快的方案。</p>
+    <ul class="good"><li><em>方法</em>用剩余张量定义状态、一次秩一分解定义动作，再说明为何以更少步数归零就能减少乘法次数。</li><li><em>实验</em>对不同矩阵尺寸报告乘法次数，另在具体硬件上比较运行时间，分开检验运算量和实际加速效果。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-022-05172-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9534758/" target="_blank" rel="noopener">开放全文</a> · <a href="method.html#sample-AI304">方法范例</a> · <a href="figures.html#AI304_F2">看收录的图</a></div>
+  </div>
+</li>
+<li class="pp" id="AI305" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="941" data-year="2022">
+  <div class="cit"><b class="s9">941</b><small>次被引</small><i style="width:35%"></i></div>
+  <div>
+    <h3 class="s6">联邦学习通信压缩</h3>
+    <p class="tt" lang="en">Communication-efficient federated learning via knowledge distillation</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2022</span><span>深度与联邦学习</span><span>图表收录 1 张</span><span>Chuhan Wu 等</span></div>
+    <p class="ds">以自适应双向知识蒸馏配合动态梯度压缩，减少联邦训练时客户端与服务器交换的数据量。</p>
+    <ul class="good"><li><em>实验</em>图 3 在不同网络深度下逐项移除损失项和权重机制，用独立运行点及置信区间说明表现变化的稳定性。</li><li><em>结论</em>在通信量下降之外，说明客户端同时维护两个模型的计算负担，并指出这种负担何时会影响设备部署。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-022-29763-x" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9018897/" target="_blank" rel="noopener">开放全文</a> · <a href="conclusion.html#sample-AI305">结论范例</a> · <a href="figures.html#AI305_F3">看收录的图</a></div>
+  </div>
+</li>
+<li class="pp" id="AI309" data-dir="深度与联邦学习" data-vt="综合类期刊" data-rv="0" data-cites="499" data-year="2022">
+  <div class="cit"><b class="s9">499</b><small>次被引</small><i style="width:25%"></i></div>
+  <div>
+    <h3 class="s6">联邦图个性化学习</h3>
+    <p class="tt" lang="en">A federated graph neural network framework for privacy-preserving personalization</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2022</span><span>深度与联邦学习</span><span>Chuhan Wu 等</span></div>
+    <p class="ds">通过本地图协同训练和图扩展引入高阶邻居信息，在分散保存用户数据的条件下进行个性化预测。</p>
+    <ul class="good"><li><em>方法</em>先介绍用户端、学习服务器与第三方服务器各自持有什么信息，再沿图扩展和模型更新两条路径说明分工。</li><li><em>实验</em>把加入邻居信息的效果和改变参数后的通信开销分别展示，帮助读者判断预测误差与交互成本的取舍。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要使用百分数</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd><dt>结论</dt><dd>正文末段出现 future 或 further</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-022-30714-9" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9163103/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI311" data-dir="强化学习" data-vt="综合类期刊" data-rv="0" data-cites="429" data-year="2023">
+  <div class="cit"><b class="s9">429</b><small>次被引</small><i style="width:23%"></i></div>
+  <div>
+    <h3 class="s6">自动发现排序算法</h3>
+    <p class="tt" lang="en">Faster sorting algorithms discovered using deep reinforcement learning</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2023</span><span>强化学习</span><span>Daniel J. Mankowitz 等</span></div>
+    <p class="ds">将寻找短序列排序程序写成单人游戏，用强化学习探索正确且低延迟的指令组合，并在标准库中验证。</p>
+    <ul class="good"><li><em>引言</em>从排序等基础算法每天被反复调用写起，解释单次改进很小也值得研究，再指出已有实现已高度优化的困难。</li><li><em>实验</em>把固定长度和可变长度排序分开比较，在延迟结果之外拆解具体指令变化，说明加速从何而来。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06004-9" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10247365/" target="_blank" rel="noopener">开放全文</a></div>
+  </div>
+</li>
+<li class="pp" id="AI312" data-dir="强化学习" data-vt="综合类期刊" data-rv="0" data-cites="417" data-year="2025">
+  <div class="cit"><b class="s9">417</b><small>次被引</small><i style="width:23%"></i></div>
+  <div>
+    <h3 class="s6">强化学习形式化证明</h3>
+    <p class="tt" lang="en">Olympiad-level formal mathematical reasoning with reinforcement learning</p>
+    <div class="mt"><span class="vt gold">Nature</span><span>2025</span><span>强化学习</span><span>Thomas Hubert 等</span></div>
+    <p class="ds">训练智能体在形式化语言环境中搜索数学证明，并针对难题在推理阶段生成相关变体继续学习。</p>
+    <ul class="good"><li><em>摘要</em>把证明系统单独解出的非几何题、与几何系统合并后的成绩和所需计算时间放在一起，避免混淆贡献。</li><li><em>实验</em>先比较常规训练进度和推理阶段追加计算的效果，再单列国际数学奥赛题目，区分历史基准与新题测试。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现阿拉伯数字</dd><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>实验</dt><dd>正文设有表格</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-025-09833-y" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12999475/" target="_blank" rel="noopener">开放全文</a> · <a href="abstract.html#sample-AI312">摘要范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI313" data-dir="强化学习" data-vt="综合类期刊" data-rv="0" data-cites="332" data-year="2022">
+  <div class="cit"><b class="s9">332</b><small>次被引</small><i style="width:21%"></i></div>
+  <div>
+    <h3 class="s6">双层强化学习模拟</h3>
+    <p class="tt" lang="en">The AI Economist: Taxation policy design via two-level deep multiagent reinforcement learning</p>
+    <div class="mt"><span class="vt gold">Science Advances</span><span>2022</span><span>强化学习</span><span>Stephan Zheng 等</span></div>
+    <p class="ds">让个体与规划者在模拟经济中共同学习，比较不同规则下的行为变化及其对整体结果的影响。</p>
+    <ul class="good"><li><em>方法</em>分开说明个体如何响应规则、规划者如何据此调整规则，再解释分阶段训练如何缓解双方同时变化带来的不稳定。</li><li><em>实验</em>先在理论已有解的简单环境里验证框架，再加入空间、时间和个体互动，观察复杂行为出现后结果怎样变化。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1126/sciadv.abk2607" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9067926/" target="_blank" rel="noopener">开放全文</a> · <a href="experiments.html#sample-AI313">实验范例</a></div>
+  </div>
+</li>
+<li class="pp" id="AI317" data-dir="科学机器学习" data-vt="综合类期刊" data-rv="0" data-cites="286" data-year="2023">
+  <div class="cit"><b class="s9">286</b><small>次被引</small><i style="width:19%"></i></div>
+  <div>
+    <h3 class="s6">桁架结构生成设计</h3>
+    <p class="tt" lang="en">Unifying the design space and optimizing linear and nonlinear truss metamaterials by generative modeling</p>
+    <div class="mt"><span class="vt gold">Nature Communications</span><span>2023</span><span>科学机器学习</span><span>图表收录 1 张</span><span>Li Zheng 等</span></div>
+    <p class="ds">把桁架几何与连接关系编码成图，学习连续的潜在空间，再根据目标力学性能搜索新结构。</p>
+    <ul class="good"><li><em>引言</em>由桁架连接关系是离散的、几何尺寸却能连续变化这一差别，引出怎样统一表示并搜索两类变量的问题。</li><li><em>方法</em>图 1 从几何节点过渡到图与邻接矩阵，再用结构样例和性能散点交代训练集覆盖的设计范围。</li></ul>
+    <details><summary>在原文里找这些写法</summary><dl><dt>摘要</dt><dd>摘要中出现英文 we</dd><dt>引言</dt><dd>开篇至少分成三段</dd><dt>引言</dt><dd>开篇首段标有参考文献</dd><dt>引言</dt><dd>开篇使用 Here 或 In this study 引入工作</dd><dt>相关工作</dt><dd>开篇引用至少十条不同的文献记录</dd><dt>相关工作</dt><dd>开篇有一段至少标出三条不同的文献记录</dd><dt>相关工作</dt><dd>开篇出现 however、yet 或 nevertheless</dd><dt>方法</dt><dd>正文设有英文方法或实验设计标题</dd><dt>方法</dt><dd>方法部分用二级小标题分节</dd><dt>实验</dt><dd>正文包含至少四幅编号图</dd><dt>实验</dt><dd>正文至少一幅图的图注明示分图 a 与 b</dd><dt>结论</dt><dd>正文设有 Discussion 标题或合并讨论节</dd></dl></details>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-023-42068-x" target="_blank" rel="noopener">出版方页面</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10663604/" target="_blank" rel="noopener">开放全文</a> · <a href="intro.html#sample-AI317">引言范例</a> · <a href="figures.html#AI317_F1">看收录的图</a></div>
+  </div>
+</li>
+</ol>
+<p class="pnote">被引次数来自 OpenAlex（2026-12-13），通常低于 Google Scholar。引文数据为收录时的快照，入选还考虑研究方向、可读性及原文可用性。</p>
+</main>
+<script type="application/json" id="rules">{"abstract.figures":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312"],"n":30,"label":"摘要中出现阿拉伯数字","page":"摘要"},"abstract.percent":{"yes":["AI103","AI108","AI201","AI214","AI301","AI305","AI309"],"n":30,"label":"摘要使用百分数","page":"摘要"},"abstract.we":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"摘要中出现英文 we","page":"摘要"},"intro.paragraphs":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"开篇至少分成三段","page":"引言"},"intro.cite":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI313","AI317"],"n":30,"label":"开篇首段标有参考文献","page":"引言"},"intro.here":{"yes":["AI101","AI106","AI112","AI113","AI118","AI211","AI214","AI301","AI304","AI317"],"n":30,"label":"开篇使用 Here 或 In this study 引入工作","page":"引言"},"related.many":{"yes":["AI101","AI103","AI104","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI317"],"n":30,"label":"开篇引用至少十条不同的文献记录","page":"相关工作"},"related.cluster":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"开篇有一段至少标出三条不同的文献记录","page":"相关工作"},"related.contrast":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI208","AI211","AI214","AI215","AI216","AI217","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"开篇出现 however、yet 或 nevertheless","page":"相关工作"},"method.named":{"yes":["AI101","AI103","AI106","AI108","AI111","AI112","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"正文设有英文方法或实验设计标题","page":"方法"},"method.sub":{"yes":["AI101","AI103","AI106","AI108","AI111","AI112","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"方法部分用二级小标题分节","page":"方法"},"method.data":{"yes":["AI203","AI216"],"n":30,"label":"设有数据或代码可用性标题","page":"方法"},"experiments.charts":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI115","AI116","AI118","AI201","AI205","AI208","AI215","AI216","AI219","AI301","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"正文包含至少四幅编号图","page":"实验"},"experiments.multi":{"yes":["AI101","AI103","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI217","AI301","AI302","AI304","AI305","AI311","AI312","AI313","AI317"],"n":30,"label":"正文至少一幅图的图注明示分图 a 与 b","page":"实验"},"experiments.table":{"yes":["AI106","AI108","AI115","AI205","AI208","AI211","AI214","AI215","AI216","AI219","AI305","AI309","AI311","AI312"],"n":30,"label":"正文设有表格","page":"实验"},"conclusion.discuss":{"yes":["AI101","AI104","AI106","AI108","AI111","AI112","AI113","AI115","AI116","AI118","AI201","AI203","AI205","AI208","AI211","AI214","AI215","AI216","AI217","AI219","AI302","AI304","AI305","AI309","AI311","AI312","AI313","AI317"],"n":30,"label":"正文设有 Discussion 标题或合并讨论节","page":"结论"},"conclusion.named":{"yes":["AI103","AI201","AI301"],"n":30,"label":"正文单列 Conclusion 或 Conclusions 标题","page":"结论"},"conclusion.future":{"yes":["AI104","AI111","AI113","AI115","AI116","AI118","AI201","AI309"],"n":30,"label":"正文末段出现 future 或 further","page":"结论"}}</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js?v=5e185b370e"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/papers.js?v=30393b7771"></script>
+</body>
+</html>

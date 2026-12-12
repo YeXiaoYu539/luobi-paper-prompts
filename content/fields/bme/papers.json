@@ -1,0 +1,1871 @@
+{
+  "summary": {
+    "field": "bme",
+    "field_name": "生物医学工程",
+    "cites_date": "2026-12-13",
+    "cites_source": "OpenAlex",
+    "automatic": true,
+    "n": 30,
+    "dirs": [
+      "医学影像分析",
+      "成像设备与信号处理",
+      "柔性与可穿戴传感",
+      "可穿戴供能与互联",
+      "脑机接口与辅助设备"
+    ],
+    "dir": {
+      "医学影像分析": 7,
+      "成像设备与信号处理": 4,
+      "柔性与可穿戴传感": 7,
+      "可穿戴供能与互联": 3,
+      "脑机接口与辅助设备": 9
+    },
+    "cites_sum": 9655,
+    "cites_median": 298.5,
+    "vtype": {
+      "综合类期刊": 28,
+      "领域期刊": 2
+    },
+    "reviews_files": 0,
+    "reviews_with_items": 0,
+    "review_items": 0
+  },
+  "papers": [
+    {
+      "doi": "10.1073/pnas.1919012117",
+      "pmcid": "PMC7293650",
+      "title": "Gender imbalance in medical imaging datasets produces biased classifiers for computer-aided diagnosis",
+      "author": "Agostina J. Larrazabal 等",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2020,
+      "cites": 928,
+      "id": "BE101",
+      "name": "胸片训练集的性别偏差",
+      "short": "BE101",
+      "dir": "医学影像分析",
+      "desc": "在两套胸片数据上改变训练样本的性别比例，比较三种网络在不同群体中的分类表现。",
+      "vshort": "PNAS",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "先指出常见的不平衡研究关注疾病标签，再问同一种疾病内部的样本构成会怎样影响模型表现。"
+        ],
+        [
+          "实验",
+          "先看只用某一性别样本训练的极端情况，再逐步调整比例，把少数群体的结果与均衡训练作比较。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "先指出常见的不平衡研究关注疾病标签，再问同一种疾病内部的样本构成会怎样影响模型表现。"
+        ],
+        [
+          "实验",
+          "先看只用某一性别样本训练的极端情况，再逐步调整比例，把少数群体的结果与均衡训练作比较。"
+        ]
+      ],
+      "examples": {
+        "intro": {
+          "style": "question",
+          "title": "从类别比例转向类别内部的样本构成",
+          "example": "胸片分类中的不平衡问题常指不同疾病的样本量相差悬殊。即使关注同一种疾病，若训练样本中某一性别所占比例偏低，模型在这一群体上的表现会怎样变化？",
+          "hint": "先说清通常如何界定问题，再指出这个定义遗漏了哪一层差异，把它写成可检验的疑问。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41591-024-03113-4",
+      "pmcid": "PMC11485237",
+      "title": "The limits of fair medical imaging AI in real-world generalization",
+      "author": "Yuzhe Yang 等",
+      "venue": "Nature Medicine",
+      "year": 2024,
+      "cites": 495,
+      "id": "BE102",
+      "name": "影像模型公平性的迁移",
+      "short": "BE102",
+      "dir": "医学影像分析",
+      "desc": "在不同来源的影像上比较模型表现，检验原数据中的群体差距缩小后，效果能否保持。",
+      "vshort": "Nature Medicine",
+      "vtype": "领域期刊",
+      "learn": [
+        [
+          "方法",
+          "用一张分支图把训练设定接到内部、外部两条测试路径，单独列出外部评测时选择模型的依据。"
+        ],
+        [
+          "结论",
+          "区分在原数据上缩小差距和把效果带到新环境，说明哪些模型特征与跨数据集表现有关。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "用一张分支图把训练设定接到内部、外部两条测试路径，单独列出外部评测时选择模型的依据。"
+        ],
+        [
+          "结论",
+          "区分在原数据上缩小差距和把效果带到新环境，说明哪些模型特征与跨数据集表现有关。"
+        ]
+      ],
+      "examples": {
+        "conclusion": {
+          "style": "限定范围",
+          "title": "把原数据中的改善与外部表现分开写",
+          "example": "在训练数据对应的环境中，抑制模型对人口属性的依赖可以缩小群体差距。这一改善未必能在新数据上保持。外部测试中，编码人口属性较少的模型往往表现出更好的公平性。",
+          "hint": "分开写原场景内的结果和换环境后的表现，将外部观察到的关联保留为有条件的判断。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-022-29637-2",
+      "pmcid": "PMC9018763",
+      "title": "A fully automatic AI system for tooth and alveolar bone segmentation from cone-beam CT images",
+      "author": "Zhiming Cui 等",
+      "venue": "Nature Communications",
+      "year": 2022,
+      "cites": 442,
+      "id": "BE103",
+      "name": "牙齿与牙槽骨自动分割",
+      "short": "BE103",
+      "dir": "医学影像分析",
+      "desc": "从锥形束 CT 影像中自动分割单颗牙齿和牙槽骨，在多中心数据上分别评价准确度和效率。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "摘要",
+          "将受试者数量与扫描次数分开报告，再把牙齿和牙槽骨各自的分割得分对应到同一类困难病例。"
+        ],
+        [
+          "实验",
+          "分别移除牙齿骨架信息和多任务学习模块观察指标变化，另列缺牙、错位等情形检查分割效果。"
+        ]
+      ],
+      "good": [
+        [
+          "摘要",
+          "将受试者数量与扫描次数分开报告，再把牙齿和牙槽骨各自的分割得分对应到同一类困难病例。"
+        ],
+        [
+          "实验",
+          "分别移除牙齿骨架信息和多任务学习模块观察指标变化，另列缺牙、错位等情形检查分割效果。"
+        ]
+      ],
+      "examples": {
+        "abstract": {
+          "style": "拆分结果",
+          "title": "先报样本规模再写困难样本的分项得分",
+          "example": "研究纳入 15 家中心共 4215 人的 4938 次锥形束 CT 扫描。在存在多种牙齿异常的困难病例中，牙齿和牙槽骨分割的平均 Dice 得分分别为 91.5% 和 93.0%。",
+          "hint": "分清样本数量与观测次数，说明结果对应哪个子集，并让不同对象的指标逐一对应。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-26216-9",
+      "pmcid": "PMC8501087",
+      "title": "Annotation-efficient deep learning for automatic medical image segmentation",
+      "author": "Shanshan Wang 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 430,
+      "id": "BE104",
+      "name": "低标注影像分割",
+      "short": "BE104",
+      "dir": "医学影像分析",
+      "desc": "用局部标签筛选和全局标签修正处理标注不足、来源差异及标签噪声。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "把标注数量不足、不同来源的分布差异和标注者意见分歧并列，解释为何需要共同的处理框架。"
+        ],
+        [
+          "方法",
+          "区分每个批次筛选训练标签与一轮结束后修正全体标签，明确两种操作各自的时间和作用范围。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "把标注数量不足、不同来源的分布差异和标注者意见分歧并列，解释为何需要共同的处理框架。"
+        ],
+        [
+          "方法",
+          "区分每个批次筛选训练标签与一轮结束后修正全体标签，明确两种操作各自的时间和作用范围。"
+        ]
+      ],
+      "examples": {
+        "method": {
+          "style": "分时更新",
+          "title": "按更新时机区分局部筛选和全局修正",
+          "example": "训练时，先在当前批次筛出质量较低的标签，利用增强图像的预测结果生成伪标签。每轮结束后再检查整个训练集，对预测与原标注差异较大且满足更新条件的样本修正标签。",
+          "hint": "同一对象若会反复更新，交代每次操作发生在何时、针对哪些数据、满足什么条件才执行。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-25441-6",
+      "pmcid": "PMC8387402",
+      "title": "Portable, bedside, low-field magnetic resonance imaging for evaluation of intracerebral hemorrhage",
+      "author": "Mercy H. Mazurek 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 280,
+      "id": "BE106",
+      "name": "床旁低场磁共振",
+      "short": "BE106",
+      "dir": "成像设备与信号处理",
+      "desc": "用常规影像作参照，评估便携式低场磁共振的图像判读表现和体积测量一致性。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从高场设备要求专用环境谈到床旁成像需求，区分已有移动原型的展示和实际受检者中的评估。"
+        ],
+        [
+          "实验",
+          "为两种判读结果分别给出分子和分母，再将未识别样本与常规成像并排展示，保留不同阅片者的分歧。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从高场设备要求专用环境谈到床旁成像需求，区分已有移动原型的展示和实际受检者中的评估。"
+        ],
+        [
+          "实验",
+          "为两种判读结果分别给出分子和分母，再将未识别样本与常规成像并排展示，保留不同阅片者的分歧。"
+        ]
+      ],
+      "examples": {
+        "experiments": {
+          "style": "回看失误",
+          "title": "给出识别比例后回看未识别样本",
+          "example": "以常规影像为参照，低场磁共振图像中 56 例出血有 45 例被正确识别。我们将未识别样本的不同低场序列与相应常规影像并列展示，标出各例中有多少位阅片者未能识别。",
+          "hint": "给出成功比例时写明分母，再展示典型失误及其参照结果，让读者看到误差具体出在哪里。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-25431-8",
+      "pmcid": "PMC8405721",
+      "title": "Lowering the thermal noise barrier in functional brain mapping with magnetic resonance imaging",
+      "author": "Luca Vizioli 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 210,
+      "id": "BE109",
+      "name": "功能磁共振热噪声抑制",
+      "short": "BE109",
+      "dir": "成像设备与信号处理",
+      "desc": "用局部主成分分析识别热噪声，检验降噪对功能信号检出和空间分辨能力的影响。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "借流程图串起噪声归一化、局部图像块提取、奇异值筛选和重叠区域平均，标出数据在哪一步还原尺度。"
+        ],
+        [
+          "实验",
+          "除了比较时间信噪比，还检验刺激响应能否重复出现、空间细节是否保留，回应降噪可能带来的模糊。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "借流程图串起噪声归一化、局部图像块提取、奇异值筛选和重叠区域平均，标出数据在哪一步还原尺度。"
+        ],
+        [
+          "实验",
+          "除了比较时间信噪比，还检验刺激响应能否重复出现、空间细节是否保留，回应降噪可能带来的模糊。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-024-46142-w",
+      "pmcid": "PMC10904813",
+      "title": "Empirical data drift detection experiments on real-world medical imaging data",
+      "author": "Ali Kore 等",
+      "venue": "Nature Communications",
+      "year": 2024,
+      "cites": 185,
+      "id": "BE110",
+      "name": "医学影像数据漂移监测",
+      "short": "BE110",
+      "dir": "医学影像分析",
+      "desc": "对比真实时间序列和人为改变样本构成的实验，检验多种方法识别输入分布变化的能力。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从模型上线后难以及时获得标签的现实问题切入，引出监测输入分布与跟踪模型性能的不同用途。"
+        ],
+        [
+          "实验",
+          "将自然发生的漂移与可控制幅度的模拟漂移分开，改变抽样数量，说明何时检测方法不够敏感。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从模型上线后难以及时获得标签的现实问题切入，引出监测输入分布与跟踪模型性能的不同用途。"
+        ],
+        [
+          "实验",
+          "将自然发生的漂移与可控制幅度的模拟漂移分开，改变抽样数量，说明何时检测方法不够敏感。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-23788-4",
+      "pmcid": "PMC8184828",
+      "title": "Lead halide perovskite for efficient optoacoustic conversion and application toward high-resolution ultrasound imaging",
+      "author": "Xinyuan Du 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 174,
+      "id": "BE112",
+      "name": "光纤光声换能器",
+      "short": "BE112",
+      "dir": "成像设备与信号处理",
+      "desc": "把钙钛矿薄膜集成到光纤端，结合热学分析、声压测量和成像演示评价光声转换效果。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "先给出碳纳米管复合换能器的带宽和声压，再说明为何材料选择需要同时考虑光吸收和热扩散。"
+        ],
+        [
+          "实验",
+          "从器件的声场模拟和频率响应，写到微型化后的成像细节，让材料特性与最终用途相互对应。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "先给出碳纳米管复合换能器的带宽和声压，再说明为何材料选择需要同时考虑光吸收和热扩散。"
+        ],
+        [
+          "实验",
+          "从器件的声场模拟和频率响应，写到微型化后的成像细节，让材料特性与最终用途相互对应。"
+        ]
+      ],
+      "examples": {
+        "related": {
+          "style": "指标并看",
+          "title": "从已有器件的双重指标引出材料选择",
+          "example": "碳纳米管复合换能器的带宽已达 39.8 MHz，峰峰声压约为 2.72 MPa。要让换能器同时获得更宽的带宽和更高的声压，还需考察吸光材料如何积聚和传递热量。",
+          "hint": "用同一项前人工作的多项指标交代进展，再从仍需兼顾的性能引出新的设计变量。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-25858-z",
+      "pmcid": "PMC8479083",
+      "title": "Dynamic memory to alleviate catastrophic forgetting in continual learning with medical imaging",
+      "author": "Matthias Perkonigg 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 165,
+      "id": "BE115",
+      "name": "持续学习的动态记忆",
+      "short": "BE115",
+      "dir": "医学影像分析",
+      "desc": "从连续到来的医学影像中保留有代表性的旧样本，在适应新设备的同时减轻模型遗忘。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "用扫描设备更新和成像协议变化解释旧模型为何失效，特别指出数据发生变化的时间通常并不已知。"
+        ],
+        [
+          "方法",
+          "先定义用于重放的动态样本库，再解释如何按影像风格聚类，在缺少真实来源标签时平衡不同样本。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "用扫描设备更新和成像协议变化解释旧模型为何失效，特别指出数据发生变化的时间通常并不已知。"
+        ],
+        [
+          "方法",
+          "先定义用于重放的动态样本库，再解释如何按影像风格聚类，在缺少真实来源标签时平衡不同样本。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1073/pnas.2019339118",
+      "pmcid": "PMC8271708",
+      "title": "Ultrasound-on-chip platform for medical imaging, analysis, and collective intelligence",
+      "author": "Jonathan M. Rothberg 等",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2021,
+      "cites": 144,
+      "id": "BE118",
+      "name": "单芯片超声平台",
+      "short": "BE118",
+      "dir": "成像设备与信号处理",
+      "desc": "在同一芯片上集成微型超声换能器和电子电路，展示便携探头在多种成像模式下的表现。",
+      "vshort": "PNAS",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "把探头小型化遇到的互连问题与既有芯片方案逐项对照，说明器件集成和完整系统验证之间的距离。"
+        ],
+        [
+          "方法",
+          "分别介绍换能单元与驱动处理电路，再用探头分解图说明它们如何接入整机，把芯片设计接到设备层。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "把探头小型化遇到的互连问题与既有芯片方案逐项对照，说明器件集成和完整系统验证之间的距离。"
+        ],
+        [
+          "方法",
+          "分别介绍换能单元与驱动处理电路，再用探头分解图说明它们如何接入整机，把芯片设计接到设备层。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1126/sciadv.adq0305",
+      "pmcid": "PMC11939055",
+      "title": "Demographic bias of expert-level vision-language foundation models in medical imaging",
+      "author": "Yuzhe Yang 等",
+      "venue": "Science Advances",
+      "year": 2025,
+      "cites": 139,
+      "id": "BE119",
+      "name": "胸片视觉语言模型偏差",
+      "short": "BE119",
+      "dir": "医学影像分析",
+      "desc": "在多个胸片数据集上按单一及交叉人口属性分组，比较视觉语言模型与人工判读的错误分布。",
+      "vshort": "Science Advances",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "摘要",
+          "从模型整体表现接近专家转向分组后的错误差异，再引出对模型内部表征的分析，交代为何继续追问。"
+        ],
+        [
+          "实验",
+          "先按单一属性比较错误率，再把性别和族群交叉分组，展示仅看单项平均值时容易遗漏的差距。"
+        ]
+      ],
+      "good": [
+        [
+          "摘要",
+          "从模型整体表现接近专家转向分组后的错误差异，再引出对模型内部表征的分析，交代为何继续追问。"
+        ],
+        [
+          "实验",
+          "先按单一属性比较错误率，再把性别和族群交叉分组，展示仅看单项平均值时容易遗漏的差距。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-020-17301-6",
+      "pmcid": "PMC7363829",
+      "title": "A high performance wearable strain sensor with advanced thermal management for motion monitoring",
+      "author": "Cenxiao Tan 等",
+      "venue": "Nature Communications",
+      "year": 2020,
+      "cites": 616,
+      "id": "BE201",
+      "name": "导热隔热双层应变传感器",
+      "short": "BE201",
+      "dir": "柔性与可穿戴传感",
+      "desc": "利用导热复合层和多孔隔热层管理传感器工作时产生的热量，并记录人体运动引起的电阻变化。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从传感器贴身使用切入，指出反复形变下电阻变化伴随发热，说明为什么只看灵敏度还不够。"
+        ],
+        [
+          "方法",
+          "按热量需要流向哪里说明材料分工，将促进向外散热的复合层与减少向皮肤传热的多孔层分开介绍。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从传感器贴身使用切入，指出反复形变下电阻变化伴随发热，说明为什么只看灵敏度还不够。"
+        ],
+        [
+          "方法",
+          "按热量需要流向哪里说明材料分工，将促进向外散热的复合层与减少向皮肤传热的多孔层分开介绍。"
+        ]
+      ],
+      "examples": {
+        "intro": {
+          "style": "scene",
+          "title": "从贴身使用情境引出散热要求",
+          "example": "应变传感器贴在皮肤上，随关节反复弯曲，通过电阻变化记录动作。长时间工作时，器件产生的热量既会影响测量表现，也会传向皮肤。如何在保持柔性的同时把热量引向外侧？",
+          "hint": "从一次具体的使用过程写起，指出实际运行带来的额外要求，让读者理解设计目标从何而来。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-22109-z",
+      "pmcid": "PMC7987967",
+      "title": "A wearable patch for continuous analysis of thermoregulatory sweat at rest",
+      "author": "Hnin Yin Yin Nyein 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 473,
+      "id": "BE203",
+      "name": "静息汗液采集贴片",
+      "short": "BE203",
+      "dir": "柔性与可穿戴传感",
+      "desc": "使用微流道减少蒸发，并利用亲水填料加快少量汗液进入感测区域的过程。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "比较运动和静息状态下可收集的汗量，解释依赖大量出汗的已有传感器为何很难直接用于日常静坐。"
+        ],
+        [
+          "方法",
+          "把低分泌速率下的采集困难分成蒸发损失和等待时间，分别说明微流道与亲水填料所起的作用。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "比较运动和静息状态下可收集的汗量，解释依赖大量出汗的已有传感器为何很难直接用于日常静坐。"
+        ],
+        [
+          "方法",
+          "把低分泌速率下的采集困难分成蒸发损失和等待时间，分别说明微流道与亲水填料所起的作用。"
+        ]
+      ],
+      "examples": {
+        "related": {
+          "style": "场景迁移",
+          "title": "从运动到静息写出采集条件的变化",
+          "example": "许多可穿戴传感器借助运动时的大量出汗完成采样。静坐时汗液仍在分泌，但速率大幅降低，少量汗液可能在进入感测区之前就已蒸发，原有采集方式因而受到限制。",
+          "hint": "比较已有方法和目标场景赖以工作的条件，指出哪一项变化会让原有办法难以沿用。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-27066-1",
+      "pmcid": "PMC8604991",
+      "title": "Soft fibers with magnetoelasticity for wearable electronics",
+      "author": "Xun Zhao 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 401,
+      "id": "BE204",
+      "name": "磁弹性软纤维腕带",
+      "short": "BE204",
+      "dir": "柔性与可穿戴传感",
+      "desc": "将磁弹性软纤维与导电纱线交织，把微小压力引起的磁场变化转换为电信号。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "摘要",
+          "从刚性合金中的已知效应写到柔性纤维，再给出腕带的压力检测下限和水下表现，连接现象与用途。"
+        ],
+        [
+          "实验",
+          "用出汗和水下条件回应织物器件受潮的问题，再以腕带记录的脉搏波说明功能能否保持。"
+        ]
+      ],
+      "good": [
+        [
+          "摘要",
+          "从刚性合金中的已知效应写到柔性纤维，再给出腕带的压力检测下限和水下表现，连接现象与用途。"
+        ],
+        [
+          "实验",
+          "用出汗和水下条件回应织物器件受潮的问题，再以腕带记录的脉搏波说明功能能否保持。"
+        ]
+      ],
+      "examples": {
+        "abstract": {
+          "style": "现象落地",
+          "title": "把材料中的新现象接到器件表现",
+          "example": "磁弹性效应常见于刚性合金，我们在一维软纤维中也观察到了这一效应。将纤维与导电纱线交织制成的器件可检测低至 0.05 kPa 的压力，制成腕带后在水下仍能记录脉搏波。",
+          "hint": "从原有现象发生的条件写起，点出这次观察有何不同，再用器件表现说明它能做什么。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-020-19756-z",
+      "pmcid": "PMC7684283",
+      "title": "High-performance compliant thermoelectric generators with magnetically self-assembled soft heat conductors for self-powered wearable electronics",
+      "author": "Byeongmoon Lee 等",
+      "venue": "Nature Communications",
+      "year": 2020,
+      "cites": 359,
+      "id": "BE206",
+      "name": "柔性热电发电器",
+      "short": "BE206",
+      "dir": "可穿戴供能与互联",
+      "desc": "用软电极和柔性导热通道改善热电器件与曲面热源的接触，测试变形状态下的输出表现。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "把导热和电连接两项任务分别对应到结构层，再用截面照片解释柔软材料如何形成贯通的传热路径。"
+        ],
+        [
+          "实验",
+          "按弯曲方向、温差和循环次数分别交代测试条件，区分电阻稳定与发电输出保持这两种证据。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "把导热和电连接两项任务分别对应到结构层，再用截面照片解释柔软材料如何形成贯通的传热路径。"
+        ],
+        [
+          "实验",
+          "按弯曲方向、温差和循环次数分别交代测试条件，区分电阻稳定与发电输出保持这两种证据。"
+        ]
+      ],
+      "examples": {
+        "experiments": {
+          "style": "分项验证",
+          "title": "让每项耐久性结果带上对应条件",
+          "example": "弯曲半径为 15 mm 时，器件电阻在 1000 次循环中保持稳定。另在 10 K 温差下分别沿两个方向弯曲，循环 1 万次后，开路电压和输出功率仍保持稳定。",
+          "hint": "不同指标若来自不同测试，分别写清控制条件和观测时长，避免读者把结果归到同一次实验。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-020-16268-8",
+      "pmcid": "PMC7229221",
+      "title": "Flexible and stretchable metal oxide nanofiber networks for multimodal and monolithically integrated wearable electronics",
+      "author": "Binghao Wang 等",
+      "venue": "Nature Communications",
+      "year": 2020,
+      "cites": 358,
+      "id": "BE207",
+      "name": "多模态纳米纤维贴片",
+      "short": "BE207",
+      "dir": "柔性与可穿戴传感",
+      "desc": "将不同金属氧化物纳米纤维网络集成到同一贴片，展示光照、温度和形变等刺激下的响应。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "先说明不同材料共用的纤维网络制备思路，再根据导电和半导体特性解释它们在器件中的分工。"
+        ],
+        [
+          "实验",
+          "从单个元件受弯后的性能保持写到多元件贴片，分别给出不同外界刺激与实时响应之间的对应关系。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "先说明不同材料共用的纤维网络制备思路，再根据导电和半导体特性解释它们在器件中的分工。"
+        ],
+        [
+          "实验",
+          "从单个元件受弯后的性能保持写到多元件贴片，分别给出不同外界刺激与实时响应之间的对应关系。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-019-12303-5",
+      "pmcid": "PMC6764954",
+      "title": "A bimodal soft electronic skin for tactile and touchless interaction in real time",
+      "author": "Jin Ge 等",
+      "venue": "Nature Communications",
+      "year": 2019,
+      "cites": 349,
+      "id": "BE208",
+      "name": "双模式电子皮肤",
+      "short": "BE208",
+      "dir": "柔性与可穿戴传感",
+      "desc": "利用磁性微机电结构，将按压和磁性物体靠近产生的信号映射到不同区间。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "把触摸与靠近放进一次连续交互中，解释单独感知接触或距离为何不足以辨认完整动作。"
+        ],
+        [
+          "方法",
+          "先并排画出按压与靠近时磁场如何变化，再在响应图上标出两个信号区间及其间隔，说明如何判别模式。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "把触摸与靠近放进一次连续交互中，解释单独感知接触或距离为何不足以辨认完整动作。"
+        ],
+        [
+          "方法",
+          "先并排画出按压与靠近时磁场如何变化，再在响应图上标出两个信号区间及其间隔，说明如何判别模式。"
+        ]
+      ],
+      "examples": {
+        "method": {
+          "style": "信号判别",
+          "title": "用信号区间解释两种模式如何区分",
+          "example": "按压使内置磁体靠近传感器，外部磁性物体靠近时则引入方向相反的磁场。两类刺激对应的输出落在不同区间，中间留有间隔，因而可根据信号所在区间区分接触与靠近。",
+          "hint": "从不同输入各自引起的变化写到可测信号，再说明依据什么特征区分容易混淆的状态。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-023-40763-3",
+      "pmcid": "PMC10435523",
+      "title": "Thin, soft, wearable system for continuous wireless monitoring of artery blood pressure",
+      "author": "Jian Li 等",
+      "venue": "Nature Communications",
+      "year": 2023,
+      "cites": 345,
+      "id": "BE209",
+      "name": "柔性无线脉搏波监测",
+      "short": "BE209",
+      "dir": "柔性与可穿戴传感",
+      "desc": "结合贴合式压电阵列、接触压力调节和信号处理，评估可穿戴设备连续估算血压的表现。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "将传感器如何贴合、接触压力如何调节、波形怎样送入模型依次说清，区分采集误差与估计误差的来源。"
+        ],
+        [
+          "结论",
+          "对照受控环境下的大型数据库，说明实际佩戴数据在人数和数值分布上的局限，以及后续应补充的样本。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "将传感器如何贴合、接触压力如何调节、波形怎样送入模型依次说清，区分采集误差与估计误差的来源。"
+        ],
+        [
+          "结论",
+          "对照受控环境下的大型数据库，说明实际佩戴数据在人数和数值分布上的局限，以及后续应补充的样本。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-021-21701-7",
+      "pmcid": "PMC7943583",
+      "title": "A self-sustainable wearable multi-modular E-textile bioenergy microgrid system",
+      "author": "Lu Yin 等",
+      "venue": "Nature Communications",
+      "year": 2021,
+      "cites": 325,
+      "id": "BE210",
+      "name": "织物微电网",
+      "short": "BE210",
+      "dir": "可穿戴供能与互联",
+      "desc": "组合运动与汗液供能模块，利用超级电容调节输出，在织物上为手表和传感显示系统供电。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从单个采能器件的进展转到多个模块如何配合，重点说明能量出现的时间与负载需求为何未必一致。"
+        ],
+        [
+          "结论",
+          "按活动先后交代两种能量何时可用，再用手表与传感显示系统归纳采能、储能和用电之间的匹配要求。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从单个采能器件的进展转到多个模块如何配合，重点说明能量出现的时间与负载需求为何未必一致。"
+        ],
+        [
+          "结论",
+          "按活动先后交代两种能量何时可用，再用手表与传感显示系统归纳采能、储能和用电之间的匹配要求。"
+        ]
+      ],
+      "examples": {
+        "conclusion": {
+          "style": "系统归纳",
+          "title": "从供电演示提炼多模块配合的条件",
+          "example": "运动开始时可先收集机械能，出汗后另一条供能路径逐渐加入。结合超级电容调节输出，织物系统可为手表和传感显示装置供电。这些演示说明，模块选择还要考虑供能时序与负载需求。",
+          "hint": "回到各模块实际如何配合，选取整机验证支持的结果，提炼可供类似设计参考的条件。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-022-29859-4",
+      "pmcid": "PMC9023486",
+      "title": "Digitally-embroidered liquid metal electronic textiles for wearable wireless systems",
+      "author": "Rongzhou Lin 等",
+      "venue": "Nature Communications",
+      "year": 2022,
+      "cites": 324,
+      "id": "BE211",
+      "name": "液态金属刺绣电子织物",
+      "short": "BE211",
+      "dir": "可穿戴供能与互联",
+      "desc": "用数字刺绣把液态金属纤维制成近场线圈，展示无线供电、通信和衣物温度感测。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从日常衣物经历弯折、受热和洗涤讲起，把电子性能和穿用耐久性写成需要同时满足的设计条件。"
+        ],
+        [
+          "实验",
+          "并列铜线、导电线和液态金属纤维线圈的近照与性能曲线，再用弯折和洗涤次数标出失效发生的位置。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从日常衣物经历弯折、受热和洗涤讲起，把电子性能和穿用耐久性写成需要同时满足的设计条件。"
+        ],
+        [
+          "实验",
+          "并列铜线、导电线和液态金属纤维线圈的近照与性能曲线，再用弯折和洗涤次数标出失效发生的位置。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1126/sciadv.abn1736",
+      "pmcid": "PMC8942375",
+      "title": "Wearable plasmonic paper–based microfluidics for continuous sweat analysis",
+      "author": "Umesha Mogera 等",
+      "venue": "Science Advances",
+      "year": 2022,
+      "cites": 317,
+      "id": "BE213",
+      "name": "纸基汗液光谱贴片",
+      "short": "BE213",
+      "dir": "柔性与可穿戴传感",
+      "desc": "结合纸基微流道和拉曼光谱，连续观察汗液流动与代谢物信号，支持现场和采样后两种读取方式。",
+      "vshort": "Science Advances",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "从常见识别元件随时间失活的限制出发，介绍利用光谱指纹区分分析物的思路，交代读出方式的变化。"
+        ],
+        [
+          "方法",
+          "分开说明原位连续扫描和留样后批量读取，结合多个感测位置的示意图，解释两种方式各自如何保留信息。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "从常见识别元件随时间失活的限制出发，介绍利用光谱指纹区分分析物的思路，交代读出方式的变化。"
+        ],
+        [
+          "方法",
+          "分开说明原位连续扫描和留样后批量读取，结合多个感测位置的示意图，解释两种方式各自如何保留信息。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41586-023-06377-x",
+      "pmcid": "PMC10468393",
+      "title": "A high-performance speech neuroprosthesis",
+      "author": "Francis R. Willett 等",
+      "venue": "Nature",
+      "year": 2023,
+      "cites": 891,
+      "id": "BE301",
+      "name": "大词表神经语音解码",
+      "short": "BE301",
+      "dir": "脑机接口与辅助设备",
+      "desc": "用神经信号解码尝试发声时的语音信息，分别评估小词表与大词表下的文字输出。",
+      "vshort": "Nature",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "摘要",
+          "将词错误率放回各自的词表规模下，另报参与者每分钟尝试说出的词数，兼顾准确度与沟通速度。"
+        ],
+        [
+          "实验",
+          "逐项考察词表大小、电极数量和训练语句数与解码表现的关系，明确哪些结果来自离线重分析。"
+        ]
+      ],
+      "good": [
+        [
+          "摘要",
+          "将词错误率放回各自的词表规模下，另报参与者每分钟尝试说出的词数，兼顾准确度与沟通速度。"
+        ],
+        [
+          "实验",
+          "逐项考察词表大小、电极数量和训练语句数与解码表现的关系，明确哪些结果来自离线重分析。"
+        ]
+      ],
+      "examples": {
+        "abstract": {
+          "style": "条件配对",
+          "title": "把词错误率和任务难度写在一起",
+          "example": "一名参与者尝试发声时，系统将神经信号转换为文字。词表包含 50 个词时，词错误率为 9.1%。词表扩大到 12.5 万个词时，词错误率为 23.8%。",
+          "hint": "把评价条件放在各自的结果旁，尤其在任务难度变化时，让读者了解数字的比较前提。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-020-18105-4",
+      "pmcid": "PMC7447752",
+      "title": "Neural signal analysis with memristor arrays towards high-efficiency brain–machine interfaces",
+      "author": "Zhengwu Liu 等",
+      "venue": "Nature Communications",
+      "year": 2020,
+      "cites": 218,
+      "id": "BE302",
+      "name": "忆阻器神经信号分析",
+      "short": "BE302",
+      "dir": "脑机接口与辅助设备",
+      "desc": "利用忆阻器阵列并行处理模拟信号，在过滤与识别任务上评估准确度和能效。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "把记录通道快速增长和处理能力增长滞后并置，说明为什么研究重点从采集端转向计算架构。"
+        ],
+        [
+          "结论",
+          "区分已验证的滤波与识别功能，以及仍需推进的一体化系统集成，避免把概念图当成整机实测。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "把记录通道快速增长和处理能力增长滞后并置，说明为什么研究重点从采集端转向计算架构。"
+        ],
+        [
+          "结论",
+          "区分已验证的滤波与识别功能，以及仍需推进的一体化系统集成，避免把概念图当成整机实测。"
+        ]
+      ],
+      "examples": {
+        "intro": {
+          "style": "contrast",
+          "title": "从采集与计算的速度差引出设计问题",
+          "example": "脑机接口能够同时记录的通道数快速增长，后端处理能力却未能同步提高。随着待处理信号增多，传统数字计算架构的能耗愈发突出，这促使我们考察直接并行处理模拟信号的方案。",
+          "hint": "对照系统中发展速度不同的两个环节，说明压力如何从一端转移到另一端，再引出设计方向。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1126/sciadv.aay2789",
+      "pmcid": "PMC7083623",
+      "title": "Massively parallel microwire arrays integrated with CMOS chips for neural recording",
+      "author": "Abdulmalik Obaid 等",
+      "venue": "Science Advances",
+      "year": 2020,
+      "cites": 206,
+      "id": "BE303",
+      "name": "微线阵列并行信号读出",
+      "short": "BE303",
+      "dir": "脑机接口与辅助设备",
+      "desc": "将微线束与现有芯片的读出阵列耦合，比较不同通道配置的信号质量和噪声。",
+      "vshort": "Science Advances",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "从覆盖范围、采样速度和空间分布三个角度比较光学与电学记录方法，指出扩大并行记录规模的难点。"
+        ],
+        [
+          "方法",
+          "用结构图把微线束与芯片的连接关系讲清，再分别描述连接效果和噪声的评价方式。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "从覆盖范围、采样速度和空间分布三个角度比较光学与电学记录方法，指出扩大并行记录规模的难点。"
+        ],
+        [
+          "方法",
+          "用结构图把微线束与芯片的连接关系讲清，再分别描述连接效果和噪声的评价方式。"
+        ]
+      ],
+      "examples": {
+        "related": {
+          "style": "分维比较",
+          "title": "用时空分辨需求串起不同记录方法",
+          "example": "光学方法能够同时观察同一层内较大的区域，但采样速度会限制快速变化的捕捉。平面电极的加工技术已取得进展，要同时覆盖分布在不同深度的大量位置仍有困难。",
+          "hint": "按研究所需的能力比较不同技术，分别交代各自解决了什么问题，以及共同留下的难点。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-022-33611-3",
+      "pmcid": "PMC9643551",
+      "title": "Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis",
+      "author": "Sean L. Metzger 等",
+      "venue": "Nature Communications",
+      "year": 2022,
+      "cites": 195,
+      "id": "BE304",
+      "name": "无声拼写脑机接口",
+      "short": "BE304",
+      "dir": "脑机接口与辅助设备",
+      "desc": "将默念字母代码词时的信号转换为字母序列，结合语言模型实时生成候选句子。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "按启动、逐字拼写和结束三个阶段组织流程，在每一阶段对齐参与者动作、系统信号与屏幕反馈。"
+        ],
+        [
+          "实验",
+          "对实际在线拼写和扩大词表后的离线模拟分别报告结果，交代系统已在什么条件下实时运行。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "按启动、逐字拼写和结束三个阶段组织流程，在每一阶段对齐参与者动作、系统信号与屏幕反馈。"
+        ],
+        [
+          "实验",
+          "对实际在线拼写和扩大词表后的离线模拟分别报告结果，交代系统已在什么条件下实时运行。"
+        ]
+      ],
+      "examples": {
+        "method": {
+          "style": "交互时序",
+          "title": "沿着一次拼写过程写清人与系统的配合",
+          "example": "系统检测到默念意图后启动拼写。参与者依次默念代表各字母的代码词，系统更新字母概率并显示候选句子。收到结束指令后，语言模型对候选句子重新排序，输出最终文本。",
+          "hint": "按一次实际使用的先后顺序，交代每次输入触发了什么处理，使用者接着能看到什么反馈。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-023-39814-6",
+      "pmcid": "PMC10349124",
+      "title": "Conformal in-ear bioelectronics for visual and auditory brain-computer interfaces",
+      "author": "Zhouheng Wang 等",
+      "venue": "Nature Communications",
+      "year": 2023,
+      "cites": 164,
+      "id": "BE306",
+      "name": "螺旋耳内脑机接口",
+      "short": "BE306",
+      "dir": "脑机接口与辅助设备",
+      "desc": "利用能贴合耳道的中空螺旋结构记录信号，分别进行视觉拼写和听觉注意解码实验。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "把螺旋展开与贴合耳道、中空结构与声音通行分别对应起来，解释器件形状怎样服务不同任务。"
+        ],
+        [
+          "实验",
+          "区分离线目标分类和在线拼写的任务规模，再用听觉实验检验同一器件能否在另一类输入下工作。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "把螺旋展开与贴合耳道、中空结构与声音通行分别对应起来，解释器件形状怎样服务不同任务。"
+        ],
+        [
+          "实验",
+          "区分离线目标分类和在线拼写的任务规模，再用听觉实验检验同一器件能否在另一类输入下工作。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-025-61064-x",
+      "pmcid": "PMC12209421",
+      "title": "EEG-based brain-computer interface enables real-time robotic hand control at individual finger level",
+      "author": "Yidan Ding 等",
+      "venue": "Nature Communications",
+      "year": 2025,
+      "cites": 153,
+      "id": "BE307",
+      "name": "脑电单指控制机械手",
+      "short": "BE307",
+      "dir": "脑机接口与辅助设备",
+      "desc": "根据手指运动或运动想象时的脑电信号控制机械手，比较输出平滑前后的指令稳定性。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "方法",
+          "单独定义试次内类别切换次数和全程预测正确的试次占比，将控制过程是否稳定变成可计算的指标。"
+        ],
+        [
+          "实验",
+          "并列展示平滑前后的分类准确率、标签跳变次数和连续预测示例，解释控制稳定性为何值得单独衡量。"
+        ]
+      ],
+      "good": [
+        [
+          "方法",
+          "单独定义试次内类别切换次数和全程预测正确的试次占比，将控制过程是否稳定变成可计算的指标。"
+        ],
+        [
+          "实验",
+          "并列展示平滑前后的分类准确率、标签跳变次数和连续预测示例，解释控制稳定性为何值得单独衡量。"
+        ]
+      ],
+      "examples": {
+        "experiments": {
+          "style": "拆解指标",
+          "title": "把分类正确与控制平稳分开检验",
+          "example": "连续控制中，即使最终类别正确，短时预测跳变也会打断动作。我们比较了平滑前后每次试验中的类别切换次数。加入平滑后，指令切换明显减少，连续输出更稳定。",
+          "hint": "若总体指标难以反映实际使用过程，补充描述过程的指标，并借具体对照解释它捕捉到了什么。"
+        }
+      },
+      "figs": 1,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1126/sciadv.adr9300",
+      "pmcid": "PMC11881920",
+      "title": "A natural biomimetic prosthetic hand with neuromorphic tactile sensing for precise and compliant grasping",
+      "author": "Sriramana Sankar 等",
+      "venue": "Science Advances",
+      "year": 2025,
+      "cites": 140,
+      "id": "BE308",
+      "name": "柔刚结合的触觉假手",
+      "short": "BE308",
+      "dir": "脑机接口与辅助设备",
+      "desc": "结合柔性关节、刚性骨架和多层触觉感知，检验抓取顺应性与表面材质辨别能力。",
+      "vshort": "Science Advances",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "引言",
+          "从人手同时需要支撑力和顺应性讲起，再引出抓取过程中还要获得触觉信息，顺势提出多层结构。"
+        ],
+        [
+          "实验",
+          "将表面纹理分类与日常物品抓取拆开验证，分别说明感知层能分辨什么、整手能否适应不同物体。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从人手同时需要支撑力和顺应性讲起，再引出抓取过程中还要获得触觉信息，顺势提出多层结构。"
+        ],
+        [
+          "实验",
+          "将表面纹理分类与日常物品抓取拆开验证，分别说明感知层能分辨什么、整手能否适应不同物体。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41591-024-03341-8",
+      "pmcid": "PMC11750708",
+      "title": "A high-performance brain–computer interface for finger decoding and quadcopter game control in an individual with paralysis",
+      "author": "Matthew S. Willsey 等",
+      "venue": "Nature Medicine",
+      "year": 2025,
+      "cites": 125,
+      "id": "BE310",
+      "name": "手指解码与虚拟飞行",
+      "short": "BE310",
+      "dir": "脑机接口与辅助设备",
+      "desc": "把三组手指的连续控制映射到虚拟飞行游戏，以目标追踪和游戏体验评估交互系统。",
+      "vshort": "Nature Medicine",
+      "vtype": "领域期刊",
+      "learn": [
+        [
+          "引言",
+          "从休闲和社交需求切入，解释为何要在标准光标任务之外观察参与者能否完成更丰富的游戏操作。"
+        ],
+        [
+          "结论",
+          "把目标选取效率和参与者在游戏中的主动尝试放在一起，分清控制能力的量化证据与个人体验。"
+        ]
+      ],
+      "good": [
+        [
+          "引言",
+          "从休闲和社交需求切入，解释为何要在标准光标任务之外观察参与者能否完成更丰富的游戏操作。"
+        ],
+        [
+          "结论",
+          "把目标选取效率和参与者在游戏中的主动尝试放在一起，分清控制能力的量化证据与个人体验。"
+        ]
+      ],
+      "examples": {
+        "conclusion": {
+          "style": "并列证据",
+          "title": "用操作表现和使用体验回应设计初衷",
+          "example": "这名参与者在目标任务中实现了四个自由度的连续控制，并能将同一套手指动作迁移到虚拟飞行游戏中。他还主动要求增加练习时间，为理解这种交互方式的休闲价值提供了个案线索。",
+          "hint": "用测试结果说明系统能完成什么，再交代实际使用者的体验，保留个案观察所能支持的范围。"
+        }
+      },
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    },
+    {
+      "doi": "10.1038/s41467-023-42555-1",
+      "pmcid": "PMC10628285",
+      "title": "High-resolution neural recordings improve the accuracy of speech decoding",
+      "author": "Suseendrakumar Duraivel 等",
+      "venue": "Nature Communications",
+      "year": 2023,
+      "cites": 104,
+      "id": "BE313",
+      "name": "高密度语音信号解码",
+      "short": "BE313",
+      "dir": "脑机接口与辅助设备",
+      "desc": "比较不同空间采样密度下的神经信号质量和音素解码表现，分析分辨率对识别的贡献。",
+      "vshort": "Nature Communications",
+      "vtype": "综合类期刊",
+      "learn": [
+        [
+          "相关工作",
+          "把已有电极阵列的间距和记录尺度写出来，说明为何粗粒度采样可能遗漏对区分音素有用的局部差异。"
+        ],
+        [
+          "实验",
+          "先核对空间分辨率和信噪比，再比较解码结果，将信号获取质量和后续算法表现分成两层证据。"
+        ]
+      ],
+      "good": [
+        [
+          "相关工作",
+          "把已有电极阵列的间距和记录尺度写出来，说明为何粗粒度采样可能遗漏对区分音素有用的局部差异。"
+        ],
+        [
+          "实验",
+          "先核对空间分辨率和信噪比，再比较解码结果，将信号获取质量和后续算法表现分成两层证据。"
+        ]
+      ],
+      "examples": {},
+      "figs": 0,
+      "review": null,
+      "review_items": 0,
+      "arxiv": ""
+    }
+  ],
+  "rules": {
+    "abstract.figures": {
+      "yes": [
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE201",
+        "BE204",
+        "BE207",
+        "BE209",
+        "BE210",
+        "BE301",
+        "BE302",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "abstract.percent": {
+      "yes": [
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE201",
+        "BE301",
+        "BE302",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "abstract.we": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "intro.paragraphs": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "intro.cite": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "intro.here": {
+      "yes": [
+        "BE103",
+        "BE104",
+        "BE110",
+        "BE115",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307"
+      ],
+      "n": 30
+    },
+    "related.many": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "related.cluster": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "related.contrast": {
+      "yes": [
+        "BE101",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE115",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310"
+      ],
+      "n": 30
+    },
+    "method.named": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "method.sub": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "method.data": {
+      "yes": [
+        "BE101",
+        "BE118"
+      ],
+      "n": 30
+    },
+    "experiments.charts": {
+      "yes": [
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "experiments.multi": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "experiments.table": {
+      "yes": [
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE207",
+        "BE301",
+        "BE308",
+        "BE310"
+      ],
+      "n": 30
+    },
+    "conclusion.discuss": {
+      "yes": [
+        "BE101",
+        "BE102",
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE109",
+        "BE110",
+        "BE112",
+        "BE115",
+        "BE118",
+        "BE119",
+        "BE201",
+        "BE203",
+        "BE204",
+        "BE206",
+        "BE207",
+        "BE208",
+        "BE209",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE301",
+        "BE302",
+        "BE303",
+        "BE304",
+        "BE306",
+        "BE307",
+        "BE308",
+        "BE310",
+        "BE313"
+      ],
+      "n": 30
+    },
+    "conclusion.named": {
+      "yes": [
+        "BE303"
+      ],
+      "n": 30
+    },
+    "conclusion.future": {
+      "yes": [
+        "BE103",
+        "BE104",
+        "BE106",
+        "BE115",
+        "BE204",
+        "BE206",
+        "BE210",
+        "BE211",
+        "BE213",
+        "BE302",
+        "BE304",
+        "BE306"
+      ],
+      "n": 30
+    }
+  }
+}

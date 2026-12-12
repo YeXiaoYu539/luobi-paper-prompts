@@ -23,39 +23,279 @@
       "id": "eng",
       "name": "工科通用",
       "dir": "",
-      "gallery": ["B02_F2","MS02_F1","B03_F5","A11_F1","EN02_F5","B02_F3","MS01_F5","B13_F2","B03_F4","EN01_F1","B12_F2","B05_F8"],
+      "gallery": [
+        "B02_F2",
+        "MS02_F1",
+        "B03_F5",
+        "A11_F1",
+        "EN02_F5",
+        "B02_F3",
+        "MS01_F5",
+        "B13_F2",
+        "B03_F4",
+        "EN01_F1",
+        "B12_F2",
+        "B05_F8"
+      ],
       "strips": {
-        "intro": ["B02_F2","MS02_F1","A11_F1"],
-        "method": ["EN02_F5","A11_F1","B02_F2"],
-        "experiments": ["B03_F5","MS01_F5","B02_F3"]
+        "intro": [
+          "B02_F2",
+          "MS02_F1",
+          "A11_F1"
+        ],
+        "method": [
+          "EN02_F5",
+          "A11_F1",
+          "B02_F2"
+        ],
+        "experiments": [
+          "B03_F5",
+          "MS01_F5",
+          "B02_F3"
+        ]
       }
     },
     {
       "id": "rcv",
       "name": "机器人与计算机视觉",
       "dir": "rcv/",
-      "gallery": ["B02_F2","B02_FED2","A12_F3","B03_F5","A11_F1","B12_F3","B13_F1","A12_F6","B03_F1","A11_FED2","B12_F7","B02_F3","B03_F4","B05_F8","B12_F2","B13_F2"],
+      "gallery": [
+        "B02_F2",
+        "B02_FED2",
+        "A12_F3",
+        "B03_F5",
+        "A11_F1",
+        "B12_F3",
+        "B13_F1",
+        "A12_F6",
+        "B03_F1",
+        "A11_FED2",
+        "B12_F7",
+        "B02_F3",
+        "B03_F4",
+        "B05_F8",
+        "B12_F2",
+        "B13_F2"
+      ],
       "strips": {
-        "intro": ["B02_F2","A11_F1","B13_F1"],
-        "method": ["A11_FED2","A12_F3","B03_F1"],
-        "experiments": ["B02_FED2","B03_F5","B02_F3"]
+        "intro": [
+          "B02_F2",
+          "A11_F1",
+          "B13_F1"
+        ],
+        "method": [
+          "A11_FED2",
+          "A12_F3",
+          "B03_F1"
+        ],
+        "experiments": [
+          "B02_FED2",
+          "B03_F5",
+          "B02_F3"
+        ]
       }
     },
     {
       "id": "energy",
       "name": "材料与能源",
       "dir": "energy/",
-      "gallery": ["BT06_F1","MT03_F2","EC05_F1","MT07_F1","EC08_F1","MT06_F5","EC02_F5","MT08_F1","BT03_F3","EN02_F5","EC04_F3","MS02_F1","BT08_F1","EN02_F6","EC01_F4","MS01_F1","MS02_F2","MT04_F4","BT04_F1","BT05_F5","EN01_F1","MS01_F2","MS01_F5","EN02_F7"],
+      "gallery": [
+        "BT06_F1",
+        "MT03_F2",
+        "EC05_F1",
+        "MT07_F1",
+        "EC08_F1",
+        "MT06_F5",
+        "EC02_F5",
+        "MT08_F1",
+        "BT03_F3",
+        "EN02_F5",
+        "EC04_F3",
+        "MS02_F1",
+        "BT08_F1",
+        "EN02_F6",
+        "EC01_F4",
+        "MS01_F1",
+        "MS02_F2",
+        "MT04_F4",
+        "BT04_F1",
+        "BT05_F5",
+        "EN01_F1",
+        "MS01_F2",
+        "MS01_F5",
+        "EN02_F7"
+      ],
       "strips": {
-        "intro": ["BT06_F1","EC08_F1","MT07_F1"],
-        "method": ["EC02_F5","BT08_F1","EN02_F5"],
-        "experiments": ["MT03_F2","EC04_F3","BT03_F3"]
+        "intro": [
+          "BT06_F1",
+          "EC08_F1",
+          "MT07_F1"
+        ],
+        "method": [
+          "EC02_F5",
+          "BT08_F1",
+          "EN02_F5"
+        ],
+        "experiments": [
+          "MT03_F2",
+          "EC04_F3",
+          "BT03_F3"
+        ]
+      }
+    },
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "dir": "ai/",
+      "gallery": [
+        "AI205_F1",
+        "AI305_F3",
+        "AI112_F3",
+        "AI304_F2",
+        "AI203_F1",
+        "AI317_F1"
+      ],
+      "strips": {
+        "intro": [
+          "AI205_F1",
+          "AI305_F3",
+          "AI112_F3"
+        ],
+        "method": [
+          "AI304_F2",
+          "AI205_F1",
+          "AI317_F1"
+        ],
+        "experiments": [
+          "AI203_F1",
+          "AI112_F3",
+          "AI305_F3"
+        ]
+      }
+    },
+    {
+      "id": "ece",
+      "name": "电子与通信",
+      "dir": "ece/",
+      "gallery": [
+        "EL203_F1",
+        "EL103_F6",
+        "EL204_F2",
+        "EL309_F1",
+        "EL319_F4",
+        "EL310_F3"
+      ],
+      "strips": {
+        "intro": [
+          "EL203_F1",
+          "EL103_F6",
+          "EL204_F2"
+        ],
+        "method": [
+          "EL309_F1",
+          "EL203_F1",
+          "EL310_F3"
+        ],
+        "experiments": [
+          "EL319_F4",
+          "EL204_F2",
+          "EL103_F6"
+        ]
+      }
+    },
+    {
+      "id": "mech",
+      "name": "机械与制造",
+      "dir": "mech/",
+      "gallery": [
+        "MC105_F1",
+        "MC103_F4",
+        "MC213_F1",
+        "MC209_F1",
+        "MC308_F4",
+        "MC317_F1"
+      ],
+      "strips": {
+        "intro": [
+          "MC105_F1",
+          "MC103_F4",
+          "MC213_F1"
+        ],
+        "method": [
+          "MC209_F1",
+          "MC105_F1",
+          "MC317_F1"
+        ],
+        "experiments": [
+          "MC308_F4",
+          "MC213_F1",
+          "MC103_F4"
+        ]
+      }
+    },
+    {
+      "id": "climate",
+      "name": "环境与气候",
+      "dir": "climate/",
+      "gallery": [
+        "CL310_F1",
+        "CL108_F2",
+        "CL111_F3",
+        "CL214_F1",
+        "CL116_F4",
+        "CL208_F4"
+      ],
+      "strips": {
+        "intro": [
+          "CL310_F1",
+          "CL108_F2",
+          "CL111_F3"
+        ],
+        "method": [
+          "CL214_F1",
+          "CL310_F1",
+          "CL208_F4"
+        ],
+        "experiments": [
+          "CL116_F4",
+          "CL111_F3",
+          "CL108_F2"
+        ]
+      }
+    },
+    {
+      "id": "bme",
+      "name": "生物医学工程",
+      "dir": "bme/",
+      "gallery": [
+        "BE102_F1",
+        "BE301_F4",
+        "BE206_F4",
+        "BE302_F1",
+        "BE307_F2",
+        "BE208_F1"
+      ],
+      "strips": {
+        "intro": [
+          "BE102_F1",
+          "BE301_F4",
+          "BE206_F4"
+        ],
+        "method": [
+          "BE302_F1",
+          "BE102_F1",
+          "BE208_F1"
+        ],
+        "experiments": [
+          "BE307_F2",
+          "BE206_F4",
+          "BE301_F4"
+        ]
       }
     }
   ],
   "soon": [
     "医学",
-    "电子信息",
     "自动化",
     "数学"
   ]

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>引言 · 电子与通信 · 落笔 论文提示词手册</title>
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="电子与通信论文的引言写法、来源与中文范例。从具体应用的约束切入，说明哪些器件特性或链路条件限制了现有方案。">
+<meta property="og:title" content="引言 · 电子与通信 · 落笔 论文提示词手册">
+<meta property="og:description" content="电子与通信论文的引言写法、来源与中文范例。从具体应用的约束切入，说明哪些器件特性或链路条件限制了现有方案。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css?v=76da03ee39">
+<link rel="stylesheet" href="../assets/section.css?v=f4d6359ea1">
+</head>
+<body class="wide write-page" data-ref="粘贴你想借鉴的论文引言片段">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">电子与通信<small>30 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../intro.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/intro.html"><b>机器人与计算机视觉</b><small>41 篇论文</small></a>
+      <a href="../energy/intro.html"><b>材料与能源</b><small>30 篇论文</small></a>
+      <a href="../ai/intro.html"><b>人工智能</b><small>30 篇论文</small></a>
+      <a href="../ece/intro.html" class="on" aria-current="true"><b>电子与通信</b><small>30 篇论文</small></a>
+      <a href="../mech/intro.html"><b>机械与制造</b><small>30 篇论文</small></a>
+      <a href="../climate/intro.html"><b>环境与气候</b><small>30 篇论文</small></a>
+      <a href="../bme/intro.html"><b>生物医学工程</b><small>30 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="intro.html" class="on" aria-current="page">写作</a>
+    <a href="figures.html" class="fig">图表</a>
+    <a href="papers.html">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
+      <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
+      <li class="s6 on" aria-current="page"><a href="intro.html"><span>02</span>引言</a></li>
+      <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
+      <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
+      <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
+      <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">引言</h1>
+    <p>从哪里写起，读者才会关心你的研究问题？</p>
+  </div>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="方法瓶颈" aria-pressed="false">方法瓶颈</button><button data-style="技术机会" aria-pressed="false">技术机会</button><button data-style="科学问题" aria-pressed="false">科学问题</button>
+    </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>类脑电子</option><option>光子计算</option><option>超表面与成像</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span><button class="compare-open" aria-haspopup="dialog">同一课题，三种开头 ↗</button>
+    <dialog id="compare" aria-labelledby="compare-title">
+      <button class="dismiss" aria-label="关闭对照">×</button>
+      <h2 class="s6" id="compare-title">柔性应变传感器的循环稳定性</h2>
+      <p>以下是同一假设课题的三段开头，均由落笔编写。</p>
+      <div class="compare-grid"><article><h3>方法瓶颈</h3><p>单次拉伸曲线可以给出应变灵敏度，但手指松开以后，器件的零点可能随循环次数逐渐移动。这段变化在一次加载中很难看到。</p><button class="adopt" data-example="EL110">借鉴这种写法</button></article><article><h3>技术机会</h3><p>连续采集的电阻序列保留了每次弯折和复位的过程。把各周期按卸载时刻对齐，可以同时观察短时恢复和长期漂移。</p><button class="adopt" data-example="EL203">借鉴这种写法</button></article><article><h3>科学问题</h3><p>在相同应变幅度下，循环速度会改变柔性传感器卸载后的零点吗？回答这个问题需要在每次卸载后的同一时刻读取电阻。</p><button class="adopt" data-example="EL305">借鉴这种写法</button></article></div>
+    </dialog></div>
+  <div class="samples"><article class="sample" id="sample-EL110" data-key="EL110" data-style="方法瓶颈" data-dir="类脑电子" data-kind="综合类期刊" data-hint="可以顺着信息或材料的流向，说明上一环节提供什么、下一环节需要什么，两者之间还缺什么。">
+  <div class="sample-tag"><b>方法瓶颈</b><span>类脑电子</span></div>
+  <h3 class="s6">从前后两个模块接不上写起</h3>
+  <p class="sample-text">触觉传感器输出随受力连续变化的模拟信号，脉冲神经网络则依靠一连串离散脉冲传递信息。即使已有硬件能够模拟神经元放电，触觉信号进入网络之前仍需要一个把刺激强度转为脉冲的接口。</p>
+  <a class="sample-source" href="papers.html#EL110" title="An artificial spiking afferent nerve based on Mott memristors for neurorobotics"><b>人工脉冲传入神经</b> <span>Nature Communications · 2020</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看人工脉冲传入神经的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">从前后两个模块接不上写起</h2>
+    <h3>落笔示例</h3><p class="passage">触觉传感器输出随受力连续变化的模拟信号，脉冲神经网络则依靠一连串离散脉冲传递信息。即使已有硬件能够模拟神经元放电，触觉信号进入网络之前仍需要一个把刺激强度转为脉冲的接口。</p>
+    <h3>原论文怎么写</h3><p>沿信息从传感器到脉冲神经网络的路径，指出前端输出和后端输入的信号形式不同，由此引出转换接口。</p>
+    <h3>用到自己的论文里</h3><p>可以顺着信息或材料的流向，说明上一环节提供什么、下一环节需要什么，两者之间还缺什么。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-019-13827-6" target="_blank" rel="noopener">An artificial spiking afferent nerve based on Mott memristors for neurorobotics ↗</a>
+    <span>Xumeng Zhang 等 · Nature Communications · 2020</span><a href="papers.html#EL110">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-EL203" data-key="EL203" data-style="技术机会" data-dir="光子计算" data-kind="综合类期刊" data-hint="可以先说明新平台带来了什么能力，再从现有做法尚未利用的部分提出一个可以验证的问题。">
+  <div class="sample-tag"><b>技术机会</b><span>光子计算</span></div>
+  <h3 class="s6">从新硬件尚未用足的能力切入</h3>
+  <p class="sample-text">光的幅度和相位可以共同携带信息，光波干涉又为复数运算提供了直接的物理途径。许多光神经网络却仍沿用实数模型。如果让网络在输入编码和权重运算中都保留相位信息，它能学习怎样的分类边界？</p>
+  <a class="sample-source" href="papers.html#EL203" title="An optical neural chip for implementing complex-valued neural network"><b>复数光神经芯片</b> <span>Nature Communications · 2021</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看复数光神经芯片的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">从新硬件尚未用足的能力切入</h2>
+    <h3>落笔示例</h3><p class="passage">光的幅度和相位可以共同携带信息，光波干涉又为复数运算提供了直接的物理途径。许多光神经网络却仍沿用实数模型。如果让网络在输入编码和权重运算中都保留相位信息，它能学习怎样的分类边界？</p>
+    <h3>原论文怎么写</h3><p>从光信号天然具有幅度和相位说起，指出沿用实数网络会闲置这一特性，由此引出复数运算。</p>
+    <h3>用到自己的论文里</h3><p>可以先说明新平台带来了什么能力，再从现有做法尚未利用的部分提出一个可以验证的问题。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-020-20719-7" target="_blank" rel="noopener">An optical neural chip for implementing complex-valued neural network ↗</a>
+    <span>H. Zhang 等 · Nature Communications · 2021</span><a href="papers.html#EL203">论文库 · 写法导读 →</a></div>
+  </template>
+</article>
+<article class="sample" id="sample-EL305" data-key="EL305" data-style="科学问题" data-dir="超表面与成像" data-kind="综合类期刊" data-hint="当不同方案各自擅长满足一项要求时，可以先问这些要求能否在同一条件下同时成立。">
+  <div class="sample-tag"><b>科学问题</b><span>超表面与成像</span></div>
+  <h3 class="s6">把几项都要满足的要求写成研究问题</h3>
+  <p class="sample-text">结构色像素缩小到接近光的波长时，还能保持足够的亮度和丰富的颜色吗？金属纳米结构可以把像素做得很小，却常受亮度和色域限制。部分介质结构显色鲜明，所需的像素面积又较大。</p>
+  <a class="sample-source" href="papers.html#EL305" title="All-dielectric metasurface for high-performance structural color"><b>硅纳米结构显色</b> <span>Nature Communications · 2020</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看硅纳米结构显色的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把几项都要满足的要求写成研究问题</h2>
+    <h3>落笔示例</h3><p class="passage">结构色像素缩小到接近光的波长时，还能保持足够的亮度和丰富的颜色吗？金属纳米结构可以把像素做得很小，却常受亮度和色域限制。部分介质结构显色鲜明，所需的像素面积又较大。</p>
+    <h3>原论文怎么写</h3><p>先列出显示像素同时面临的颜色与空间分辨率要求，再用两类材料各自的短板引出兼顾这些指标的难题。</p>
+    <h3>用到自己的论文里</h3><p>当不同方案各自擅长满足一项要求时，可以先问这些要求能否在同一条件下同时成立。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-020-15773-0" target="_blank" rel="noopener">All-dielectric metasurface for high-performance structural color ↗</a>
+    <span>Wenhong Yang 等 · Nature Communications · 2020</span><a href="papers.html#EL305">论文库 · 写法导读 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的引言提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
+  </div>
+</section>
+
+
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
+<section class="sec" id="ba">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p><del>柔性应变传感器发展迅速，但稳定性仍有待提</del><span class="nb"><del>高。</del><span class="mk">1</span></span></p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p><ins>传感器贴在反复弯曲的关节上，即使每次弯曲幅度相同，输出峰值也可能逐渐偏移。若把这种漂移当作动作变化，前后两次记录便难以直接比</ins><span class="nb"><ins>较。</ins><span class="mk">1</span></span></p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span>改写要点　<b>从重复动作中的信号变化切入，解释为什么漂移会妨碍实际测量。</b></span></li>
+  </ol>
+  <p class="cap">本例为虚构课题“柔性应变传感器的循环稳定性”，设定与数值仅用于展示写法。</p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="figs">
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>交代问题与研究思路</em></div>
+  <div class="fstrip"><a href="figures.html#EL203_F1"><span class="plate"><img src="../img/EL203_F1.jpg" alt="神经网络与光子芯片的对应关系" loading="lazy"></span><span class="s6">神经网络与光子芯片的对应关系<small>Nature Communications · 2021</small></span></a><a href="figures.html#EL103_F6"><span class="plate"><img src="../img/EL103_F6.jpg" alt="按沟道长度排列的晶体管输出曲线" loading="lazy"></span><span class="s6">按沟道长度排列的晶体管输出曲线<small>Nature Communications · 2021</small></span></a><a href="figures.html#EL204_F2"><span class="plate"><img src="../img/EL204_F2.jpg" alt="芯片制备流程与多尺度显微图" loading="lazy"></span><span class="s6">芯片制备流程与多尺度显微图<small>Nature Communications · 2021</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">70</b>张顶刊原图<br>去图表页 →</span></a></div>
+</section>
+<section class="sec" id="check">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>应用要求和设计目标之间有可测的联系吗？</span></label></li>
+    <li><label><input type="checkbox"><span>工作频段、负载条件和单位是否与原始记录一致？</span></label></li>
+    <li><label><input type="checkbox"><span>关键判断能否在原稿、文献或数据中找到依据？</span></label></li>
+  </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">查材料</h3><p>核对器件结构、信号链路、仿真设置、测试记录和曲线。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">理思路</h3><p>从具体应用的约束切入，说明哪些器件特性或链路条件限制了现有方案。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">查依据</h3><p>明确区分理论上限、仿真曲线和实测结果。</p></li>
+  </ol>
+  </details>
+</section>
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>电子与通信 · 30 篇期刊论文</em></div>
+  <p class="ev-intro">下列项目按论文 XML 的正文结构和词形自动统计，供查找范例。点任意一条，看是哪些论文做到了。</p>
+  <ul class="meters" id="meters">
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇至少分成三段<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 25 篇">25<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:83.3%"></i></span><div class="who"><p>做到的 25 篇，按被引排序。<a href="papers.html#rule=intro.paragraphs">在论文库里看 →</a></p><div class="pc"><a href="papers.html#EL201">可编程光量子处理器<small>Nature</small></a><a href="papers.html#EL202">宽带透明相变材料<small>Nature Communications</small></a><a href="papers.html#EL203">复数光神经芯片<small>Nature Communications</small></a><a href="papers.html#EL301">单芯片光源高速传输<small>Nature Communications</small></a><a href="papers.html#EL302">平面手性超表面<small>Nature Communications</small></a><a href="papers.html#EL303">角动量复用全息图<small>Nature Communications</small></a><a href="papers.html#EL304">可编程微波成像<small>Nature Communications</small></a><a href="papers.html#EL103">单层晶体管性能对比<small>Nature Communications</small></a><a href="papers.html#EL204">低损耗氮化硅光路<small>Nature Communications</small></a><a href="papers.html#EL306">单像素太赫兹相机<small>Nature Communications</small></a><a href="papers.html#EL205">微梳驱动硅光系统<small>Nature</small></a><a href="papers.html#EL206">量产型量子光子平台<small>Nature</small></a><a href="papers.html#EL207">硅光阵列激光雷达<small>Nature</small></a><a href="papers.html#EL104">垂直有机晶体管<small>Nature</small></a><a href="papers.html#EL208">铌酸锂微型调制器<small>Nature Communications</small></a><a href="papers.html#EL105">柔性类脑视觉阵列<small>Nature Communications</small></a><a href="papers.html#EL210">片上衍射神经网络<small>Nature Communications</small></a><a href="papers.html#EL106">汗液皮质醇手表<small>Science Advances</small></a><a href="papers.html#EL107">转角双层铁电畴<small>Nature Nanotechnology</small></a><a href="papers.html#EL308">全彩全息近眼显示<small>Nature</small></a><a href="papers.html#EL309">四通道偏振调控<small>Nature Communications</small></a><a href="papers.html#EL108">深紫外指纹识别<small>Nature Communications</small></a><a href="papers.html#EL310">电控相变超表面<small>Nature Communications</small></a><a href="papers.html#EL111">渐变氧化钛忆阻器<small>Nature Communications</small></a><a href="papers.html#EL319">抗湍流矢量光通信<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇首段标有参考文献<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 30 篇">30<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 30 篇，按被引排序。<a href="papers.html#rule=intro.cite">在论文库里看 →</a></p><div class="pc"><a href="papers.html#EL201">可编程光量子处理器<small>Nature</small></a><a href="papers.html#EL202">宽带透明相变材料<small>Nature Communications</small></a><a href="papers.html#EL203">复数光神经芯片<small>Nature Communications</small></a><a href="papers.html#EL301">单芯片光源高速传输<small>Nature Communications</small></a><a href="papers.html#EL102">动态忆阻器储备池<small>Nature Communications</small></a><a href="papers.html#EL302">平面手性超表面<small>Nature Communications</small></a><a href="papers.html#EL303">角动量复用全息图<small>Nature Communications</small></a><a href="papers.html#EL304">可编程微波成像<small>Nature Communications</small></a><a href="papers.html#EL103">单层晶体管性能对比<small>Nature Communications</small></a><a href="papers.html#EL305">硅纳米结构显色<small>Nature Communications</small></a><a href="papers.html#EL204">低损耗氮化硅光路<small>Nature Communications</small></a><a href="papers.html#EL306">单像素太赫兹相机<small>Nature Communications</small></a><a href="papers.html#EL205">微梳驱动硅光系统<small>Nature</small></a><a href="papers.html#EL206">量产型量子光子平台<small>Nature</small></a><a href="papers.html#EL207">硅光阵列激光雷达<small>Nature</small></a><a href="papers.html#EL104">垂直有机晶体管<small>Nature</small></a><a href="papers.html#EL208">铌酸锂微型调制器<small>Nature Communications</small></a><a href="papers.html#EL209">单次曝光片上光谱仪<small>Nature Communications</small></a><a href="papers.html#EL105">柔性类脑视觉阵列<small>Nature Communications</small></a><a href="papers.html#EL210">片上衍射神经网络<small>Nature Communications</small></a><a href="papers.html#EL106">汗液皮质醇手表<small>Science Advances</small></a><a href="papers.html#EL107">转角双层铁电畴<small>Nature Nanotechnology</small></a><a href="papers.html#EL308">全彩全息近眼显示<small>Nature</small></a><a href="papers.html#EL309">四通道偏振调控<small>Nature Communications</small></a><a href="papers.html#EL108">深紫外指纹识别<small>Nature Communications</small></a><a href="papers.html#EL109">相变光存算单元<small>Science Advances</small></a><a href="papers.html#EL310">电控相变超表面<small>Nature Communications</small></a><a href="papers.html#EL110">人工脉冲传入神经<small>Nature Communications</small></a><a href="papers.html#EL111">渐变氧化钛忆阻器<small>Nature Communications</small></a><a href="papers.html#EL319">抗湍流矢量光通信<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">开篇使用 Here 或 In this study 引入工作<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="30 篇里 19 篇">19<small>/ 30 篇</small></span><span class="bar" aria-hidden="true"><i style="width:63.3%"></i></span><div class="who"><p>做到的 19 篇，按被引排序。<a href="papers.html#rule=intro.here">在论文库里看 →</a></p><div class="pc"><a href="papers.html#EL301">单芯片光源高速传输<small>Nature Communications</small></a><a href="papers.html#EL302">平面手性超表面<small>Nature Communications</small></a><a href="papers.html#EL303">角动量复用全息图<small>Nature Communications</small></a><a href="papers.html#EL204">低损耗氮化硅光路<small>Nature Communications</small></a><a href="papers.html#EL306">单像素太赫兹相机<small>Nature Communications</small></a><a href="papers.html#EL205">微梳驱动硅光系统<small>Nature</small></a><a href="papers.html#EL206">量产型量子光子平台<small>Nature</small></a><a href="papers.html#EL207">硅光阵列激光雷达<small>Nature</small></a><a href="papers.html#EL104">垂直有机晶体管<small>Nature</small></a><a href="papers.html#EL208">铌酸锂微型调制器<small>Nature Communications</small></a><a href="papers.html#EL209">单次曝光片上光谱仪<small>Nature Communications</small></a><a href="papers.html#EL105">柔性类脑视觉阵列<small>Nature Communications</small></a><a href="papers.html#EL210">片上衍射神经网络<small>Nature Communications</small></a><a href="papers.html#EL106">汗液皮质醇手表<small>Science Advances</small></a><a href="papers.html#EL107">转角双层铁电畴<small>Nature Nanotechnology</small></a><a href="papers.html#EL308">全彩全息近眼显示<small>Nature</small></a><a href="papers.html#EL109">相变光存算单元<small>Science Advances</small></a><a href="papers.html#EL310">电控相变超表面<small>Nature Communications</small></a><a href="papers.html#EL111">渐变氧化钛忆阻器<small>Nature Communications</small></a></div></div></li>
+  </ul>
+  <p class="caveat">开篇取 Introduction 或 Main 的直接段落。无对应标题时取正文首组段落，Main 也可能包含部分结果。 统计只描述这组论文。无法定位相应段落的记录不计入该项分母。</p>
+</section>
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">30</span><span class="pf-t">篇高引论文<small>合计被引 1.8 万次 · 附开放全文</small></span><span class="pf-v"><span class="vt gold">Nature <b>6</b></span><span class="vt gold">Nature 子刊 <b>22</b></span><span class="vt">Science Advances <b>2</b></span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="abstract.html"><small>上一章</small><b class="s6">摘要</b></a>
+  <a class="nx" href="related.html"><small>下一章</small><b class="s6">相关工作</b></a>
+</nav>
+</main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制引言提示词</button>
+</div>
+
+<script type="text/plain" id="p-full">
+请帮我起草或修改一篇电子与通信论文的引言，沿用原稿语言。
+
+我的材料
+【粘贴草稿、研究笔记或上传相关文件】
+
+投稿去向：【期刊名称】
+参考论文：【粘贴想借鉴的引言片段】
+
+第一步：核对可用材料
+按本章需要查看器件结构、信号链路、仿真设置、测试记录和曲线。如果缺少会改变论断的关键信息，先向我确认。
+
+第二步：组织本章
+从具体应用的约束切入，说明哪些器件特性或链路条件限制了现有方案。按研究内容决定详略。保留原文中的定义和引用，核对工作频段、负载条件和单位。明确区分理论上限、仿真曲线和实测结果。
+
+第三步：给出改稿
+给出完整的引言，标明需要补证的地方。数据和文献只使用我提供的材料。
+</script>
+<script type="text/plain" id="p-short">
+请根据我的材料撰写或润色引言。从具体应用的约束切入，说明哪些器件特性或链路条件限制了现有方案。沿用已有事实和术语，关键信息不足时先问我。
+</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js?v=5e185b370e"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/section.js?v=2043a482cd"></script>
+</body>
+</html>

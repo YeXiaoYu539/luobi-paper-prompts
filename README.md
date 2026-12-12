@@ -13,11 +13,11 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>3</b> 个<br><sub>研究领域</sub></td>
-    <td align="center"><b>98</b> 篇<br><sub>去重论文</sub></td>
+    <td align="center"><b>8</b> 个<br><sub>研究领域</sub></td>
+    <td align="center"><b>250</b> 篇<br><sub>去重论文</sub></td>
     <td align="center"><b>6</b> 章<br><sub>写作范例</sub></td>
     <td align="center"><b>421</b> 条<br><sub>公开评审意见</sub></td>
-    <td align="center"><b>40</b> 张<br><sub>论文图样</sub></td>
+    <td align="center"><b>70</b> 张<br><sub>论文图样</sub></td>
   </tr>
 </table>
 
@@ -45,11 +45,13 @@
 
 ## 照着顶刊画图
 
-图表页收录 26 篇论文的 40 张图样，包含 15 张示意图、15 张数据图、10 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
+图表页收录 56 篇论文的 70 张图样，包含 25 张示意图、25 张数据图、20 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
 
 **图样和配色可以分别选。** 喜欢一张图的布局，可以沿用原配色、从另一张图借用颜色，或让智能体自行搭配。复制图片和提示词到智能体对话框，再附上自己的草图、文字或真实数据。浏览器无法直接复制图片时，页面会尝试下载 PNG。
 
-<p align="center"><img src="docs/images/figures.jpg" width="820" alt="图表页的图样筛选和独立配色选择"></p>
+<p align="center"><img src="docs/images/figures.jpg" width="820" alt="材料与能源图样筛选"></p>
+
+<p align="center"><img src="docs/images/detail.jpg" width="820" alt="给材料与能源的图样搭配人工智能论文的颜色"></p>
 
 ## 论文库
 
@@ -57,17 +59,26 @@
 
 <p align="center"><img src="docs/images/papers.jpg" width="820" alt="论文库：44 篇论文的统计、期刊分布、筛选和论文卡片"></p>
 
-## 三个领域
+## 八个研究领域
 
-每个领域都有首页、六章写作页、论文库和图表页。切换领域时可以留在同一章。手机端支持浏览和复制，页面可切换深浅色。
+每个领域都有首页、六章写作页、论文库和图表页。切换领域时保留当前章节。手机上也能浏览、复制和切换深浅色。
 
-| 领域 | 样本论文 | 写作范例 | 公开评审文件 | 写作与呈现类意见 | 推荐图样 |
-|---|---:|---:|---:|---:|---:|
-| 工科通用（14 个方向） | 44 | 34 | 11 | 324 | 12 |
-| 机器人与计算机视觉 | 37 | 30 | 9 | 127 | 16 |
-| 材料与能源 | 30 | 60 | 2 | 32 | 24 |
+| 研究领域 | 期刊论文 | 会议论文 | 写作范例 | 推荐图样 |
+|---|---:|---:|---:|---:|
+| [工科通用](https://yexiaoyu539.github.io/luobi-paper-prompts/) | 41 | 3 | 34 | 12 |
+| [机器人与计算机视觉](https://yexiaoyu539.github.io/luobi-paper-prompts/rcv/) | 33 | 8 | 33 | 16 |
+| [材料与能源](https://yexiaoyu539.github.io/luobi-paper-prompts/energy/) | 30 | 0 | 60 | 24 |
+| [人工智能](https://yexiaoyu539.github.io/luobi-paper-prompts/ai/) | 30 | 0 | 18 | 6 |
+| [电子与通信](https://yexiaoyu539.github.io/luobi-paper-prompts/ece/) | 30 | 0 | 18 | 6 |
+| [机械与制造](https://yexiaoyu539.github.io/luobi-paper-prompts/mech/) | 30 | 0 | 18 | 6 |
+| [环境与气候](https://yexiaoyu539.github.io/luobi-paper-prompts/climate/) | 30 | 0 | 18 | 6 |
+| [生物医学工程](https://yexiaoyu539.github.io/luobi-paper-prompts/bme/) | 30 | 0 | 18 | 6 |
 
-“工科通用”和“机器人与计算机视觉”共享 7 篇论文。“材料与能源”在原有 6 篇基础上新增 24 篇经全文核对的研究论文，覆盖 11 个方向。各章前 3 项统计覆盖 30 篇，展开可查看仅首批 6 篇有标注的项目。被引数按各领域标明的 OpenAlex 快照统计，同一篇文章的不同快照可能有差异。按论文编号去重后，全站共 98 篇论文、19 份公开评审文件、421 条写作与呈现类意见。范例和推荐图样也会跨领域复用。
+按 DOI 去重后共 250 篇，其中期刊论文 242 篇。跨领域论文、范例和图样可以复用。被引数据取自 2026-12-13 的 OpenAlex 快照。每个领域至少 30 篇期刊论文达到 100 次引用。选样考虑期刊影响、被引数、研究方向、全文可访问性和范例适用性。
+
+材料与能源首批 6 篇来自工科通用，另增 24 篇原创研究。每章前三项统计覆盖 30 篇，旧的专项标注可展开查看。机器人与计算机视觉的旧统计基于首批 37 篇。19 份公开评审和 421 条写作与呈现类意见仅覆盖已整理的样本。
+
+五个新增领域各选 30 篇开放论文，每篇整理两处有代表性的写法。六章范例由落笔编写，结构统计由 JATS 标记和词形提取，页面列出识别范围与局限。新增样本中 Nature Communications 占比较高，统计适合寻找范例，不能代表整个学科。图样优先考虑信息层次、配色、跨课题复用价值和原图许可。
 
 <p align="center"><img src="docs/images/mobile.jpg" width="820" alt="手机版：首页、引言页和图表页"></p>
 
@@ -108,6 +119,8 @@
 | `content/fields/<领域>/papers.json` | `eng`、`rcv` 根据标注和各自的 `meta.json` 生成。`energy` 合并工科库的 6 篇和 `data/energy/` 的 24 篇标注与被引快照 | 可以 |
 | `content/intro/`、`content/writing/` | 各领域引言与其余五章的中文范例、写作建议、同题开头对照。`tools/showcase.py` 按论文编号关联写法分析和出处 | 可以 |
 | `content/site.json` | 领域、推荐图样、各章配图、作者和社交账号 | 可以 |
+| `data/library/`、`tools/build_library.py` | 五个新领域的导读、写作对照、图样及两个机器人补充范例。索引收录 DOI、PMC 编号和逐项标记。重建会同步工科与机器人库的引文快照 | 可以 |
+| `tools/index_library.py` | 从本地 PMC 编号命名的 XML 复算可观察的全文结构特征，生成网页无需重新下载 | 可以 |
 | `tools/build_energy.py` | 从工科论文库和已有标注生成材料与能源论文库，按适用样本重新计算统计 | 可以 |
 | `data/eng/` | 工科通用新增的 37 篇：样本表、引言和章节标注、评审批评整理，以及合并复用的 7 篇后算出的统计（`*_stats.md`、`review_items.csv`） | 可以 |
 | `tools/eng/` | 工科通用的选样（`oa_fields.py`、`selection.json`）、下载（`build_corpus_general.py`、`retry.py`）和合并语料（`merge.py`）脚本 | 可以 |
@@ -125,14 +138,14 @@
 | `data/review_notes/` | 9 份评审文件的批评整理（自写概括，不含原文） | 可以 |
 | `data/review_items.csv`、`data/review_stats.md` | 评审批评逐条清单和统计 | 可以 |
 | `data/extract_report.csv` | 文字提取报告 | 可以 |
-| `prototype/`、`prototype/rcv/`、`prototype/energy/` | 分别对应工科通用、机器人与计算机视觉、材料与能源，各自有首页、六章、`papers.html` 和 `figures.html` | 可以 |
-| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 24 张材料与能源图样。`img/` 保存 WebP 和 JPEG 图片 | 图片按原许可署名 |
-| `prototype/assets/offline-images.js` | 构建生成的 40 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
+| `prototype/`、`prototype/rcv/`、`prototype/energy/` | 默认领域和其他七个领域的子目录，各自有首页、六章、`papers.html` 和 `figures.html` | 可以 |
+| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 24 张材料与能源图样，`library.json` 收录其余五个领域的 30 张原图。`img/` 保存 WebP 和 JPEG 图片 | 图片按原许可署名 |
+| `prototype/assets/offline-images.js` | 构建生成的 70 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
 | `figures/初筛候选/` | 从 17 篇 CC 许可论文抽出的 58 张候选图的筛选页 | 仅本地 |
 | `prototype/screenshots/` | 样张的电脑版和手机版截图（旧版截图在 `_archive/`） | 可以 |
 | `docs/images/` | 本说明里的网站截图（截图中的论文原图按原论文的 CC BY 4.0 许可使用） | 可以 |
 | `prototype/assets/`、`prototype/img/`、`prototype/fonts/` | 样式和脚本、图片、裁剪后的标题字体，由生成脚本输出 | 可以 |
-| `prototype/src/`、`tools/build_site.py` | 样张的源文件（`shell.html` 页眉页脚、`section.html` 章节页、`figures.html` 图表页、`site.css` 和各页脚本）和生成脚本（生成三个领域的页面、裁剪标题字体）。旧模板在 `prototype/src/_archive/`，旧生成脚本在 `tools/_archive/` | 可以 |
+| `prototype/src/`、`tools/build_site.py` | 样张的源文件（`shell.html` 页眉页脚、`section.html` 章节页、`figures.html` 图表页、`site.css` 和各页脚本）和生成脚本（生成八个领域的页面、裁剪标题字体）。旧模板在 `prototype/src/_archive/`，旧生成脚本在 `tools/_archive/` | 可以 |
 | `tools/extract_figures.py`、`tools/palette.py`、`tools/contact.py` | 从论文 PDF 裁出图片、提取配色、拼缩略总览 | 可以 |
 | `tests/intro_smoke/`、`tests/sections_smoke/` | 试跑用的自写样稿、提示词和模型输出 | 可以 |
 | `tools/` | 选样下载、文字提取、标注校验（`check_annotations.py`、`check_sections.py`）、汇总统计（`summarize_*.py`）脚本 | 可以 |
@@ -149,11 +162,12 @@
 ```sh
 python -m pip install pillow fonttools brotli
 python tools/build_energy.py
+python tools/build_library.py
 python tools/build_site.py . prototype/src "思源宋体目录"
 python tools/check_site.py
 ```
 
-生成器会核对各章统计与 `papers.json` 是否一致，输出三个领域的页面、共用资源和离线复制图片脚本。仅更新范例、页面或样式时，可直接运行最后两条命令。最后一步离线检查范例与论文的对应关系、图样、站内链接和资源版本。
+生成器会核对各章统计与 `papers.json` 是否一致，输出八个领域的页面、共用资源和离线复制图片脚本。仅更新网站模板或样式时，可直接运行最后两条命令。最后一步离线检查范例与论文的对应关系、图样、站内链接和资源版本。
 
 ### 从原始语料重建论文库（可选）
 
@@ -184,5 +198,6 @@ python tools/eng/merge.py .
 python tools/summarize_reviews.py corpus/eng_merged
 python tools/build_papers.py corpus/eng_merged content/fields/eng/meta.json content/fields/eng/papers.json content/figures/figures.json
 python tools/build_energy.py
+python tools/build_library.py
 python tools/build_site.py . prototype/src "思源宋体目录"
 ```

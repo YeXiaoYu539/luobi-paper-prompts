@@ -177,11 +177,24 @@ def page_fields(md):
     return f
 
 
+def publication_mix(summary):
+    meetings = summary["vtype"].get("会议", 0)
+    return (f'{summary["n"] - meetings} 篇期刊论文 · {meetings} 篇会议论文'
+            if meetings else f'{summary["n"]} 篇期刊论文')
+
+
+def paper_stat(summary):
+    if summary["review_items"]:
+        return f'<b class="s9">{summary["review_items"]}<small>条</small></b><span>来自 {summary["reviews_with_items"]} 篇论文的公开评审意见</span>'
+    return f'<b class="s9">{len(summary["dirs"])}<small>个</small></b><span>细分研究方向 · 可查开放全文</span>'
+
+
 def proof(P, summ, papers):
+    metric = (f'{summ["review_items"]} 条公开评审意见' if summ["review_items"] else "附开放全文")
     return ('<a class="proof" href="papers.html"><span class="pf-n s9">%d</span>'
-            '<span class="pf-t">篇高引论文<small>合计被引 %s 万次 · %d 条公开评审意见</small></span>'
+            '<span class="pf-t">篇高引论文<small>合计被引 %s 万次 · %s</small></span>'
             '<span class="pf-v">%s</span><span class="pf-go">看论文库 →</span></a>') % (
-        summ["n"], wan(summ["cites_sum"]), summ["review_items"], venue_tags(papers, 5))
+        summ["n"], wan(summ["cites_sum"]), metric, venue_tags(papers, 5))
 
 
 def build_section(md, ch, tpl, D, figs):
@@ -271,10 +284,15 @@ def build_home(D, figs, metas):
     years = [int(p["year"]) for p in papers]
     F = {f["id"]: f for f in figs}
     ids = [f["id"] for f in figs if f["featured"]]
-    columns = [ids[:3], ids[3:6], ids[6:8]]
+    columns = [ids[:3], ids[3:6], ids[6:8]] if len(ids) >= 8 else [ids[i::3] for i in range(3)]
     covers = {cat: next(f["id"] for f in figs if f["大类"] == cat) for cat in CAT_DESC}
     wall = "".join('<div class="wc">%s</div>' % "".join(
         '<a href="figures.html#%s" title="%s"><img src="img/%s" alt="%s" width="%d" height="%d"></a>' % (i, E(F[i]["名称"]), F[i]["image"], E(F[i]["名称"]), F[i]["w"], F[i]["h"]) for i in col) for col in columns)
+    jump = "".join(
+        '<a href="%sindex.html"%s>%s</a>' % (
+            rel(CUR["field"]["dir"], item["dir"]),
+            ' aria-current="page"' if CUR["field"]["id"] == item["id"] else "", E(item["name"]))
+        for item in FIELDS)
     top = sorted(papers, key=lambda p: -p["cites"])
     famous = top[:6]
     fam = "".join('<a href="papers.html#%s">%s<small>%s</small></a>' % (p["id"], E(name(p)), format(p["cites"], ",")) for p in famous)
@@ -283,9 +301,10 @@ def build_home(D, figs, metas):
     cats = "".join('<a class="cat" href="figures.html#cat=%s"><img src="img/%s" alt="" loading="lazy"><span class="ct"><b class="s6">%s</b><small>%d 张 · %s</small></span></a>' % (
         c, F[covers[c]]["image"], c, sum(1 for f in figs if f["大类"] == c), CAT_DESC[c]) for c in ["示意图", "数据图", "组合图"])
     return '''<main>
+<nav class="field-strip" aria-label="浏览研究领域">%s</nav>
 <section class="home-hero">
   <div>
-    <div class="kicker">%s · %d 篇高引论文</div>
+    <div class="kicker">%s · %s</div>
     <h1 class="s9"><span>照着顶刊，</span><br><span>写论文、<em>画图</em>。</span></h1>
     <p class="verse s6"><span>临顶刊之帖，</span><span><b class="v-seal s9">落笔</b>如有神</span></p>
     <p class="lead">从六章范例里挑一种写法，或从 %d 张论文原图里选布局、配颜色。带上简短提示词，和你的智能体一起改。</p>
@@ -303,7 +322,7 @@ def build_home(D, figs, metas):
     <div><b class="s9">%d<small>篇</small></b><span>高引论文，%d 到 %d 年</span></div>
     <div><b class="s9">%s<small>万</small></b><span>合计被引（%s，%s）</span></div>
     <div><b class="s9">%s</b><span>每篇被引中位数</span></div>
-    <div><b class="s9">%d<small>条</small></b><span>公开评审意见，来自 %d 篇 Nature 系列论文</span></div>
+    <div>%s</div>
   </div>
   <div class="vrow">%s</div>
   <div class="famous">其中有 %s</div>
@@ -318,8 +337,8 @@ def build_home(D, figs, metas):
   <div class="sec-h"><h2 class="s6">图表</h2><i>FIGURES</i><a href="figures.html#all">看全部 %d 张 →</a></div>
   <div class="cats">%s</div>
 </section>
-''' % (E(S["field_name"]), S["n"], len(figs), wall, S["n"], S["n"], min(years), max(years), wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
-              S["review_items"], S["reviews_with_items"], venue_tags(papers, 6), fam, chs, len(figs), cats) + "</main>"
+''' % (jump, E(S["field_name"]), publication_mix(S), len(figs), wall, S["n"], S["n"], min(years), max(years), wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
+              paper_stat(S), venue_tags(papers, 6), fam, chs, len(figs), cats) + "</main>"
 
 
 def author_block():
@@ -348,6 +367,14 @@ def build_papers(D):
     years = [int(p["year"]) for p in papers]
     mx = max(p["cites"] for p in papers)
     seg = lambda attr, vals, cnt: "".join('<button data-%s="%s" aria-pressed="%s">%s<sup>%d</sup></button>' % (attr, v, str(v == "全部").lower(), v, cnt(v)) for v in vals)
+    included = [v for v in VT if S["vtype"].get(v)]
+    if S["reviews_files"]:
+        included.append("公开评审")
+    lead = "按方向挑选论文，先看研究问题和可借鉴的写法。点击论文下方的链接，可以核对原文或进入相关范例。"
+    if S.get("automatic"):
+        lead = "按方向筛选可查全文的高被引期刊研究。每篇精选两处写法，并列出便于回查原文的结构标记。"
+    if CUR["field"]["id"] == "rcv":
+        lead += "各章写法统计沿用首批 37 篇的标注。"
     items = []
     for p in papers:
         tags = ['<span class="vt%s">%s</span>' % (" gold" if p["vtype"] == "综合类期刊" else "", E(p["vshort"])), "<span>%d</span>" % p["year"], "<span>%s</span>" % E(p["dir"])]
@@ -355,6 +382,11 @@ def build_papers(D):
         if p["figs"]: tags.append('<span>图表收录 %d 张</span>' % p["figs"])
         good = "".join("<li>%s%s</li>" % ("<em>%s</em>" % E(s) if s else "", E(t)) for s, t in p["good"][:2])
         learn = "".join("<dt>%s</dt><dd>%s</dd>" % (E(s), E(t)) for s, t in p["learn"])
+        detail_label = "各章可学之处"
+        if S.get("automatic"):
+            detail_label = "在原文里找这些写法"
+            learn = "".join("<dt>%s</dt><dd>%s</dd>" % (E(rule["page"]), E(rule["label"]))
+                            for rule in D["rules"].values() if "label" in rule and p["id"] in rule["yes"])
         more = "".join("<li>%s%s</li>" % ("<em>%s</em>" % E(s) if s else "", E(t)) for s, t in p["good"][2:])
         links = ['<a href="https://doi.org/%s" target="_blank" rel="noopener">出版方页面</a>' % E(p["doi"])]
         if p.get("pmcid"):
@@ -373,22 +405,22 @@ def build_papers(D):
     <div class="mt">%s<span>%s</span></div>
     <p class="ds">%s</p>
     <ul class="good">%s</ul>
-    <details><summary>各章可学之处</summary><dl>%s</dl>%s</details>
+    <details><summary>%s</summary><dl>%s</dl>%s</details>
     <div class="lk">%s</div>
   </div>
 </li>''' % (p["id"], E(p["dir"]), E(p["vtype"]), 1 if p["review"] else 0, p["cites"], p["year"], format(p["cites"], ","), 100 * p["cites"] ** .5 / mx ** .5,
-            E(name(p)), "" if p["title"].strip().lower() == name(p).lower() else '<p class="tt" lang="en">%s</p>' % E(p["title"]), "".join(tags), E(p["author"]), E(p["desc"]), good, learn,
+            E(name(p)), "" if p["title"].strip().lower() == name(p).lower() else '<p class="tt" lang="en">%s</p>' % E(p["title"]), "".join(tags), E(p["author"]), E(p["desc"]), good, detail_label, learn,
             '<ul class="good">%s</ul>' % more if more else "", " · ".join(links)))
     return '''<main>
 <section class="ph">
   <div class="kicker">论文库 · PAPERS</div>
   <h1 class="s9">本领域的 %d 篇论文</h1>
-  <p class="lead">我们按章读完了每一篇，记下它们怎么写：缺口怎么讲、实验怎么组织、局限怎么交代。写作页上的每个比例，都能在这里找到对应的论文。原文请到出版方页面阅读。</p>
+  <p class="lead">%s　%s。</p>
   <div class="stats">
     <div><b class="s9">%d<small>篇</small></b><span>%d 到 %d 年的高引论文</span></div>
     <div><b class="s9">%s</b><span>合计被引（%s，%s）</span></div>
     <div><b class="s9">%s</b><span>每篇被引中位数</span></div>
-    <div><b class="s9">%d<small>条</small></b><span>公开评审意见；%d 篇附评审文件，%d 篇有实质意见</span></div>
+    <div>%s</div>
   </div>
   <div class="vrow">%s</div>
   <p class="beta"><b>测试版</b><span>一句话介绍和可学之处由智能体阅读原文后整理，还没有逐条人工核对。发现与原文不符的地方，欢迎在 GitHub 提问题反馈。</span></p>
@@ -404,13 +436,12 @@ def build_papers(D):
 <ol class="plist" id="plist">
 %s
 </ol>
-<p class="pnote">被引次数来自 %s（%s），通常低于 Google Scholar。一句话介绍和可学之处由本站整理：智能体逐章阅读原文后标注，程序检查格式，未逐条人工核对，以原文为准。“附公开评审”指出版方随文公开的同行评审文件。</p>
+<p class="pnote">被引次数来自 %s（%s），通常低于 Google Scholar。引文数据为收录时的快照，入选还考虑研究方向、可读性及原文可用性。</p>
 </main>
 <script type="application/json" id="rules">%s</script>''' % (
-        S["n"], S["n"], min(years), max(years), format(S["cites_sum"], ","), S["cites_source"], S["cites_date"], format(S["cites_median"], ","), S["review_items"],
-        S["reviews_files"], S["reviews_with_items"], venue_tags(papers, 8),
+        S["n"], lead, publication_mix(S), S["n"], min(years), max(years), format(S["cites_sum"], ","), S["cites_source"], S["cites_date"], format(S["cites_median"], ","), paper_stat(S), venue_tags(papers, 8),
         seg("d", ["全部"] + S["dirs"], lambda v: len(papers) if v == "全部" else sum(1 for p in papers if p["dir"] == v)),
-        seg("v", ["全部"] + VT + ["公开评审"], lambda v: len(papers) if v == "全部" else sum(1 for p in papers if (p["review"] if v == "公开评审" else p["vtype"] == v))),
+        seg("v", ["全部"] + included, lambda v: len(papers) if v == "全部" else sum(1 for p in papers if (p["review"] if v == "公开评审" else p["vtype"] == v))),
         len(papers), "\n".join(items), S["cites_source"], S["cites_date"],
         json.dumps({k: {"yes": r["yes"], "n": r["n"], "label": E(r.get("label", k)), "page": r.get("page", "")} for k, r in D["rules"].items() if "label" in r},
                    ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
@@ -507,7 +538,7 @@ def main():
         CUR["page"] = "figures.html"
         # 双击 HTML 也能复制图片，各领域共用同一份按需加载的本地图像数据。
         items = [dict(f, src=rel(F["dir"], "") + "img/" + f["image"]) for f in figs]
-        search_example = {"eng": "多面板", "rcv": "轨迹对比", "energy": "硬碳"}.get(F["id"], "对比")
+        search_example = {"eng": "多面板", "rcv": "轨迹对比", "energy": "硬碳"}.get(F["id"], items[0]["tasks"][0])
         body = T("figures.html").replace("{{SEARCH_EXAMPLE}}", search_example).replace("{{N}}", str(len(items))).replace(
             "{{N_SRC}}", str(len({f["出处"]["DOI"] for f in items})))
         data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

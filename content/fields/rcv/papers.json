@@ -1,9 +1,9 @@
 {
  "summary": {
-  "n": 37,
-  "cites_sum": 110021,
-  "cites_median": 1076,
-  "cites_date": "2026-12-08",
+  "n": 41,
+  "cites_sum": 114362,
+  "cites_median": 796,
+  "cites_date": "2026-12-13",
   "cites_source": "OpenAlex",
   "reviews_files": 9,
   "reviews_with_items": 8,
@@ -11,12 +11,12 @@
   "vtype": {
    "领域期刊": 15,
    "会议": 8,
-   "综合类期刊": 14
+   "综合类期刊": 18
   },
   "dir": {
    "定位与状态估计": 11,
-   "运动控制与操作": 13,
-   "计算机视觉": 13
+   "运动控制与操作": 16,
+   "计算机视觉": 14
   },
   "field": "rcv",
   "field_name": "机器人与计算机视觉",
@@ -36,7 +36,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 2463,
+   "cites": 2489,
    "dir": "定位与状态估计",
    "desc": "激光雷达-惯性里程计：直接配准原始点，用增量 k-d 树维护地图",
    "name": "FAST-LIO2",
@@ -103,7 +103,7 @@
    "vshort": "IEEE RA-L",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 786,
+   "cites": 796,
    "dir": "定位与状态估计",
    "desc": "只用点到点 ICP 的激光里程计，参数少、开箱即用",
    "name": "KISS-ICP",
@@ -170,7 +170,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 511,
+   "cites": 515,
    "dir": "定位与状态估计",
    "desc": "把卫星定位、相机和惯导紧耦合融合的状态估计",
    "name": "GVINS",
@@ -237,7 +237,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 441,
+   "cites": 443,
    "dir": "定位与状态估计",
    "desc": "多机器人分布式、带语义的稠密 SLAM 系统",
    "name": "Kimera-Multi",
@@ -304,7 +304,7 @@
    "vshort": "IEEE RA-L",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 422,
+   "cites": 426,
    "dir": "定位与状态估计",
    "desc": "用通用视觉基础模型特征做跨场景视觉地点识别",
    "name": "AnyLoc",
@@ -371,7 +371,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2024,
-   "cites": 394,
+   "cites": 402,
    "dir": "定位与状态估计",
    "desc": "激光雷达、惯导、相机三者直接法融合的里程计",
    "name": "FAST-LIVO2",
@@ -438,7 +438,7 @@
    "vshort": "IEEE RA-L",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 228,
+   "cites": 231,
    "dir": "定位与状态估计",
    "desc": "用延迟边缘化改进视觉-惯性里程计的初始化与精度",
    "name": "DM-VIO",
@@ -505,7 +505,7 @@
    "vshort": "CVPR",
    "vtype": "会议",
    "year": 2022,
-   "cites": 1383,
+   "cites": 1396,
    "dir": "定位与状态估计",
    "desc": "用分层神经隐式表示做可扩展的稠密 SLAM",
    "name": "NICE-SLAM",
@@ -572,7 +572,7 @@
    "vshort": "CVPR",
    "vtype": "会议",
    "year": 2024,
-   "cites": 1076,
+   "cites": 1090,
    "dir": "定位与状态估计",
    "desc": "以 3D 高斯溅射为唯一地图表示的单目 SLAM",
    "name": "Gaussian Splatting SLAM",
@@ -639,7 +639,7 @@
    "vshort": "Nature Machine Intelligence",
    "vtype": "综合类期刊",
    "year": 2022,
-   "cites": 218,
+   "cites": 220,
    "dir": "定位与状态估计",
    "desc": "用深度学习融合雷达等传感器，实现全天候自动驾驶定位",
    "name": "Robust Positioning",
@@ -773,7 +773,7 @@
    "vshort": "Science Robotics",
    "vtype": "综合类期刊",
    "year": 2022,
-   "cites": 1479,
+   "cites": 1499,
    "dir": "运动控制与操作",
    "desc": "四足机器人在野外靠感知与本体感觉融合稳健行走",
    "name": "Perceptive Locomotion in the Wild",
@@ -840,7 +840,7 @@
    "vshort": "Nature",
    "vtype": "综合类期刊",
    "year": 2023,
-   "cites": 1310,
+   "cites": 1329,
    "dir": "运动控制与操作",
    "desc": "强化学习训练的无人机在竞速中战胜人类世界冠军",
    "name": "Champion-level Drone Racing",
@@ -907,7 +907,7 @@
    "vshort": "Nature",
    "vtype": "综合类期刊",
    "year": 2025,
-   "cites": 2884,
+   "cites": 2984,
    "dir": "运动控制与操作",
    "desc": "DreamerV3：一套超参数掌握上百种控制任务的世界模型方法",
    "name": "DreamerV3",
@@ -974,7 +974,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 670,
+   "cites": 673,
    "dir": "运动控制与操作",
    "desc": "在空间和时间上都稳健的通用抓取感知",
    "name": "AnyGrasp",
@@ -1041,7 +1041,7 @@
    "vshort": "Science Robotics",
    "vtype": "综合类期刊",
    "year": 2024,
-   "cites": 629,
+   "cites": 646,
    "dir": "运动控制与操作",
    "desc": "用强化学习让人形机器人在真实世界行走",
    "name": "Real-world Humanoid Locomotion",
@@ -1108,7 +1108,7 @@
    "vshort": "IEEE TRO",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 422,
+   "cites": 429,
    "dir": "运动控制与操作",
    "desc": "用非线性模型预测控制实现带地形感知的足式运动",
    "name": "Perceptive Locomotion via NMPC",
@@ -1175,7 +1175,7 @@
    "vshort": "Science Robotics",
    "vtype": "综合类期刊",
    "year": 2023,
-   "cites": 418,
+   "cites": 422,
    "dir": "运动控制与操作",
    "desc": "在无人机竞速上对比最优控制与强化学习",
    "name": "Racing: OC vs. RL",
@@ -1242,7 +1242,7 @@
    "vshort": "RSS",
    "vtype": "会议",
    "year": 2023,
-   "cites": 2946,
+   "cites": 3050,
    "dir": "运动控制与操作",
    "desc": "把扩散模型用作机器人视觉运动策略",
    "name": "Diffusion Policy",
@@ -1309,7 +1309,7 @@
    "vshort": "RSS",
    "vtype": "会议",
    "year": 2023,
-   "cites": 3500,
+   "cites": 3585,
    "dir": "运动控制与操作",
    "desc": "用低成本双臂硬件和动作分块学习精细操作",
    "name": "ALOHA",
@@ -1376,7 +1376,7 @@
    "vshort": "Nature Communications",
    "vtype": "综合类期刊",
    "year": 2024,
-   "cites": 277,
+   "cites": 276,
    "dir": "运动控制与操作",
    "desc": "触觉与视觉融合，让机器人完成灵巧的家务操作",
    "name": "Tactile–Vision Housekeeping",
@@ -1569,7 +1569,7 @@
    "vshort": "Nature Communications",
    "vtype": "综合类期刊",
    "year": 2025,
-   "cites": 76,
+   "cites": 78,
    "dir": "运动控制与操作",
    "desc": "用稀疏字典学习做可解释、省样本的基于模型强化学习",
    "name": "SINDy-RL",
@@ -1636,7 +1636,7 @@
    "vshort": "ICCV",
    "vtype": "会议",
    "year": 2023,
-   "cites": 20204,
+   "cites": 20378,
    "dir": "计算机视觉",
    "desc": "Segment Anything：可提示的通用图像分割模型与十亿级掩码数据集",
    "name": "Segment Anything",
@@ -1699,7 +1699,7 @@
    "vshort": "CVPR",
    "vtype": "会议",
    "year": 2022,
-   "cites": 17004,
+   "cites": 17135,
    "dir": "计算机视觉",
    "desc": "掩码自编码器 MAE：遮住大部分图像块再重建的视觉自监督预训练",
    "name": "MAE",
@@ -1766,7 +1766,7 @@
    "vshort": "ACM TOG",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 13221,
+   "cites": 13355,
    "dir": "计算机视觉",
    "desc": "3D 高斯溅射：实时渲染的辐射场表示",
    "name": "3D Gaussian Splatting",
@@ -1833,7 +1833,7 @@
    "vshort": "TMLR",
    "vtype": "领域期刊",
    "year": 2024,
-   "cites": 15412,
+   "cites": 15776,
    "dir": "计算机视觉",
    "desc": "DINOv2：无监督学到的通用视觉特征",
    "name": "DINOv2",
@@ -1900,7 +1900,7 @@
    "vshort": "IEEE TPAMI",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 3598,
+   "cites": 3613,
    "dir": "计算机视觉",
    "desc": "用迭代去噪（扩散）做图像超分辨率",
    "name": "SR3",
@@ -1967,7 +1967,7 @@
    "vshort": "CVM",
    "vtype": "领域期刊",
    "year": 2022,
-   "cites": 3145,
+   "cites": 3153,
    "dir": "计算机视觉",
    "desc": "金字塔视觉 Transformer 的改进版 PVT v2",
    "name": "PVT v2",
@@ -2101,7 +2101,7 @@
    "vshort": "IEEE TMM",
    "vtype": "领域期刊",
    "year": 2023,
-   "cites": 1598,
+   "cites": 1604,
    "dir": "计算机视觉",
    "desc": "多目标跟踪 StrongSORT：把 DeepSORT 各环节逐一加强",
    "name": "StrongSORT",
@@ -2168,7 +2168,7 @@
    "vshort": "ICCV",
    "vtype": "会议",
    "year": 2023,
-   "cites": 1920,
+   "cites": 1946,
    "dir": "计算机视觉",
    "desc": "LightGlue：又快又准的局部特征匹配",
    "name": "LightGlue",
@@ -2235,7 +2235,7 @@
    "vshort": "CVPR",
    "vtype": "会议",
    "year": 2024,
-   "cites": 3004,
+   "cites": 3040,
    "dir": "计算机视觉",
    "desc": "Depth Anything：靠大规模无标注数据训练的单目深度估计",
    "name": "Depth Anything",
@@ -2302,7 +2302,7 @@
    "vshort": "Nature Communications",
    "vtype": "综合类期刊",
    "year": 2024,
-   "cites": 5010,
+   "cites": 5071,
    "dir": "计算机视觉",
    "desc": "MedSAM：把 Segment Anything 推广到医学图像分割",
    "name": "MedSAM",
@@ -2436,7 +2436,7 @@
    "vshort": "Nature Communications",
    "vtype": "综合类期刊",
    "year": 2025,
-   "cites": 109,
+   "cites": 1794,
    "dir": "计算机视觉",
    "desc": "能在端侧设备上部署、达到 GPT-4V 水平的多模态大模型",
    "name": "MiniCPM-V",
@@ -2489,6 +2489,268 @@
      "消融因算力只用部分数据时，明确说明原因和数据量。"
     ]
    ]
+  },
+  {
+   "id": "AE03",
+   "short": "Neural-Fly-SciRobotics",
+   "title": "Neural-Fly enables rapid learning for agile flight in strong winds",
+   "author": "Michael O’Connell 等",
+   "venue": "Science Robotics",
+   "vshort": "Science Robotics",
+   "vtype": "综合类期刊",
+   "year": 2022,
+   "cites": 492,
+   "dir": "运动控制与操作",
+   "desc": "Neural-Fly：强风中快速在线学习的敏捷飞行控制",
+   "name": "Neural-Fly",
+   "doi": "10.1126/scirobotics.abm6597",
+   "arxiv": "2205.06908",
+   "review": null,
+   "review_items": 0,
+   "figs": 0,
+   "learn": [
+    [
+     "引言",
+     "先用短短几段讲清问题、方法两阶段和量化结果，再用三个小标题分别从“四旋翼控制”“自适应控制理论”“多环境深度学习”三个角度定位本文，每段都以“本文如何不同”收尾"
+    ],
+    [
+     "摘要",
+     "先用一句点出方法赖以成立的两个关键观察，再分两句对应讲离线学习和在线适应，方法逻辑清楚"
+    ],
+    [
+     "相关工作",
+     "自适应控制那一小节先列出该领域公认的三个难点，再逐个说明已有做法在哪一点上失败、本文怎样解决，比按文献罗列更有说服力"
+    ],
+    [
+     "方法",
+     "DAIML一节按“学习目标→观察到的域偏移问题→对抗正则化解法→算法要点”的顺序推进，每个设计都有动机"
+    ],
+    [
+     "实验",
+     "用两个自家变体做对照：Transfer验证跨机型泛化，Constant去掉学习表征验证学习的作用，每个变体都说清要证明什么"
+    ],
+    [
+     "结论",
+     "分析误差下限（定位精度约1 cm）并量化剩余误差来源（15-30 ms延迟），把局限落到可改进的具体环节"
+    ]
+   ],
+   "good": [
+    [
+     "引言",
+     "对最强的几项已有工作逐一点名并写清其具体限制（控制频率、硬件、能否适应风），而不是笼统说“现有方法效果有限”"
+    ],
+    [
+     "相关工作",
+     "先列出领域公认的难点，再说明已有方法卡在哪一点，本文如何逐点解决"
+    ],
+    [
+     "实验",
+     "用去掉学习组件的变体做消融，证明提升确实来自学习表征"
+    ],
+    [
+     "结论",
+     "给出系统误差下限并指出剩余误差来自哪些延迟，局限具体可操作"
+    ],
+    [
+     "方法",
+     "每个算法设计前先展示数据里观察到的问题（输入分布随风况偏移）作为动机"
+    ]
+   ]
+  },
+  {
+   "id": "BM03",
+   "short": "Exoskeleton-Personalization-Nature",
+   "title": "Personalizing exoskeleton assistance while walking in the real world",
+   "author": "Patrick Slade 等",
+   "venue": "Nature",
+   "vshort": "Nature",
+   "vtype": "综合类期刊",
+   "year": 2022,
+   "cites": 425,
+   "dir": "运动控制与操作",
+   "desc": "在真实行走中为个人优化外骨骼助力",
+   "name": "Exoskeleton Personalization",
+   "doi": "10.1038/s41586-022-05191-1",
+   "arxiv": "",
+   "review": null,
+   "review_items": 0,
+   "figs": 0,
+   "learn": [
+    [
+     "引言",
+     "首段把'为什么实验室成果到不了真实世界'拆成三个具体困难，全文正文正好按这三个困难依次展开（数据驱动优化、速度自适应控制、无系绳器件）"
+    ],
+    [
+     "摘要",
+     "每个结果数字都带误差范围和比较对象（对比普通鞋、标准速度下），并说明是在公共场所一小时自然步行中得到的"
+    ],
+    [
+     "相关工作",
+     "对人在回路优化、肌骨仿真、数据驱动模型三类做法各用一两句先讲成效再讲代价，最后自然引出本文选择"
+    ],
+    [
+     "方法",
+     "Methods 用一段虚构的三条控制律算例一步步演示数据驱动排序的过程，比纯文字描述更好懂"
+    ],
+    [
+     "实验",
+     "每段结果的首句就是结论（如'真实世界优化在自然步行中迅速改善了助力'），随后才给数字、统计检验，并把节能换算成'相当于卸下 9.2 kg 背包'帮助读者理解"
+    ],
+    [
+     "结论",
+     "收尾不重复数字，而是说明这套'实验室采数据、训练模型、真实世界个性化'的流程如何推广到其他人群和任务"
+    ]
+   ],
+   "good": [
+    [
+     "引言",
+     "缺口直接落到可操作的障碍（设备只在实验室、真实步行是短而变速的片段、设备需自包含），而不是笼统说'仍有挑战'，读者能据此判断每项工作的必要性"
+    ],
+    [
+     "引言",
+     "把缺口拆成三个具体障碍，正文按障碍逐一回应，结构与动机严格对应"
+    ],
+    [
+     "实验",
+     "结果段首句先给结论，再给带误差和 P 值的数字"
+    ],
+    [
+     "实验",
+     "把能耗降低换算成背包重量等直观量，并说明与既往最好器件的倍数关系"
+    ],
+    [
+     "方法",
+     "给出功效分析决定样本量，并说明受试者全部纳入分析"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1038/s41467-023-36645-3",
+   "pmcid": "PMC9947232",
+   "title": "Intelligent metasurface system for automatic tracking of moving targets and wireless communications based on computer vision",
+   "author": "Weihan Li 等",
+   "venue": "Nature Communications",
+   "year": 2023,
+   "cites": 224,
+   "id": "RV101",
+   "name": "视觉引导的超表面通信",
+   "short": "RV101",
+   "dir": "计算机视觉",
+   "desc": "通过视觉定位追踪移动小车，联动可编程超表面调整波束方向，检验移动过程中的无线视频传输表现。",
+   "vshort": "Nature Communications",
+   "vtype": "综合类期刊",
+   "learn": [
+    [
+     "摘要",
+     "用一句话分清视觉网络和可编程超表面各自负责什么，再按目标识别、信号检测和视频传输列出验证任务。"
+    ],
+    [
+     "引言",
+     "从移动用户的位置不断变化写起，指出多数可编程超表面仍需人工控制，引出根据位置自动调整波束的需求。"
+    ],
+    [
+     "相关工作",
+     "先肯定已有自适应超表面能执行预设功能，再说明实时通信还需把位置感知、编码更新和传输连起来。"
+    ],
+    [
+     "方法",
+     "沿着相机获取位置、网络生成编码、控制器更新超表面的顺序，写清前一模块的输出怎样成为下一模块的输入。"
+    ],
+    [
+     "实验",
+     "把接收器固定在路径中点和随车移动两种情况并排比较，先看接收能量变化，再用误码率和视频画面验证。"
+    ],
+    [
+     "结论",
+     "回顾视觉定位与波束控制如何构成闭环，以多场景传输实验支撑已验证的能力，把其他应用留作展望。"
+    ]
+   ],
+   "good": [
+    [
+     "摘要",
+     "用一句话分清视觉网络和可编程超表面各自负责什么，再按目标识别、信号检测和视频传输列出验证任务。"
+    ],
+    [
+     "引言",
+     "从移动用户的位置不断变化写起，指出多数可编程超表面仍需人工控制，引出根据位置自动调整波束的需求。"
+    ]
+   ],
+   "examples": {
+    "experiments": {
+     "style": "改变参照",
+     "title": "换一个接收位置检验信号是否跟随小车",
+     "example": "接收器固定在路径中点时，小车驶近，接收能量随之升高，驶离后又下降。将接收器装到小车上后，接收能量在行驶过程中保持较高且相对稳定，符合波束随车移动的预期。",
+     "hint": "如果一种现象有多种解释，可以改变观测位置或参照条件，比较两次测量中最能区分解释的变化。"
+    }
+   },
+   "figs": 0,
+   "review": null,
+   "review_items": 0,
+   "arxiv": ""
+  },
+  {
+   "doi": "10.1038/s41467-024-48421-y",
+   "pmcid": "PMC11519952",
+   "title": "A fully autonomous robotic ultrasound system for thyroid scanning",
+   "author": "Kang Su 等",
+   "venue": "Nature Communications",
+   "year": 2024,
+   "cites": 114,
+   "id": "RV105",
+   "name": "自主超声成像机器人",
+   "short": "RV105",
+   "dir": "运动控制与操作",
+   "desc": "结合视觉定位、力反馈与姿态优化控制机器人的运动，以多项图像质量指标评价系统表现。",
+   "vshort": "Nature Communications",
+   "vtype": "综合类期刊",
+   "learn": [
+    [
+     "摘要",
+     "把定位与姿态调整分成两项工程难题，分别介绍解决思路，最后交代机器人采集图像与人工采集图像的比较。"
+    ],
+    [
+     "引言",
+     "从人工操作需要同时感知、规划和调整动作谈起，逐步说明要让机器人独立完成任务还缺少哪些能力。"
+    ],
+    [
+     "相关工作",
+     "按自主程度梳理已有系统，具体区分谁发出指令、谁执行动作、哪些环节仍需人工监督。"
+    ],
+    [
+     "方法",
+     "先列出末端的六个自由度，再按控制信息来源分配平移和转动任务，解释力反馈、图像特征与优化算法的分工。"
+    ],
+    [
+     "实验",
+     "将居中误差、姿态误差等指标对齐到同一时间轴，结合任务阶段解释曲线何时趋稳、何时重新出现波动。"
+    ],
+    [
+     "结论",
+     "把小尺度和低对比度下的困难与样本尺寸分布联系起来，再列出图像伪影和视频信息尚未纳入的限制。"
+    ]
+   ],
+   "good": [
+    [
+     "摘要",
+     "把定位与姿态调整分成两项工程难题，分别介绍解决思路，最后交代机器人采集图像与人工采集图像的比较。"
+    ],
+    [
+     "引言",
+     "从人工操作需要同时感知、规划和调整动作谈起，逐步说明要让机器人独立完成任务还缺少哪些能力。"
+    ]
+   ],
+   "examples": {
+    "method": {
+     "style": "分配自由度",
+     "title": "从控制信息来源讲清六个自由度的分工",
+     "example": "机器人末端有六个自由度。三个平移自由度中，一个由力反馈调节，另两个依据图像分割结果调整。三个转动自由度则分别由视图切换、贝叶斯优化和图像强度分布决定。",
+     "hint": "多种策略共同控制一个对象时，可以从需要调整的量写起，逐项说明每个量由哪类信息决定。"
+    }
+   },
+   "figs": 0,
+   "review": null,
+   "review_items": 0,
+   "arxiv": ""
   }
  ],
  "rules": {

@@ -8,10 +8,11 @@
 
 ## 论文图样
 
-站内 40 张图样来自 26 篇论文，按原论文的 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 许可使用，图片版权归原权利人。复用时请保留作者、论文、原文链接和许可说明，并标明裁切、格式转换或其他改动。图片详情中的色值和写法提示由落笔整理。
+站内 70 张图样来自 56 篇论文，按原论文的 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 许可使用，图片版权归原权利人。复用时请保留作者、论文、原文链接和许可说明，并标明裁切、格式转换或其他改动。图片详情中的色值和写法提示由落笔整理。
 
 - 首批 16 张图样从论文页面裁切并保存为 WebP，逐图元数据见 [figures.json](content/figures/figures.json)。
 - 首批 9 张材料与能源图样来自期刊提供的整幅图片，按原尺寸转为 WebP，未裁切。第二批 15 张直接取自 PMC 开放存档，保留 JPEG 文件原样。逐图编号和处理说明见 [energy.json](content/figures/energy.json)。
+- 人工智能、电子与通信、机械与制造、环境与气候、生物医学工程的 30 张 JPEG 保留 PMC 开放存档原文件。图号、出处、许可和来源 URL 见 [library.json](content/figures/library.json)。
 - 上述说明适用于 `content/figures/img/`、`prototype/img/`、离线复制脚本 `prototype/assets/offline-images.js` 内的图片及网站截图中的相应图样。页面复制或下载为 PNG 时，会在图片周围添加白边。
 
 | 原作者与论文 | 收录图号 | 处理 |
@@ -42,6 +43,36 @@
 | Zheng Liang 等，[Homogenizing out-of-plane cation composition in perovskite solar cells](https://doi.org/10.1038/s41586-023-06784-0) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC10733143.1/41586_2023_6784_Fig4_HTML.jpg) | 原始 JPEG |
 | Xing Chen 等，[Revealing the role of interfacial water and key intermediates at ruthenium surfaces in the alkaline hydrogen evolution reaction](https://doi.org/10.1038/s41467-023-41030-1) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10468501.1/41467_2023_41030_Fig1_HTML.jpg) | 原始 JPEG |
 | Femke J. M. M. Nijsse 等，[The momentum of the solar energy transition](https://doi.org/10.1038/s41467-023-41971-7) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10582067.1/41467_2023_41971_Fig1_HTML.jpg) | 原始 JPEG |
+| Bernardino Romera-Paredes 等，[Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10794145.1/41586_2023_6924_Fig1_HTML.jpg) | 原始 JPEG |
+| Alhussein Fawzi 等，[Discovering faster matrix multiplication algorithms with reinforcement learning](https://doi.org/10.1038/s41586-022-05172-4) | [图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC9534758.1/41586_2022_5172_Fig2_HTML.jpg) | 原始 JPEG |
+| Chuhan Wu 等，[Communication-efficient federated learning via knowledge distillation](https://doi.org/10.1038/s41467-022-29763-x) | [图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC9018897.1/41467_2022_29763_Fig3_HTML.jpg) | 原始 JPEG |
+| Fabrizio Gilardi 等，[ChatGPT outperforms crowd workers for text-annotation tasks](https://doi.org/10.1073/pnas.2305016120) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10372638.1/pnas.2305016120fig01.jpg) | 原始 JPEG |
+| Logan G. Wright 等，[Deep physical neural networks trained with backpropagation](https://doi.org/10.1038/s41586-021-04223-6) | [图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC8791835.1/41586_2021_4223_Fig3_HTML.jpg) | 原始 JPEG |
+| Li Zheng 等，[Unifying the design space and optimizing linear and nonlinear truss metamaterials by generative modeling](https://doi.org/10.1038/s41467-023-42068-x) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10663604.1/41467_2023_42068_Fig1_HTML.jpg) | 原始 JPEG |
+| H. Zhang 等，[An optical neural chip for implementing complex-valued neural network](https://doi.org/10.1038/s41467-020-20719-7) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC7815828.1/41467_2020_20719_Fig1_HTML.jpg) | 原始 JPEG |
+| Yueyi Yuan 等，[Independent phase modulation for quadruplex polarization channels enabled by chirality-assisted geometric-phase metasurfaces](https://doi.org/10.1038/s41467-020-17773-6) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC7442839.1/41467_2020_17773_Fig1_HTML.jpg) | 原始 JPEG |
+| Amritanand Sebastian 等，[Benchmarking monolayer MoS2 and WS2 field-effect transistors](https://doi.org/10.1038/s41467-020-20732-w) | [图 6](https://pmc-oa-opendata.s3.amazonaws.com/PMC7846590.1/41467_2020_20732_Fig6_HTML.jpg) | 原始 JPEG |
+| Ziyi Zhu 等，[Compensation-free high-dimensional free-space optical communication using turbulence-resilient vector beams](https://doi.org/10.1038/s41467-021-21793-1) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC7955115.1/41467_2021_21793_Fig4_HTML.jpg) | 原始 JPEG |
+| Junqiu Liu 等，[High-yield, wafer-scale fabrication of ultralow-loss, dispersion-engineered silicon nitride photonic circuits](https://doi.org/10.1038/s41467-021-21973-z) | [图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8052462.1/41467_2021_21973_Fig2_HTML.jpg) | 原始 JPEG |
+| Sajjad Abdollahramezani 等，[Electrically driven reprogrammable phase-change metasurface reaching 80% efficiency](https://doi.org/10.1038/s41467-022-29374-6) | [图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC8967895.1/41467_2022_29374_Fig3_HTML.jpg) | 原始 JPEG |
+| Damien Loterie 等，[High-resolution tomographic volumetric additive manufacturing](https://doi.org/10.1038/s41467-020-14630-4) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC7015946.1/41467_2020_14630_Fig1_HTML.jpg) | 原始 JPEG |
+| Bo Peng 等，[Machine learning-enabled constrained multi-objective design of architected materials](https://doi.org/10.1038/s41467-023-42415-y) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10587057.1/41467_2023_42415_Fig1_HTML.jpg) | 原始 JPEG |
+| Aiden A. Martin 等，[Dynamics of pore formation during laser powder bed fusion additive manufacturing](https://doi.org/10.1038/s41467-019-10009-2) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC6491446.1/41467_2019_10009_Fig4_HTML.jpg) | 原始 JPEG |
+| Gaurav Gardi 等，[Microrobot collectives with reconfigurable morphologies, behaviors, and functions](https://doi.org/10.1038/s41467-022-29882-5) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC9043221.1/41467_2022_29882_Fig4_HTML.jpg) | 原始 JPEG |
+| Yaoye Hong 等，[Boundary curvature guided programmable shape-morphing kirigami sheets](https://doi.org/10.1038/s41467-022-28187-x) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8792031.1/41467_2022_28187_Fig1_HTML.jpg) | 原始 JPEG |
+| Haitao Yang 等，[Computational design of ultra-robust strain sensors for soft robot perception and autonomy](https://doi.org/10.1038/s41467-024-45786-y) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10883982.1/41467_2024_45786_Fig1_HTML.jpg) | 原始 JPEG |
+| Rong Tang 等，[Air quality and health co-benefits of China’s carbon dioxide emissions peaking before 2030](https://doi.org/10.1038/s41467-022-28672-3) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8866434.1/41467_2022_28672_Fig1_HTML.jpg) | 原始 JPEG |
+| Xing Yuan 等，[Anthropogenic shift towards higher risk of flash drought over China](https://doi.org/10.1038/s41467-019-12692-7) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC6789133.1/41467_2019_12692_Fig1_HTML.jpg) | 原始 JPEG |
+| Josep G. Canadell 等，[Multi-decadal increase of forest burned area in Australia is linked to climate change](https://doi.org/10.1038/s41467-021-27225-4) | [图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8626427.1/41467_2021_27225_Fig2_HTML.jpg) | 原始 JPEG |
+| Michelle R. McCrystall 等，[New climate models reveal faster and larger increases in Arctic precipitation than previously projected](https://doi.org/10.1038/s41467-021-27031-y) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC8633026.1/41467_2021_27031_Fig4_HTML.jpg) | 原始 JPEG |
+| R. Iestyn Woolway 等，[Phenological shifts in lake stratification under climate change](https://doi.org/10.1038/s41467-021-22657-4) | [图 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC8055693.1/41467_2021_22657_Fig3_HTML.jpg) | 原始 JPEG |
+| Yuchen Zhang 等，[Skilful nowcasting of extreme precipitation with NowcastNet](https://doi.org/10.1038/s41586-023-06184-4) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC10356617.1/41586_2023_6184_Fig4_HTML.jpg) | 原始 JPEG |
+| Yuzhe Yang 等，[The limits of fair medical imaging AI in real-world generalization](https://doi.org/10.1038/s41591-024-03113-4) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC11485237.1/41591_2024_3113_Fig1_HTML.jpg) | 原始 JPEG |
+| Zhengwu Liu 等，[Neural signal analysis with memristor arrays towards high-efficiency brain–machine interfaces](https://doi.org/10.1038/s41467-020-18105-4) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC7447752.1/41467_2020_18105_Fig1_HTML.jpg) | 原始 JPEG |
+| Francis R. Willett 等，[A high-performance speech neuroprosthesis](https://doi.org/10.1038/s41586-023-06377-x) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC10468393.1/41586_2023_6377_Fig4_HTML.jpg) | 原始 JPEG |
+| Yidan Ding 等，[EEG-based brain-computer interface enables real-time robotic hand control at individual finger level](https://doi.org/10.1038/s41467-025-61064-x) | [图 2](https://pmc-oa-opendata.s3.amazonaws.com/PMC12209421.1/41467_2025_61064_Fig2_HTML.jpg) | 原始 JPEG |
+| Byeongmoon Lee 等，[High-performance compliant thermoelectric generators with magnetically self-assembled soft heat conductors for self-powered wearable electronics](https://doi.org/10.1038/s41467-020-19756-z) | [图 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC7684283.1/41467_2020_19756_Fig4_HTML.jpg) | 原始 JPEG |
+| Jin Ge 等，[A bimodal soft electronic skin for tactile and touchless interaction in real time](https://doi.org/10.1038/s41467-019-12303-5) | [图 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC6764954.1/41467_2019_12303_Fig1_HTML.jpg) | 原始 JPEG |
 
 ## 字体与语料
 
