@@ -1,0 +1,96 @@
+"""在项目根目录运行 python tools/check_site.py，离线检查各领域生成的网页。"""
+import hashlib
+import json
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.path = path
+        self.ids = set()
+        self.links = []
+        self.examples = []
+        self.comparison = []
+        self.data = {}
+        self.script = None
+        html = path.read_text(encoding="utf-8")
+        assert "{{" not in html, path
+        self.feed(html)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.add(a["id"])
+        if tag == "script":
+            self.script = a.get("id")
+        if "data-key" in a:
+            self.examples.append(a["data-key"])
+        if "data-example" in a:
+            self.comparison.append(a["data-example"])
+        for key in ("href", "src"):
+            if a.get(key):
+                self.links.append(a[key])
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.script = None
+
+    def handle_data(self, data):
+        if self.script in {"rules", "data"}:
+            self.data[self.script] = json.loads(data)
+
+
+def check_field(directory, field):
+    names = ("abstract", "intro", "related", "method", "experiments", "conclusion")
+    pages = {name: Page(directory / f"{name}.html") for name in (*names, "index", "papers", "figures")}
+    papers = pages["papers"]
+    papers.ids.update("rule=" + key for key in papers.data["rules"])
+    gallery = pages["figures"]
+    figures = gallery.data["data"]
+    keys = [fig["id"] for fig in figures]
+    assert len(keys) == len(set(keys)), gallery.path
+    assert [f["id"] for f in figures if f["featured"]] == field["gallery"], gallery.path
+    gallery.ids.update(keys + ["all"])
+    for fig in figures:
+        gallery.ids.add("cat=" + fig["大类"])
+        gallery.links.append(fig["src"])
+        assert fig["出处"]["DOI"] and fig["配色"] and fig["brief"], fig["id"]
+    for chapter in names:
+        page = pages[chapter]
+        assert page.examples and set(page.examples) <= papers.ids, page.path
+        assert {"p-full", "p-short", "copy", "prompt", "reading"} <= page.ids, page.path
+        if chapter == "intro":
+            assert len(set(page.comparison)) == 3 and set(page.comparison) <= set(page.examples), page.path
+    print(field["name"], sum(len(p.examples) for p in pages.values()), "个范例，", len(field["gallery"]), "张推荐图")
+    return {page.path: page for page in pages.values()}
+
+
+def main():
+    root = Path(__file__).resolve().parents[1]
+    fields = json.loads((root / "content/site.json").read_text(encoding="utf-8"))["fields"]
+    pages = {}
+    for field in fields:
+        pages.update(check_field(root / "prototype" / field["dir"], field))
+    count = 0
+    for path, page in pages.items():
+        for link in page.links:
+            url = urlsplit(link)
+            if url.scheme or url.netloc:
+                continue
+            target = (path.parent / unquote(url.path)).resolve() if url.path else path
+            assert target.is_file(), (path, link)
+            if url.fragment:
+                assert target in pages and unquote(url.fragment) in pages[target].ids, (path, link)
+            if url.query.startswith("v="):
+                digest = hashlib.sha256(target.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+                assert digest.startswith(url.query[2:]), (path, link)
+            count += 1
+    print(f"{len(pages)} 页，{count} 个站内链接与资源引用通过检查。")
+
+
+if __name__ == "__main__":
+    main()

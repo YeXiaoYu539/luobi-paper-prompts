@@ -2,16 +2,16 @@
  "summary": {
   "n": 44,
   "cites_sum": 97547,
-  "cites_median": 776,
+  "cites_median": 774,
   "cites_date": "2026-12-08",
   "cites_source": "OpenAlex",
   "reviews_files": 11,
   "reviews_with_items": 11,
   "review_items": 324,
   "vtype": {
-   "领域期刊": 11,
-   "综合类期刊": 31,
-   "会议": 2
+   "领域期刊": 13,
+   "综合类期刊": 28,
+   "会议": 3
   },
   "dir": {
    "控制与机器人": 4,
@@ -647,7 +647,7 @@
    "author": "Cheng Chi 等",
    "venue": "Robotics: Science and Systems",
    "vshort": "RSS",
-   "vtype": "综合类期刊",
+   "vtype": "会议",
    "year": 2023,
    "cites": 2946,
    "dir": "控制与机器人",
@@ -2170,7 +2170,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-29875-4/MediaObjects/41467_2022_29875_MOESM2_ESM.pdf",
    "review_items": 15,
-   "figs": 0,
+   "figs": 1,
    "learn": [
     [
      "引言",
@@ -2233,7 +2233,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 0,
+   "figs": 3,
    "learn": [
     [
      "引言",
@@ -2290,7 +2290,7 @@
    "author": "Tom Terlouw 等",
    "venue": "Energy & Environmental Science",
    "vshort": "EES",
-   "vtype": "综合类期刊",
+   "vtype": "领域期刊",
    "year": 2022,
    "cites": 814,
    "dir": "能源",
@@ -2491,7 +2491,7 @@
    "author": "Jing Wei 等",
    "venue": "Environmental Science & Technology",
    "vshort": "ES&T",
-   "vtype": "综合类期刊",
+   "vtype": "领域期刊",
    "year": 2022,
    "cites": 419,
    "dir": "环境工程",
@@ -2757,7 +2757,7 @@
    "arxiv": "",
    "review": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-29939-5/MediaObjects/41467_2022_29939_MOESM2_ESM.pdf",
    "review_items": 17,
-   "figs": 0,
+   "figs": 3,
    "learn": [
     [
      "引言",
@@ -2824,7 +2824,7 @@
    "arxiv": "",
    "review": null,
    "review_items": 0,
-   "figs": 0,
+   "figs": 2,
    "learn": [
     [
      "引言",

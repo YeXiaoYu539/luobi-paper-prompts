@@ -1,23 +1,48 @@
-<div class="grid">
-<aside class="rail" aria-label="写作章节">
-  <div class="rail-in">
-    <h4>写作 · 六章</h4>
-    {{RAIL}}
-    {{TOC}}
-    {{RAILFIG}}
+<main class="writing">
+<nav class="chapters" aria-label="写作章节">{{RAIL}}</nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">{{NAME}}</h1>
+    <p>{{QUESTION}}</p>
   </div>
-</aside>
-
-<main>
-{{HERO}}
-
-<section class="card" id="prompt" aria-labelledby="p-title">
-  <div class="card-top">
-    <h2 class="s6" id="p-title">提示词</h2>
-    <div class="seg" role="group" aria-label="版本">
-      <button data-mode="full" aria-pressed="true">完整版</button>
-      <button data-mode="short" aria-pressed="false">一句话版</button>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      {{STYLES}}
     </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction">{{DIRECTIONS}}</select>
+      <select aria-label="按发表类型筛选" id="kind">{{KINDS}}</select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span>{{COMPARE}}</div>
+  <div class="samples">{{SAMPLES}}</div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的{{NAME}}提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
   </div>
   <div class="opts">
     <label class="t">投稿去向</label>
@@ -26,7 +51,7 @@
       <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
       <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
     </div>
-    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
   </div>
   <div class="paper-wrap">
     <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
@@ -38,32 +63,36 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
       <span>复制提示词</span>
     </button>
-    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
   </div>
 </section>
 
-<section class="sec" id="steps">
-  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>{{STEPS_EN}}</i></div>
-  {{STEPS}}
-</section>
 
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
 <section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">{{MS}}</div>
 </section>
-
-{{EXEMPLARS}}
-
 {{FIGSTRIP}}
-
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   {{CHECKS}}
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    {{STEPS}}
+  </details>
 </section>
-
 {{EVIDENCE}}
-
+<div class="write-source">
+  {{PROOF}}
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
 {{PN}}
 </main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制{{NAME}}提示词</button>
 </div>
-<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制{{NAME}}提示词</span></button><a href="#prompt">看全文</a></div>

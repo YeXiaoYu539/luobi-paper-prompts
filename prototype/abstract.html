@@ -11,9 +11,10 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=f216f87c7c">
+<link rel="stylesheet" href="assets/section.css?v=410ca1e688">
 </head>
-<body data-ref="粘贴一两篇目标期刊上你想模仿的论文的摘要">
+<body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的摘要">
 <div class="wrap">
 
 <header class="top">
@@ -27,17 +28,17 @@
       <h5>研究领域</h5>
       <a href="abstract.html" class="on" aria-current="true"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="rcv/abstract.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <a href="energy/abstract.html"><b>材料与能源</b><small>6 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
       <span>自动化<small>筹备中</small></span>
-      <span>能源<small>筹备中</small></span>
       <span>数学<small>筹备中</small></span>
-      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
     </div>
   </details>
   <nav class="mainnav" aria-label="主导航">
-    <a href="abstract.html" class="on" aria-current="page">写作</a>
+    <a href="intro.html" class="on" aria-current="page">写作</a>
     <a href="figures.html" class="fig">图表</a>
     <a href="papers.html">论文库</a>
   </nav>
@@ -47,40 +48,129 @@
   </button>
 </header>
 
-<div class="grid">
-<aside class="rail" aria-label="写作章节">
-  <div class="rail-in">
-    <h4>写作 · 六章</h4>
-    <ol>
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
       <li class="s6 on" aria-current="page"><a href="abstract.html"><span>01</span>摘要</a></li>
       <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
       <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
       <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
       <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
       <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
-    </ol>
-    <nav class="toc" aria-label="本页"><h4>本页</h4><a href="#prompt">提示词</a><a href="#steps">它会做什么</a><a href="#ba">落笔前后</a><a href="#examples">高引论文这样写</a><a href="#check">用完后核对</a><a href="#evidence">写法依据</a></nav>
-    <a class="railfig" href="figures.html"><span class="rf-img"><i style="background-image:url(img/B02_F2.webp)"></i><i style="background-image:url(img/B03_F5.webp)"></i><i style="background-image:url(img/B13_F1.webp)"></i><i style="background-image:url(img/A12_F6.webp)"></i></span><b class="s6">图表 →</b><small>16 张顶刊原图，连同提示词和配色一起复制</small></a>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">摘要</h1>
+    <p>如何让读者一眼看懂你做了什么、发现了什么？</p>
   </div>
-</aside>
-
-<main>
-<section class="hero">
-  <div class="no s9" aria-hidden="true">01</div>
-  <div class="kicker">写作 · 第一章 · ABSTRACT</div>
-  <h1 class="s9">摘要</h1>
-  <p class="lead">摘要最后写。把提示词连同你的论文材料交给智能体，它从正文里<strong>提炼出问题、做法和结果</strong>，写成一段<strong>有数字、有条件</strong>的摘要。</p>
-  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
-  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span><span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></div>
-</section>
-
-<section class="card" id="prompt" aria-labelledby="p-title">
-  <div class="card-top">
-    <h2 class="s6" id="p-title">提示词</h2>
-    <div class="seg" role="group" aria-label="版本">
-      <button data-mode="full" aria-pressed="true">完整版</button>
-      <button data-mode="short" aria-pressed="false">一句话版</button>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="实测效果" aria-pressed="false">实测效果</button><button data-style="核心主张" aria-pressed="false">核心主张</button><button data-style="结果递进" aria-pressed="false">结果递进</button><button data-style="设计动机" aria-pressed="false">设计动机</button>
     </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>生物医学工程</option><option>人工智能</option><option>航空航天</option><option>电子与半导体</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
+  <div class="samples"><article class="sample" data-key="BM03" data-style="实测效果" data-dir="生物医学工程" data-kind="综合类期刊" data-hint="可以把实验条件和比较对象放在关键结果旁边，让读者看出这项改进是在怎样的环境下测得的。">
+  <div class="sample-tag"><b>实测效果</b><span>生物医学工程</span></div>
+  <h3 class="s6">把测试场景和比较对象写进结果</h3>
+  <p class="sample-text">外骨骼的助力参数通常在跑步机上调节。我们让佩戴者在公共场所自然步行，通过行走数据调整助力，并与穿普通鞋时相同步速下的能量消耗进行比较。</p>
+  <a class="sample-source" href="papers.html#BM03" title="Personalizing exoskeleton assistance while walking in the real world"><b>Exoskeleton Personalization</b> <span>Nature · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Exoskeleton Personalization的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把测试场景和比较对象写进结果</h2>
+    <h3>落笔示例</h3><p class="passage">外骨骼的助力参数通常在跑步机上调节。我们让佩戴者在公共场所自然步行，通过行走数据调整助力，并与穿普通鞋时相同步速下的能量消耗进行比较。</p>
+    <h3>原论文怎么写</h3><p>每个结果数字都带误差范围和比较对象（对比普通鞋、标准速度下），并说明是在公共场所一小时自然步行中得到的</p>
+    <h3>用到自己的论文里</h3><p>可以把实验条件和比较对象放在关键结果旁边，让读者看出这项改进是在怎样的环境下测得的。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-022-05191-1" target="_blank" rel="noopener">Personalizing exoskeleton assistance while walking in the real world ↗</a>
+    <span>Patrick Slade 等 · Nature · 2022</span><a href="papers.html#BM03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="AI01" data-style="核心主张" data-dir="人工智能" data-kind="综合类期刊" data-hint="试着把核心贡献写成可以检验的判断，交代它改变了哪项常用条件，以及你用什么证据检验它。">
+  <div class="sample-tag"><b>核心主张</b><span>人工智能</span></div>
+  <h3 class="s6">用一个能验证的判断概括贡献</h3>
+  <p class="sample-text">训练推理模型通常需要人类编写的解题示范。我们考察了模型能否仅凭强化学习发展出推理能力，并通过一系列推理任务评估这种训练方式。</p>
+  <a class="sample-source" href="papers.html#AI01" title="DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"><b>DeepSeek-R1</b> <span>Nature · 2025</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看DeepSeek-R1的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">用一个能验证的判断概括贡献</h2>
+    <h3>落笔示例</h3><p class="passage">训练推理模型通常需要人类编写的解题示范。我们考察了模型能否仅凭强化学习发展出推理能力，并通过一系列推理任务评估这种训练方式。</p>
+    <h3>原论文怎么写</h3><p>“本文”句直接写成一个可检验的主张（纯强化学习即可激发推理、无需人工推理轨迹），并在同一句点明它解决的是上一句的缺口</p>
+    <h3>用到自己的论文里</h3><p>试着把核心贡献写成可以检验的判断，交代它改变了哪项常用条件，以及你用什么证据检验它。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-025-09422-z" target="_blank" rel="noopener">DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning ↗</a>
+    <span>Daya Guo 等 · Nature · 2025</span><a href="papers.html#AI01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="AE01" data-style="结果递进" data-dir="航空航天" data-kind="综合类期刊" data-hint="可以先给出已有方案能够解决的部分，接着说明还剩下多大的问题，让后续发现自然接上来。">
+  <div class="sample-tag"><b>结果递进</b><span>航空航天</span></div>
+  <h3 class="s6">用已解决的部分引出剩下的难题</h3>
+  <p class="sample-text">降低航空需求增速和提高能效均有助于减少航空排放。即使两项措施同时推进，航空业仍需大量替代燃料。燃料的供应能力和成本由此成为减排路径中的关键约束。</p>
+  <a class="sample-source" href="papers.html#AE01" title="Pathways to net-zero emissions from aviation"><b>Net-Zero Aviation</b> <span>Nature Sustainability · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Net-Zero Aviation的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">用已解决的部分引出剩下的难题</h2>
+    <h3>落笔示例</h3><p class="passage">降低航空需求增速和提高能效均有助于减少航空排放。即使两项措施同时推进，航空业仍需大量替代燃料。燃料的供应能力和成本由此成为减排路径中的关键约束。</p>
+    <h3>原论文怎么写</h3><p>两句结果先给“需求与能效最多能减多少”，再用However转到“剩下的必须靠大量昂贵替代燃料”，用转折把主要发现分成两层</p>
+    <h3>用到自己的论文里</h3><p>可以先给出已有方案能够解决的部分，接着说明还剩下多大的问题，让后续发现自然接上来。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41893-022-01046-9" target="_blank" rel="noopener">Pathways to net-zero emissions from aviation ↗</a>
+    <span>Candelaria Bergero 等 · Nature Sustainability · 2023</span><a href="papers.html#AE01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="ED03" data-style="设计动机" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="把原有方案的关键限制和对应的设计改动放在相邻两句中，让读者看到这项设计解决了什么。">
+  <div class="sample-tag"><b>设计动机</b><span>电子与半导体</span></div>
+  <h3 class="s6">把器件瓶颈和改进思路放在一起</h3>
+  <p class="sample-text">无源衍射神经网络能以波的传播完成并行计算，但制造完成后很难调整功能。我们采用数字编码超表面，使衍射网络的节点权重可以在运行中改变。</p>
+  <a class="sample-source" href="papers.html#ED03" title="A programmable diffractive deep neural network based on a digital-coding metasurface array"><b>Metasurface Diffractive DNN</b> <span>Nature Electronics · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Metasurface Diffractive DNN的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把器件瓶颈和改进思路放在一起</h2>
+    <h3>落笔示例</h3><p class="passage">无源衍射神经网络能以波的传播完成并行计算，但制造完成后很难调整功能。我们采用数字编码超表面，使衍射网络的节点权重可以在运行中改变。</p>
+    <h3>原论文怎么写</h3><p>用一句话把已有无源衍射网络&#x27;制成后功能固定&#x27;的缺口点明，紧接着提出可编程方案，转折清楚</p>
+    <h3>用到自己的论文里</h3><p>把原有方案的关键限制和对应的设计改动放在相邻两句中，让读者看到这项设计解决了什么。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41928-022-00719-9" target="_blank" rel="noopener">A programmable diffractive deep neural network based on a digital-coding metasurface array ↗</a>
+    <span>Che Liu 等 · Nature Electronics · 2022</span><a href="papers.html#ED03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的摘要提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
   </div>
   <div class="opts">
     <label class="t">投稿去向</label>
@@ -89,7 +179,7 @@
       <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
       <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
     </div>
-    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
   </div>
   <div class="paper-wrap">
     <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
@@ -101,20 +191,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
       <span>复制提示词</span>
     </button>
-    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
   </div>
 </section>
 
-<section class="sec" id="steps">
-  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
-  <ol class="steps">
-    <li><span class="n s9">壹</span><h3 class="s6">从正文提炼</h3><p>在引言、方法和实验里找出问题、做法、关键设计和最有说服力的结果。</p></li>
-    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>找不到"做了什么"或"结果数字"才问，最多三个问题。</p></li>
-    <li><span class="n s9">叁</span><h3 class="s6">按高引论文的顺序写</h3><p>三句之内亮出本文，缺口写具体，结果写明比较对象和条件。</p></li>
-    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>告诉你改了什么，哪些数字需要你确认。</p></li>
-  </ol>
-</section>
 
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
 <section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">
@@ -139,13 +224,6 @@
   </div>
 </section>
 
-<section class="sec" id="examples">
-  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>
-  <div class="exm"><a class="ex-card" href="papers.html#ME01"><span class="ex-h"><b class="s6">LPBF Keyhole Pores</b><span class="ex-c">被引 589</span></span><span class="ex-v">Nature Communications · 2022 · 机械与制造</span><p>把发现写成&#x27;支持以下假设：(i)(ii)(iii)&#x27;的编号形式，每条都带发生条件（过渡区、后壁中部、坍塌后瞬间）</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#EE01"><span class="ex-h"><b class="s6">Grid-Forming Duality</b><span class="ex-c">被引 887</span></span><span class="ex-v">IEEE TPWRS · 2022 · 电气与电力</span><p>把理论结论拆成 a)–e) 五个对偶点逐一列在摘要里，读者一眼就知道理论具体说了什么</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#ED01"><span class="ex-h"><b class="s6">RRAM Compute-in-Memory Chip</b><span class="ex-c">被引 1,236</span></span><span class="ex-v">Nature · 2022 · 电子与半导体</span><p>把“效率、通用性、精度”三个目标在缺口句和本文句中一一对应，最后一句同时给出三者的量化证据</p><span class="ex-go">看这篇的全部要点 →</span></a></div>
-</section>
-
-
-
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   <ul class="todo">
@@ -153,8 +231,16 @@
     <li><label><input type="checkbox"><span>摘要里说的每件事，正文里都有。</span></label></li>
     <li><label><input type="checkbox"><span>所有【待补】都已填上或删掉。</span></label></li>
   </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">从正文提炼</h3><p>在引言、方法和实验里找出问题、做法、关键设计和最有说服力的结果。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>找不到"做了什么"或"结果数字"才问，最多三个问题。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">按高引论文的顺序写</h3><p>三句之内亮出本文，缺口写具体，结果写明比较对象和条件。</p></li>
+    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>告诉你改了什么，哪些数字需要你确认。</p></li>
+  </ol>
+  </details>
 </section>
-
 <section class="sec" id="evidence">
   <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>44 篇高引论文</em></div>
   <p class="ev-intro">提示词里的规则，对应高引论文摘要里的这些统计。点任意一条，看是哪些论文做到了。</p>
@@ -172,16 +258,21 @@
     <div class="big s9">34<small> / 44</small></div>
     <p>44 篇摘要里，有 34 篇用过没有数字支撑的 superior、state-of-the-art、novel 一类词。本页仍建议<b>最多一两个</b>：公开评审里，摘要被批评的 12 条中有 5 条是<b>声称过度</b>。</p>
   </div>
-  <p class="caveat">样本覆盖机械、电气、电子、通信、人工智能、土木交通、航空航天、生物医学工程、能源、材料、化工、环境等 14 个工科方向，2022 到 2025 年发表，其中 31 篇是 Nature、Science 系列。篇幅中位数：综合类期刊约 165 词，领域期刊约 190 词。</p>
+  <p class="caveat">样本覆盖机械、电气、电子、通信、人工智能、土木交通、航空航天、生物医学工程、能源、材料、化工、环境等 14 个工科方向，2022 到 2025 年发表，其中 28 篇是 Nature、Science 系列。摘要篇幅中位数为综合类期刊 157.5 词，领域期刊 200 词。</p>
 </section>
-
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
 <nav class="pn" aria-label="上一章和下一章">
   <a href="index.html"><small>回到</small><b class="s6">首页</b></a>
   <a class="nx" href="intro.html"><small>下一章</small><b class="s6">引言</b></a>
 </nav>
 </main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制摘要提示词</button>
 </div>
-<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制摘要提示词</span></button><a href="#prompt">看全文</a></div>
 
 <script type="text/plain" id="p-full">
 请帮我修改或重写论文的摘要。
@@ -238,7 +329,8 @@
 3. 需要我确认的地方：全部【待补】，以及你根据材料推断出来、而不是材料里明说的内容。
 </script>
 <script type="text/plain" id="p-short">
-请帮我修改或重写论文摘要。先读我给的材料，找出问题和缺口、本文做法、关键设计、验证方式和最重要的结果数字；只有本文做法或结果数字找不到时才问我，最多三个问题。然后写成一段：前三句之内说出本文做了什么，缺口写具体，结果写明和谁比、在什么条件下，有开源就写在最后。"新颖""最先进"这类词最多一两个，并紧跟数字或条件。数字只能来自我的材料，缺的标【待补】，不要编造。最后列出改动说明和需要我确认的地方。投稿去向：【名称】。材料：【粘贴】
+请根据我的材料撰写或润色摘要，突出研究问题、解决思路和最能说明成效的结果。保留测试条件和比较对象。只使用我给出的事实、数据和文献，关键信息不足时先问我。投稿去向：【名称】。
+我的材料：【粘贴或上传】
 </script>
 
 <footer class="foot">
@@ -247,8 +339,8 @@
 </footer>
 </div>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="assets/section.js"></script>
+<script src="assets/section.js?v=508652765a"></script>
 </body>
 </html>

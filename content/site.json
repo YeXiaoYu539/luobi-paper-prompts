@@ -22,19 +22,41 @@
     {
       "id": "eng",
       "name": "工科通用",
-      "dir": ""
+      "dir": "",
+      "gallery": ["B02_F2","MS02_F1","B03_F5","A11_F1","EN02_F5","B02_F3","MS01_F5","B13_F2","B03_F4","EN01_F1","B12_F2","B05_F8"],
+      "strips": {
+        "intro": ["B02_F2","MS02_F1","A11_F1"],
+        "method": ["EN02_F5","A11_F1","B02_F2"],
+        "experiments": ["B03_F5","MS01_F5","B02_F3"]
+      }
     },
     {
       "id": "rcv",
       "name": "机器人与计算机视觉",
-      "dir": "rcv/"
+      "dir": "rcv/",
+      "gallery": ["B02_F2","B02_FED2","A12_F3","B03_F5","A11_F1","B12_F3","B13_F1","A12_F6","B03_F1","A11_FED2","B12_F7","B02_F3","B03_F4","B05_F8","B12_F2","B13_F2"],
+      "strips": {
+        "intro": ["B02_F2","A11_F1","B13_F1"],
+        "method": ["A11_FED2","A12_F3","B03_F1"],
+        "experiments": ["B02_FED2","B03_F5","B02_F3"]
+      }
+    },
+    {
+      "id": "energy",
+      "name": "材料与能源",
+      "dir": "energy/",
+      "gallery": ["EN02_F5","MS02_F2","EN01_F1","MS01_F1","EN02_F6","MS02_F1","MS01_F5","EN02_F7","MS01_F2"],
+      "strips": {
+        "intro": ["EN02_F5","MS02_F1","MS01_F1"],
+        "method": ["MS01_F2","EN01_F1","EN02_F5"],
+        "experiments": ["EN02_F6","MS01_F5","EN02_F7"]
+      }
     }
   ],
   "soon": [
     "医学",
     "电子信息",
     "自动化",
-    "能源",
     "数学"
   ]
 }

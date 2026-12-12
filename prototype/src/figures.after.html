@@ -1,31 +1,47 @@
-<div class="viewer" id="viewer" hidden>
-  <div class="vback" data-close></div>
-  <article class="vbox" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="v-name">
+<dialog class="viewer" id="viewer" aria-labelledby="v-name">
+  <article class="vbox">
     <div class="vbar">
-      <span class="vidx s6" id="v-idx"></span>
+      <span class="vidx" id="v-idx"></span>
       <button class="vnav" data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button class="vnav" data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-      <button class="vnav" data-close aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button class="vnav" data-close aria-label="关闭" autofocus><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
     <div class="vgrid">
-      <figure class="vplate"><img id="v-img" alt=""><figcaption id="v-src"></figcaption></figure>
+      <figure class="vplate">
+        <button id="v-zoom" aria-label="放大原图" aria-pressed="false"><img id="v-img" alt=""></button>
+        <div class="fig-img-actions">
+          <button data-copy="img">复制图片</button>
+          <button id="zoom-label">放大原图</button>
+        </div>
+        <figcaption id="v-src"></figcaption>
+      </figure>
       <div class="vside">
         <div class="kicker" id="v-cat"></div>
         <h2 class="s6" id="v-name"></h2>
-        <div class="acts">
-          <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
-          <button class="act" data-copy="img"><b class="s6">1</b><span class="s6">复制图片</span><small>给智能体看风格</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
-          <button class="act" data-copy="prompt"><b class="s6">2</b><span class="s6">复制提示词</span><small>告诉它怎么做</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
-          <button class="act" data-copy="pal"><b class="s6">3</b><span class="s6">复制配色</span><small>确切的色值</small><svg class="ci" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg></button>
+        <div class="fig-subhead">
+          <h3 class="s6">配色方案</h3>
+          <button data-copy="pal">复制配色</button>
         </div>
-        <p class="hint" id="hint" role="status">按顺序复制，分三次粘贴到你的智能体，再附上你的内容。</p>
-        <h3 class="vh">配色</h3>
-        <ul class="chips" id="v-pal"></ul>
-        <h3 class="vh">风格要点</h3>
-        <ul class="pts" id="v-style"></ul>
-        <details class="pv"><summary>查看提示词全文</summary><div class="paper" id="v-prompt"></div></details>
+        <details class="fig-picker" id="fig-picker">
+          <summary><span id="chosen-pal"></span><span class="fig-change">换配色</span></summary>
+          <div id="pal-list" role="group" aria-label="选择配色方案"></div>
+        </details>
+        <div id="v-pal" aria-label="点击复制单个色值"></div>
+        <div class="fig-prompt">
+          <div class="fig-subhead">
+            <h3 class="s6">绘图提示词</h3>
+            <button class="copy" data-copy="prompt">复制提示词</button>
+          </div>
+          <div id="v-prompt" class="paper" aria-live="polite"></div>
+        </div>
+        <p class="fig-next">把参考图和提示词发给智能体，再附上你的材料。</p>
+        <details id="style-notes">
+          <summary>原图的设计细节</summary>
+          <ul class="pts" id="v-style"></ul>
+        </details>
       </div>
     </div>
   </article>
-</div>
+  <div id="hint" role="status"></div>
+</dialog>
 <script type="application/json" id="data">{{DATA}}</script>

@@ -13,21 +13,23 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>44</b> 篇<br><sub>高引论文</sub></td>
-    <td align="center"><b>14</b> 个<br><sub>工科方向</sub></td>
-    <td align="center"><b>9.8</b> 万<br><sub>合计被引</sub></td>
-    <td align="center"><b>324</b> 条<br><sub>公开评审意见</sub></td>
-    <td align="center"><b>16</b> 张<br><sub>顶刊原图</sub></td>
+    <td align="center"><b>3</b> 个<br><sub>研究领域</sub></td>
+    <td align="center"><b>74</b> 篇<br><sub>去重论文</sub></td>
+    <td align="center"><b>6</b> 章<br><sub>写作范例</sub></td>
+    <td align="center"><b>421</b> 条<br><sub>公开评审意见</sub></td>
+    <td align="center"><b>25</b> 张<br><sub>论文图样</sub></td>
   </tr>
 </table>
 
-摘要、引言、相关工作、方法、实验、结论，每章一个复制即用的提示词。提示词里的每条规则，都来自对 Nature、Science、IEEE 等期刊和顶会高引论文的逐篇统计，以及公开评审里审稿人最常提的意见。把提示词连同你的材料交给 ChatGPT、Claude、DeepSeek 等智能体，它先读材料，缺什么再问你，然后帮你改好或写好这一章。
+落笔帮你找到可以借鉴的论文写法和图样。选一段喜欢的开头、挑一张合适的图，把简短提示词和自己的材料一起交给常用的智能体，再根据初稿继续修改。
 
-## 一个提示词，改好一章
+## 先看范例，再选写法
 
-选好投稿去向（会议、领域期刊、综合类期刊），点“复制提示词”，把红色虚线处换成你自己的内容即可。
+摘要、引言、相关工作、方法、实验和结论都有中文范例。按写法、研究方向或发表类型筛选，点“看拆解”了解原论文如何组织论证，再点“借鉴这种写法”。页面会把这条建议加入提示词。引言页还能对照同一课题的三种开头。
 
-<p align="center"><img src="docs/images/prompt.jpg" width="820" alt="引言页：提示词卡片，可切换完整版和一句话版，选择投稿去向"></p>
+也可以直接使用通用提示词。默认显示简洁版，可选投稿去向、附上自己的参考论文，或切到详细版。
+
+<p align="center"><img src="docs/images/prompt.jpg" width="820" alt="引言页的范例选择与提示词预览"></p>
 
 ## 落笔前后
 
@@ -35,17 +37,19 @@
 
 <p align="center"><img src="docs/images/before-after.jpg" width="820" alt="落笔前后对比：空泛的开头换成具体场景，模糊的缺口写成具体条件"></p>
 
-## 每条规则都有出处
+## 查阅写法依据
 
-“44 篇里 41 篇明确写出贡献”这样的比例条，点开就能看到是哪些论文做到的；每章还挑了几篇不同方向的高引论文，讲它们这一章是怎么写的。
+例如，工科通用的 44 篇样本中，41 篇在引言里明确写出贡献。点开这条统计就能看到具体论文，进入论文库可继续查看各章写法。
 
-<p align="center"><img src="docs/images/evidence.jpg" width="820" alt="高引论文这样写（Active RIS、DeepSeek-R1、Segment Anything）和写法依据比例条"></p>
+<p align="center"><img src="docs/images/evidence.jpg" width="820" alt="写法依据及对应的论文"></p>
 
 ## 照着顶刊画图
 
-图表页收了 16 张顶刊原图，分示意图、数据图、组合图。点开任意一张，可以把**原图、提示词和配色**一起复制给能生成图片的智能体，用你自己的数据画出同样风格的图。
+图表页收录 11 篇论文的 25 张图样，包含 10 张示意图、10 张数据图、5 张组合图。先看本领域推荐，也可以切到“全部图样”，按任务、图名、论文、方向和配色查找。
 
-<p align="center"><img src="docs/images/figures.jpg" width="820" alt="图表页：16 张顶刊原图的图片墙，每张附配色"></p>
+**图样和配色可以分别选。** 喜欢一张图的布局，可以沿用原配色、从另一张图借用颜色，或让智能体自行搭配。复制图片和提示词到智能体对话框，再附上自己的草图、文字或真实数据。浏览器无法直接复制图片时，页面会尝试下载 PNG。
+
+<p align="center"><img src="docs/images/figures.jpg" width="820" alt="图表页的图样筛选和独立配色选择"></p>
 
 ## 论文库
 
@@ -53,9 +57,17 @@
 
 <p align="center"><img src="docs/images/papers.jpg" width="820" alt="论文库：44 篇论文的统计、期刊分布、筛选和论文卡片"></p>
 
-## 两个领域，手机也好用
+## 三个领域
 
-**工科通用**（默认，44 篇，覆盖机械、电气、电子、通信、人工智能、计算机视觉、控制与机器人、土木与交通、航空航天、生物医学工程、能源、材料、化工、环境 14 个方向）和**机器人与计算机视觉**（37 篇），页眉一键切换，停在同一章。医学、数学等领域筹备中。手机上照样能看、能复制；支持深色模式。
+每个领域都有首页、六章写作页、论文库和图表页。切换领域时可以留在同一章。手机端支持浏览和复制，页面可切换深浅色。
+
+| 领域 | 样本论文 | 写作范例 | 公开评审文件 | 写作与呈现类意见 | 推荐图样 |
+|---|---:|---:|---:|---:|---:|
+| 工科通用（14 个方向） | 44 | 34 | 11 | 324 | 12 |
+| 机器人与计算机视觉 | 37 | 30 | 9 | 127 | 16 |
+| 材料与能源 | 6 | 24 | 2 | 32 | 9 |
+
+“工科通用”和“机器人与计算机视觉”共享 7 篇论文。“材料与能源”复用工科通用中的 3 篇材料论文和 3 篇能源论文，单独汇总统计。按论文编号去重后，全站共 74 篇论文、19 份公开评审文件、421 条写作与呈现类意见。范例和推荐图样也会跨领域复用。
 
 <p align="center"><img src="docs/images/mobile.jpg" width="820" alt="手机版：首页、引言页和图表页"></p>
 
@@ -64,7 +76,7 @@
 ## 怎么用
 
 1. 打开[网站](https://yexiaoyu539.github.io/luobi-paper-prompts/)，在页眉选领域，进入要写的那一章。
-2. 选投稿去向，点“复制提示词”。
+2. 选择写法或直接使用通用提示词，预览后点“复制提示词”。
 3. 连同你的草稿、笔记、数据一起发给你常用的智能体，按它的追问补充信息。
 4. 用页面上的“用完后自己核对”清单检查一遍。
 
@@ -74,12 +86,11 @@
 
 # 开发者说明
 
-目标：做一个按论文章节组织的"提示词手册"网站，帮助科研新手用自己的智能体把论文写好、把图画好。
-当前阶段：已从 37 篇高引论文和 9 份公开评审中提炼出摘要、引言、相关工作、方法、实验、结论六个部分的写作规律，每部分起草了一个提示词，并做了图表页（第一批 16 张图样）和论文库。网站有两个领域：**工科通用**（默认，44 篇高引论文，覆盖 14 个工科方向，11 份公开评审）和**机器人与计算机视觉**（37 篇，9 份公开评审）。每个领域有首页、六个写作章节页和论文库，图表页两个领域共用；页眉的领域菜单可以切换，切换时停在同一章。下一步是用真实稿件测试。
+这是一个静态网站。Python 将章节 Markdown、范例、论文标注统计和图表元数据生成 27 个 HTML 页面。浏览器在本地完成筛选、选择和提示词组合。
 
 ### 网站
 
-网站发布在 GitHub Pages：推送到 `main` 分支后，`.github/workflows/pages.yml` 会把 `prototype/` 里的页面、样式、图片和字体发布出去（不含 `prototype/src/` 和截图）。本地预览直接双击 `prototype/index.html`。
+网站发布在 GitHub Pages：推送到 `main` 分支后，`.github/workflows/pages.yml` 会把 `prototype/` 里的页面、样式、图片和字体发布出去（不含 `prototype/src/` 和截图）。提交前需先生成页面。离线使用时保留整个 `prototype/` 目录，双击 `prototype/index.html`。
 
 目前是测试版：提示词还没有用真实稿件测试；论文库里的一句话介绍和可学之处由智能体整理，还没有逐条人工核对。发现问题欢迎提 issue。
 
@@ -87,15 +98,17 @@
 
 ### 许可
 
-代码以 MIT 发布（`LICENSE`），其余内容以 CC BY 4.0 发布；图表页原图按原论文的 CC BY 4.0 许可使用，版权归原作者；字体按 SIL OFL 1.1。详见 `LICENSE-CONTENT.md`。
+代码以 MIT 发布，本站编写的内容以 CC BY 4.0 发布。图样按原论文的 CC BY 4.0 许可使用，字体按 SIL OFL 1.1 发布。见[内容许可与图片来源](LICENSE-CONTENT.md)。
 
 ### 目录
 
 | 路径 | 内容 | 能否公开 |
 |---|---|---|
-| `content/fields/<领域>/paper/<章节>.md` | 六个章节页的内容：`abstract` 摘要、`intro` 引言、`related` 相关工作、`method` 方法、`experiments` 实验、`conclusion` 结论。每页一个"修改与重写"提示词、它会做什么、核对清单、写法依据、前后对比（中文示例；旧的英文示例在 `content/fields/rcv/paper/_archive/英文示例版/`）。领域 `eng` 是工科通用，`rcv` 是机器人与计算机视觉；页面用的数据写在 ```page、```meters、```notes 等代码块里，```meters 每行第 4 列是规则键 | 可以 |
-| `content/fields/<领域>/papers.json`、`meta.json` | 论文库数据：每篇论文的出处、被引、一句话介绍、可学之处，以及每条写法规则由哪些论文做到（由 `tools/build_papers.py` 从标注和 `meta.json` 生成）；`meta.json` 是本站自写的方向、显示名和一句话介绍 | 可以 |
-| `content/site.json` | 领域列表、筹备中的领域、作者和社交账号、浏览量统计 | 可以 |
+| `content/fields/<领域>/paper/<章节>.md` | 六章提示词、前后对比、自查清单、写法依据。`meters` 每行第 4 列为统计规则键 | 可以 |
+| `content/fields/<领域>/papers.json` | `eng`、`rcv` 根据标注和各自的 `meta.json` 生成。`energy` 使用工科库的材料与能源子集 | 可以 |
+| `content/intro/`、`content/writing/` | 各领域引言与其余五章的中文范例、写作建议、同题开头对照。`tools/showcase.py` 按论文编号关联写法分析和出处 | 可以 |
+| `content/site.json` | 领域、推荐图样、各章配图、作者和社交账号 | 可以 |
+| `tools/build_energy.py` | 从工科论文库和已有标注生成材料与能源论文库，按适用样本重新计算统计 | 可以 |
 | `data/eng/` | 工科通用新增的 37 篇：样本表、引言和章节标注、评审批评整理，以及合并复用的 7 篇后算出的统计（`*_stats.md`、`review_items.csv`） | 可以 |
 | `tools/eng/` | 工科通用的选样（`oa_fields.py`、`selection.json`）、下载（`build_corpus_general.py`、`retry.py`）和合并语料（`merge.py`）脚本 | 可以 |
 | `content/_archive/` | 被替换掉的旧版本（八个分步提示词） | 可以 |
@@ -112,16 +125,14 @@
 | `data/review_notes/` | 9 份评审文件的批评整理（自写概括，不含原文） | 可以 |
 | `data/review_items.csv`、`data/review_stats.md` | 评审批评逐条清单和统计 | 可以 |
 | `data/extract_report.csv` | 文字提取报告 | 可以 |
-| `prototype/index.html`、`prototype/rcv/` | 网站样张：根目录是工科通用，`rcv/` 是机器人与计算机视觉。首页 `index.html`。双击即可在浏览器打开，从这里进入其余各页 | 可以 |
-| `prototype/abstract.html` 等六页 | 写作章节页：摘要、引言、相关工作、方法、实验、结论。写法依据的每一条都能点开看是哪些论文做到 | 可以 |
-| `prototype/papers.html` | 论文库：37 篇论文的出处、被引、可学之处，可按方向、发表类型和写法规则筛选 | 可以 |
-| `prototype/figures.html` | 网站样张：图表页。图片墙 + 详情，可复制图片、提示词、配色；图片已内嵌，双击即可打开 | 可以 |
-| `content/figures/` | 图表页内容：第一批 16 张图的风格要点、配色、提示词（`figures_spec.py` → `build_prompts.py` → `figures.json`、`图样提示词.md`）和图片 `img/` | 可以（图片仅限 CC BY 论文，需署名） |
+| `prototype/`、`prototype/rcv/`、`prototype/energy/` | 分别对应工科通用、机器人与计算机视觉、材料与能源，各自有首页、六章、`papers.html` 和 `figures.html` | 可以 |
+| `content/figures/` | `figures.json` 记录 16 张裁切图，`tags.json` 保存检索标签。`energy.json` 记录 9 张材料与能源图样。`img/` 保存 WebP 图片 | 图片按原许可署名 |
+| `prototype/assets/offline-images.js` | 构建生成的 25 张图样数据，本地直接打开网页时按需加载以复制图片 | 内含原图，按原许可署名 |
 | `figures/初筛候选/` | 从 17 篇 CC 许可论文抽出的 58 张候选图的筛选页 | 仅本地 |
 | `prototype/screenshots/` | 样张的电脑版和手机版截图（旧版截图在 `_archive/`） | 可以 |
 | `docs/images/` | 本说明里的网站截图（截图中的论文原图按原论文的 CC BY 4.0 许可使用） | 可以 |
 | `prototype/assets/`、`prototype/img/`、`prototype/fonts/` | 样式和脚本、图片、裁剪后的标题字体，由生成脚本输出 | 可以 |
-| `prototype/src/`、`tools/build_site.py` | 样张的源文件（`shell.html` 页眉页脚、`section.html` 章节页、`figures.html` 图表页、`site.css` 和各页脚本）和生成脚本（生成九页、裁剪标题字体）。旧模板在 `prototype/src/_archive/`，旧生成脚本在 `tools/_archive/` | 可以 |
+| `prototype/src/`、`tools/build_site.py` | 样张的源文件（`shell.html` 页眉页脚、`section.html` 章节页、`figures.html` 图表页、`site.css` 和各页脚本）和生成脚本（生成三个领域的页面、裁剪标题字体）。旧模板在 `prototype/src/_archive/`，旧生成脚本在 `tools/_archive/` | 可以 |
 | `tools/extract_figures.py`、`tools/palette.py`、`tools/contact.py` | 从论文 PDF 裁出图片、提取配色、拼缩略总览 | 可以 |
 | `tests/intro_smoke/`、`tests/sections_smoke/` | 试跑用的自写样稿、提示词和模型输出 | 可以 |
 | `tools/` | 选样下载、文字提取、标注校验（`check_annotations.py`、`check_sections.py`）、汇总统计（`summarize_*.py`）脚本 | 可以 |
@@ -129,11 +140,26 @@
 | `corpus/reviews/`、`corpus/reviews_text/` | 公开的同行评议文件及其文字 | **不可以，仅本地分析** |
 | `corpus/text/`、`corpus/intro/` | 提取出的全文和"摘要+引言"文字 | **不可以，仅本地分析** |
 
-`corpus/` 已写入 `.gitignore`。对外发布的是统计规律、自己写的例子，以及 CC BY 许可论文里的原图（注明作者、出处和许可，标明"从原文裁切"）。不发布原文、非 CC BY 论文的图和评审文件。
+`corpus/` 已写入 `.gitignore`。公开内容包括自写示例、结构标注、统计、评审意见概括和标明出处的图样。论文原文与完整评审文件保留在本地。
 
-### 重新生成
+### 从已有内容重新生成网站
 
+在项目根目录执行。准备一个字体目录，放入 `SourceHanSerifCN-SemiBold.otf`、`SourceHanSerifCN-Heavy.otf` 和原字体的 `LICENSE.txt`。将最后一个参数替换为该目录的实际路径。
+
+```sh
+python -m pip install pillow fonttools brotli
+python tools/build_energy.py
+python tools/build_site.py . prototype/src "思源宋体目录"
+python tools/check_site.py
 ```
+
+生成器会核对各章统计与 `papers.json` 是否一致，输出三个领域的页面、共用资源和离线复制图片脚本。仅更新范例、页面或样式时，可直接运行最后两条命令。最后一步离线检查范例与论文的对应关系、图样、站内链接和资源版本。
+
+### 从原始语料重建论文库（可选）
+
+以下操作需要本地论文原文和已有的结构标注。重新下载会更新样本表，引用量可能与本仓库快照不同。
+
+```sh
 python tools/build_corpus.py .      # 核实元数据并下载，只用标准库
 pip install pymupdf
 python tools/extract_text.py .      # 提取文字
@@ -150,11 +176,13 @@ python tools/summarize_sections.py .       # 生成五个部分的汇总表和�
 
 论文库里的一句话介绍是自写的；可学之处来自智能体的标注，没有逐条人工核对，页面上已注明。生成章节页时会核对每条比例条的篇数与 `papers.json` 一致，不一致就报错。
 
-样张的标题字体是思源宋体的裁剪版。重新生成需要 `pip install fonttools brotli`，并自行下载思源宋体 CN 的 SemiBold 和 Heavy 两个字重：
+工科合并脚本使用 `data/eng/` 中的标注与 `corpus/eng/intro/`、`corpus/eng/text/` 中的提取文本，并重新生成 `corpus/eng_merged/`。先准备好这些输入，再执行以下步骤。两个主论文库的构建脚本都会读取 `figures.json` 和同目录的 `energy.json`。
 
-```
+```sh
 python tools/build_papers.py . content/fields/rcv/meta.json content/fields/rcv/papers.json content/figures/figures.json
-python tools/eng/merge.py .                                         # 工科通用：先组装合并语料（需要本地 corpus/eng）
+python tools/eng/merge.py .
+python tools/summarize_reviews.py corpus/eng_merged
 python tools/build_papers.py corpus/eng_merged content/fields/eng/meta.json content/fields/eng/papers.json content/figures/figures.json
-python tools/build_site.py . prototype/src <思源宋体所在目录>      # 生成两个领域的全部页面，另需 pip install pillow
+python tools/build_energy.py
+python tools/build_site.py . prototype/src "思源宋体目录"
 ```

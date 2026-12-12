@@ -1,33 +1,34 @@
-<main>
-<section class="ph">
-  <div class="kicker">图表 · FIGURES</div>
-  <h1 class="s9">照着顶刊画图</h1>
-  <p class="lead">挑一张喜欢的顶刊原图，把<strong>图</strong>、<strong>提示词</strong>和<strong>配色</strong>一起交给你的智能体，用你自己的数据画出同样风格的图。</p>
-  <div class="stats">
-    <div><b class="s9">{{N}}</b><span>张顶刊原图，从论文原文裁切</span></div>
-    <div><b class="s9">{{N_CAT}}<small>类</small></b><span>示意图、数据图、组合图</span></div>
-    <div><b class="s9">{{N_SRC}}<small>篇</small></b><span>出自 {{SRC_VENUES}}</span></div>
-    <div><b class="s9">3<small>样</small></b><span>每张都能复制图片、提示词和配色</span></div>
+<main class="figures">
+  <section class="fig-head" aria-labelledby="fig-title">
+    <div>
+      <h1 class="s9" id="fig-title">科研图表</h1>
+      <p>选一张图参考布局。配色可以沿用原图，也可以从其他图中挑。</p>
+    </div>
+    <label class="fig-search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" id="fig-search" aria-label="搜索绘图任务、图名或论文" placeholder="搜任务、图名或论文，如{{SEARCH_EXAMPLE}}">
+    </label>
+  </section>
+
+  <div class="fig-scope" role="group" aria-label="选择图样范围">
+    <button data-scope="featured">本领域推荐 <span id="featured-count"></span></button>
+    <button data-scope="all">全部图样 <span>{{N}}</span></button>
   </div>
-</section>
-
-<div class="filters">
-  <div class="seg" id="seg" role="group" aria-label="按类别筛选"></div>
-  <div class="seg" id="seg2" role="group" aria-label="按方向筛选"></div>
-  <span class="fhint">点开任意一张，复制图片、提示词和配色。需要能生成文件的智能体。</span>
-</div>
-<section class="gallery" id="gallery" aria-live="polite"></section>
-<p class="pnote" id="gempty" hidden>这个组合下还没有收录的图。</p>
-
-<section class="sec" id="how">
-  <div class="sec-h"><h2 class="s6">怎么用</h2><i>FOUR STEPS</i></div>
-  <ol class="steps">
-    <li><span class="n s9">壹</span><h3 class="s6">挑一张图</h3><p>按类别找到风格最接近你想要的那一张。示意图交付 PPT，数据图交付图片。</p></li>
-    <li><span class="n s9">贰</span><h3 class="s6">复制三样</h3><p>图片给智能体看风格，提示词告诉它怎么做，配色给出确切的色值。</p></li>
-    <li><span class="n s9">叁</span><h3 class="s6">附上你的内容</h3><p>数据图附上数据，示意图写清有哪些模块、怎么连接。它只学风格，不照搬内容。</p></li>
-    <li><span class="n s9">肆</span><h3 class="s6">用大白话改</h3><p>“字大一点”“换成两列”，直接说，让它改好重新交付。</p></li>
-  </ol>
-  <p class="caveat">配色由程序从原图提取后人工核对，是建议色值，不代表原作者声明的配色。原图仅作风格参考，请勿直接放进你的论文。</p>
-</section>
-<p class="caveat">本页原图只收录 CC BY 许可的论文，从原文裁切、未作其他修改，版权归原作者，出处见每张图。</p>
+  <div class="fig-tools">
+    <div class="fig-types" id="seg" role="group" aria-label="按类别筛选"></div>
+    <div class="fig-refine">
+      <select id="seg2" aria-label="按研究方向筛选"><option value="">全部方向</option></select>
+      <select id="fig-tone" aria-label="按配色筛选"><option value="">全部配色</option></select>
+    </div>
+    <div class="fig-results">
+      <span role="status" id="gcount"></span>
+      <button id="fig-reset" hidden>清除筛选</button>
+    </div>
+  </div>
+  <section class="gallery" id="gallery" aria-label="科研图样"></section>
+  <div id="gempty" hidden>
+    <p>没有找到匹配的图样。</p>
+    <button id="fig-all">查看全部图样</button>
+  </div>
+  <p class="caveat">图样来自 {{N_SRC}} 篇论文，作者、原文链接和许可见各图详情。色值由落笔整理，供绘图时参考。</p>
 </main>

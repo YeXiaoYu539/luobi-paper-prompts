@@ -13,7 +13,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, "data", "annotations_sections", "*.
 
 def venue(cid):
     v = meta[cid]["发表处"]
-    if any(k in v for k in ("Nature", "Science")): return "综合类期刊"
+    if v.startswith(("Nature", "Science")): return "综合类期刊"
     if any(k in v for k in ("Conference", "Robotics: Science and Systems", "International Conference")): return "会议"
     return "领域期刊"
 

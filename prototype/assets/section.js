@@ -1,95 +1,267 @@
-(function(){
-  var $=function(id){return document.getElementById(id)};
-  var raw={full:$('p-full').textContent.replace(/^\n+|\s+$/g,''),short:$('p-short').textContent.replace(/^\n+|\s+$/g,'')};
-  var st={mode:'full',venue:null,ref:false};
-  var paper=$('paper'),more=$('more'),hint=$('hint'),stamp=$('stamp');
-  var HINT=hint.textContent;
-  var V_FULL=/【期刊或会议的名称[^】]*】/, V_SHORT=/投稿去向：【名称】/, REF=/参考论文：【[^】]*】\n/;
-  var FILL='\u0001',END='\u0002';
+(function () {
+  const $ = id => document.getElementById(id);
+  const cards = [...document.querySelectorAll('.sample')];
+  const direction = $('direction');
+  const kind = $('kind');
+  const reading = $('reading');
+  const prompt = $('prompt');
+  const paper = $('paper');
+  const hint = $('hint');
+  const help = hint.textContent;
+  const short = $('p-short').textContent.trim();
+  const full = $('p-full').textContent.trim();
+  const batch = 3;
+  let style = '';
+  let expanded = false;
+  let selected = null;
+  let fromComparison = false;
+  let examining = null;
+  let mode = 'short';
+  let venue = '';
+  let open = false;
+  let statusTimer;
 
-  function build(mark){
-    var t=raw[st.mode];
-    var v=st.venue?(mark?FILL+st.venue+END:st.venue):null;
-    if(st.mode==='full'){
-      if(v)t=t.replace(V_FULL,v);
-      t=t.replace(REF,st.ref?'参考论文：【'+document.body.getAttribute('data-ref')+'】\n':'');
-    }else if(v){t=t.replace(V_SHORT,'投稿去向：'+v);}
-    return t;
+  function press(selector, active) {
+    document.querySelectorAll(selector).forEach(button => {
+      button.setAttribute('aria-pressed', String(button === active));
+    });
   }
-  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
-  function render(){
-    var lines=build(true).split('\n'),html='';
-    for(var i=0;i<lines.length;i++){
-      var l=lines[i],c='ln';
-      if(/^第.步：/.test(l))c+=' h';
-      else if(/^(结构|表达|底线|我的材料)$/.test(l))c+=' sub';
-      else if(/^\s+-\s/.test(l))c+=' i2';
-      else if(/^\d+\.\s/.test(l))c+=' i1';
-      var h=esc(l).replace(/【[^】]*】/g,function(m){return /^【(待补|引用)/.test(m)?m:'<span class="slot">'+m+'</span>'})
-        .replace(new RegExp(FILL+'([^'+END+']*)'+END,'g'),'<span class="filled">$1</span>');
-      html+='<div class="'+c+'">'+(h||'&nbsp;')+'</div>';
+
+  function filter() {
+    let count = 0;
+    for (const card of cards) {
+      const match = (!style || card.dataset.style === style)
+        && (!direction.value || direction.value === card.dataset.dir)
+        && (!kind.value || kind.value === card.dataset.kind);
+      if (match) count++;
+      card.hidden = !match || (!expanded && count > batch);
     }
-    paper.innerHTML=html;
-    var isShort=st.mode==='short';
-    if(isShort){paper.setAttribute('data-collapsed','false');more.style.display='none';}
-    else{more.style.display='';paper.setAttribute('data-collapsed',String(!st.open));$('toggle').textContent=st.open?'收起':'展开全文';more.classList.toggle('open',!!st.open);}
-    $('ref-wrap').style.display=isShort?'none':'';
+    $('shown').textContent = count ? count + ' 个写作范例' : '没有符合条件的范例';
+    $('browse-more').hidden = count <= batch;
+    $('browse-more').textContent = expanded ? '收起范例 ↑' : '查看其余 ' + (count - batch) + ' 个范例 ↓';
+    $('clear-filters').hidden = !style && !direction.value && !kind.value;
   }
-  function press(group,attr,val){
-    [].forEach.call(document.querySelectorAll('['+attr+']'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val))});
+
+  function applyFilters() {
+    expanded = false;
+    filter();
   }
-  document.addEventListener('click',function(e){
-    var li=e.target.closest('.meters li.has');
-    if(li&&!e.target.closest('a')){li.classList.toggle('open');li.setAttribute('aria-expanded',li.classList.contains('open'));return;}
-    var b=e.target.closest('button');if(!b)return;
-    if(b.dataset.mode){st.mode=b.dataset.mode;press(0,'data-mode',st.mode);render();}
-    else if(b.dataset.venue){st.venue=st.venue===b.dataset.venue?null:b.dataset.venue;press(0,'data-venue',st.venue);render();}
-    else if(b.id==='toggle'){st.open=!st.open;render();if(!st.open)paper.scrollIntoView({block:'start'});}
-    else if(b.id==='ev-more'){var m=$('meters');m.classList.toggle('all');b.textContent=m.classList.contains('all')?'收起':b.getAttribute('data-label');}
-    else if(b.id==='copy'||b.id==='dock-copy'){copy();}
+
+  document.querySelector('.styles').addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    style = button.dataset.style;
+    press('.styles button', button);
+    applyFilters();
   });
-  $('ref').addEventListener('change',function(){st.ref=this.checked;render();});
+  direction.addEventListener('change', applyFilters);
+  kind.addEventListener('change', applyFilters);
+  $('clear-filters').addEventListener('click', () => {
+    direction.value = kind.value = '';
+    document.querySelector('.styles button').click();
+  });
+  $('browse-more').addEventListener('click', () => {
+    expanded = !expanded;
+    filter();
+    if (!expanded) $('examples').scrollIntoView();
+    else cards.filter(card => !card.hidden)[batch]?.querySelector('.analyze').focus({preventScroll:true});
+  });
 
-  function done(ok){
-    if(ok){stamp.classList.remove('on');void stamp.offsetWidth;stamp.classList.add('on');hint.textContent='已复制。粘贴到你的智能体，把红色虚线处换成你的材料。';}
-    else{
-      st.open=true;render();
-      var r=document.createRange();r.selectNodeContents(paper);var s=getSelection();s.removeAllRanges();s.addRange(r);
-      hint.textContent='这个浏览器不允许自动复制。全文已选中，请长按或按 Ctrl+C 复制。';
+  function build() {
+    const reference = $('ref').checked ? '参考论文：【' + document.body.dataset.ref + '】' : '';
+    const idea = selected ? '写法参考（' + (fromComparison ? selected.dataset.style : selected.querySelector('.sample-source b').textContent) +
+      '）：' + selected.dataset.hint + '请按我的研究灵活取舍。' : '';
+    if (mode === 'full') {
+      const detail = full.replace(/投稿去向：【[^】]*】/, venue ? '投稿去向：' + venue : '投稿去向：【如有目标期刊或会议，请填写】')
+        .replace(/参考论文：【[^】]*】\n/, reference ? reference + '\n' : '');
+      return [idea, detail].filter(Boolean).join('\n\n');
     }
-    clearTimeout(done.t);done.t=setTimeout(function(){hint.textContent=HINT},6000);
-  }
-  function legacy(text){
-    var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
-    ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,text.length);
-    var ok=false;try{ok=document.execCommand('copy')}catch(_){}
-    document.body.removeChild(ta);return ok;
-  }
-  function copy(){
-    var text=build(false);
-    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(legacy(text))});}
-    else done(legacy(text));
+    const base = short.replace(/投稿去向：【名称】。?/, '').replace(/(?:我的)?材料：【[^】]*】\s*$/, '').trim();
+    return [base, idea, venue && '投稿去向：' + venue, reference, '我的材料：【粘贴或上传】'].filter(Boolean).join('\n');
   }
 
-  var q=location.hash;                      /* 仅用于截图预览：#dark #open #short #venue */
-  if(/dark/.test(q))document.documentElement.setAttribute('data-theme','dark');
-  if(/who/.test(q)){var w=document.querySelector('.meters li.has');if(w)w.classList.add('open');}
-  if(/open/.test(q))st.open=true;
-  if(/short/.test(q)){st.mode='short';press(0,'data-mode','short');}
-  if(/venue/.test(q)){st.venue='领域期刊';press(0,'data-venue','领域期刊');}
-  if(/all/.test(q)&&$('meters'))$('meters').classList.add('all');
-  render();
-  /* 手机：提示词卡片不在视野里时，底部显示复制条 */
-  var dock=$('dock'),card=document.getElementById('prompt');
-  if(dock&&card&&window.IntersectionObserver){
-    new IntersectionObserver(function(es){var v=es[0].isIntersecting||es[0].boundingClientRect.top>0;dock.classList.toggle('on',!v);}).observe(card);
+  function render() {
+    clearTimeout(statusTimer);
+    hint.textContent = help;
+    $('stamp').classList.remove('on');
+    $('choice').hidden = !selected;
+    $('picked').textContent = selected ? (fromComparison ? selected.dataset.style + '开头' : selected.querySelector('h3').textContent) : '';
+    for (const card of cards) {
+      const chosen = selected === card;
+      const button = card.querySelector('.adopt');
+      button.setAttribute('aria-pressed', String(chosen));
+      button.textContent = chosen ? '已选用 ✓' : '借鉴这种写法';
+      card.classList.toggle('chosen', chosen);
+    }
+    paper.replaceChildren();
+    for (const line of build().split('\n')) {
+      const row = document.createElement('div');
+      row.className = 'ln';
+      if (/^第.步：/.test(line)) row.classList.add('h');
+      if (/^(结构|表达|底线|我的材料)$/.test(line)) row.classList.add('sub');
+      if (line.startsWith('写法参考')) row.classList.add('idea');
+      for (const part of line.split(/(【[^】]*】)/)) {
+        if (!part.startsWith('【')) row.append(part);
+        else {
+          const slot = document.createElement('span');
+          slot.className = 'slot';
+          slot.textContent = part;
+          row.append(slot);
+        }
+      }
+      paper.append(row);
+    }
+    paper.dataset.collapsed = String(mode === 'full' && !open);
+    $('more').hidden = mode !== 'full';
+    $('more').classList.toggle('open', open);
+    $('toggle').textContent = open ? '收起' : '展开全文';
+    $('toggle').setAttribute('aria-expanded', String(open));
+    $('dock-copy').textContent = selected ? '复制所选写法' : '复制提示词';
   }
-  /* 电脑：左栏本页目录随滚动高亮 */
-  var toc=[].slice.call(document.querySelectorAll('.toc a'));
-  if(toc.length){
-    var secs=toc.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))}).filter(Boolean),tk=0;
-    function spy(){tk=0;var cur=secs[0];secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*0.3)cur=s;});
-      toc.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id)});}
-    addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(spy);},{passive:true});spy();
+
+  function choose(card, comparisonChoice = false) {
+    selected = card;
+    fromComparison = comparisonChoice;
+    render();
+    prompt.focus({preventScroll:true});
+    prompt.scrollIntoView({block:'start'});
+  }
+
+  for (const card of cards) {
+    card.querySelector('.adopt').addEventListener('click', () => choose(card));
+    card.querySelector('.analyze').addEventListener('click', () => {
+      examining = card;
+      $('reading-body').replaceChildren(card.querySelector('template').content.cloneNode(true));
+      reading.showModal();
+      reading.scrollTop = 0;
+    });
+  }
+  for (const dialog of document.querySelectorAll('.writing dialog')) {
+    dialog.querySelector('.dismiss').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right ||
+          event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+  }
+  const comparison = $('compare');
+  if (comparison) {
+    document.querySelector('.compare-open').addEventListener('click', () => comparison.showModal());
+    comparison.querySelectorAll('[data-example]').forEach(button => {
+      button.addEventListener('click', () => {
+        comparison.close();
+        choose(cards.find(card => card.dataset.key === button.dataset.example), true);
+      });
+    });
+  }
+  $('reading-choose').addEventListener('click', () => {
+    reading.close();
+    choose(examining);
+  });
+  document.querySelector('.skip-examples').addEventListener('click', event => {
+    event.preventDefault();
+    mode = 'short';
+    press('[data-mode]', document.querySelector('[data-mode="short"]'));
+    choose(null);
+  });
+  $('change-example').addEventListener('click', () => {
+    document.querySelector('.styles button').focus({preventScroll:true});
+    $('examples').scrollIntoView();
+  });
+  $('remove-example').addEventListener('click', () => choose(null));
+  $('ref').addEventListener('change', render);
+  document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+    mode = button.dataset.mode;
+    press('[data-mode]', button);
+    render();
+  }));
+  document.querySelectorAll('[data-venue]').forEach(button => button.addEventListener('click', () => {
+    venue = venue === button.dataset.venue ? '' : button.dataset.venue;
+    press('[data-venue]', venue ? button : null);
+    render();
+  }));
+  $('toggle').addEventListener('click', () => {
+    open = !open;
+    render();
+    if (!open) prompt.scrollIntoView();
+  });
+
+  async function copy() {
+    const text = build();
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch {
+      const input = document.createElement('textarea');
+      input.value = text;
+      input.style.cssText = 'position:fixed;opacity:0';
+      document.body.append(input);
+      input.select();
+      try { copied = document.execCommand('copy'); } catch {}
+      input.remove();
+    }
+    if (copied) {
+      $('stamp').classList.remove('on');
+      void $('stamp').offsetWidth;
+      $('stamp').classList.add('on');
+      hint.textContent = '提示词已复制。把它和你的材料一起发给智能体。';
+      $('dock-copy').textContent = '已复制 ✓';
+    } else {
+      open = true;
+      render();
+      prompt.scrollIntoView();
+      const range = document.createRange();
+      range.selectNodeContents(paper);
+      getSelection().removeAllRanges();
+      getSelection().addRange(range);
+      hint.textContent = '全文已选中，请长按或按 Ctrl+C 复制。';
+    }
+    clearTimeout(statusTimer);
+    statusTimer = setTimeout(() => {
+      hint.textContent = help;
+      $('dock-copy').textContent = selected ? '复制所选写法' : '复制提示词';
+    }, 4500);
+  }
+  $('copy').addEventListener('click', copy);
+  $('dock-copy').addEventListener('click', copy);
+
+  const meters = $('meters');
+  function toggleMeter(item) {
+    item.classList.toggle('open');
+    item.setAttribute('aria-expanded', String(item.classList.contains('open')));
+  }
+  meters.addEventListener('click', event => {
+    const item = event.target.closest('li.has');
+    if (item && !event.target.closest('a')) toggleMeter(item);
+  });
+  meters.addEventListener('keydown', event => {
+    if (event.target.matches('li.has') && ['Enter', ' '].includes(event.key)) {
+      event.preventDefault();
+      toggleMeter(event.target);
+    }
+  });
+  $('ev-more')?.addEventListener('click', event => {
+    const all = meters.classList.toggle('all');
+    event.target.textContent = all ? '收起' : event.target.dataset.label;
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      const show = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
+      $('dock').hidden = !show;
+      $('dock').classList.toggle('on', show);
+    }).observe(prompt);
+  }
+  filter();
+  render();
+  const hash = location.hash;
+  if (hash.includes('dark')) document.documentElement.dataset.theme = 'dark';
+  if (hash.includes('who')) toggleMeter(meters.querySelector('li.has'));
+  if (hash.includes('all')) meters.classList.add('all');
+  if (hash.includes('venue')) document.querySelector('[data-venue="领域期刊"]').click();
+  if (hash.includes('open')) {
+    document.querySelector('[data-mode="full"]').click();
+    $('toggle').click();
   }
 })();

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验 · 材料与能源 · 落笔 论文提示词手册</title>
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta name="description" content="整理材料实验与能源评估的对照、测试条件、不确定性和机理证据。">
+<meta property="og:title" content="实验 · 材料与能源 · 落笔 论文提示词手册">
+<meta property="og:description" content="整理材料实验与能源评估的对照、测试条件、不确定性和机理证据。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
+<link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
+<link rel="stylesheet" href="../assets/section.css?v=410ca1e688">
+</head>
+<body class="wide write-page" data-ref="粘贴目标期刊上你喜欢的结果与讨论段落">
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="index.html" aria-label="落笔 首页">
+    <span class="seal s9" aria-hidden="true">落<br>笔</span>
+    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
+  </a>
+  <details class="field">
+    <summary aria-label="切换研究领域">材料与能源<small>6 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
+    <div class="fmenu">
+      <h5>研究领域</h5>
+      <a href="../experiments.html"><b>工科通用</b><small>44 篇论文</small></a>
+      <a href="../rcv/experiments.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <a href="../energy/experiments.html" class="on" aria-current="true"><b>材料与能源</b><small>6 篇论文</small></a>
+      <h5>筹备中</h5>
+      <span>医学<small>筹备中</small></span>
+      <span>电子信息<small>筹备中</small></span>
+      <span>自动化<small>筹备中</small></span>
+      <span>数学<small>筹备中</small></span>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+    </div>
+  </details>
+  <nav class="mainnav" aria-label="主导航">
+    <a href="intro.html" class="on" aria-current="page">写作</a>
+    <a href="figures.html" class="fig">图表</a>
+    <a href="papers.html">论文库</a>
+  </nav>
+  <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+  <button class="theme" id="theme" aria-label="切换深色或浅色">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+  </button>
+</header>
+
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
+      <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
+      <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
+      <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
+      <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
+      <li class="s6 on" aria-current="page"><a href="experiments.html"><span>05</span>实验</a></li>
+      <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">实验</h1>
+    <p>如何让实验数据回答你提出的问题？</p>
+  </div>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="呈现反例" aria-pressed="false">呈现反例</button><button data-style="预测与验证" aria-pressed="false">预测与验证</button><button data-style="独立复核" aria-pressed="false">独立复核</button><button data-style="条件反转" aria-pressed="false">条件反转</button>
+    </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>材料</option><option>能源</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
+  <div class="samples"><article class="sample" data-key="MS03" data-style="呈现反例" data-dir="材料" data-kind="综合类期刊" data-hint="遇到与预期相反的结果时，可以先点明偏差出现在哪里，再检查它是否集中在某类样本中。">
+  <div class="sample-tag"><b>呈现反例</b><span>材料</span></div>
+  <h3 class="s6">把预测排序与实测排序相反的样品写出来</h3>
+  <p class="sample-text">首轮筛选中，模型预测 A3 的热膨胀系数在该组中最高，实测值却最低。进一步按合金体系检查学习曲线时，我们发现含铜体系的预测误差并未随迭代持续下降。</p>
+  <a class="sample-source" href="papers.html#MS03" title="Machine learning–enabled high-entropy alloy discovery"><b>ML High-Entropy Alloys</b> <span>Science · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看ML High-Entropy Alloys的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把预测排序与实测排序相反的样品写出来</h2>
+    <h3>落笔示例</h3><p class="passage">首轮筛选中，模型预测 A3 的热膨胀系数在该组中最高，实测值却最低。进一步按合金体系检查学习曲线时，我们发现含铜体系的预测误差并未随迭代持续下降。</p>
+    <h3>原论文怎么写</h3><p>坦白展示首轮预测与实测相反（A3预测最高、实测最低）以及含铜体系学习曲线不下降，并用数据分布解释原因。</p>
+    <h3>用到自己的论文里</h3><p>遇到与预期相反的结果时，可以先点明偏差出现在哪里，再检查它是否集中在某类样本中。</p>
+    <div class="original"><a href="https://doi.org/10.1126/science.abo4940" target="_blank" rel="noopener">Machine learning–enabled high-entropy alloy discovery ↗</a>
+    <span>Ziyuan Rao 等 · Science · 2022</span><a href="papers.html#MS03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="EN01" data-style="预测与验证" data-dir="能源" data-kind="综合类期刊" data-hint="可把前一项结果引出的解释写成具体预测，再说明后续测量能从哪个角度检验这项预测。">
+  <div class="sample-tag"><b>预测与验证</b><span>能源</span></div>
+  <h3 class="s6">把计算给出的机理解释变成可检验的预测</h3>
+  <p class="sample-text">同位素标记实验显示晶格氧参与了析氧反应。计算进一步预测，反应的决速步骤可能发生变化。为检验这一预测，我们考察了反应速率对 pH 的依赖性和氘同位素效应。</p>
+  <a class="sample-source" href="papers.html#EN01" title="Activating lattice oxygen in NiFe-based (oxy)hydroxide for water electrolysis"><b>NiFe Lattice Oxygen</b> <span>Nature Communications · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看NiFe Lattice Oxygen的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">把计算给出的机理解释变成可检验的预测</h2>
+    <h3>落笔示例</h3><p class="passage">同位素标记实验显示晶格氧参与了析氧反应。计算进一步预测，反应的决速步骤可能发生变化。为检验这一预测，我们考察了反应速率对 pH 的依赖性和氘同位素效应。</p>
+    <h3>原论文怎么写</h3><p>机理部分先用同位素实验证明晶格氧参与，再用DFT预测决速步变化，接着设计pH依赖与氘同位素实验去验证预测，计算与实验交替推进</p>
+    <h3>用到自己的论文里</h3><p>可把前一项结果引出的解释写成具体预测，再说明后续测量能从哪个角度检验这项预测。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-022-29875-4" target="_blank" rel="noopener">Activating lattice oxygen in NiFe-based (oxy)hydroxide for water electrolysis ↗</a>
+    <span>Zuyun He 等 · Nature Communications · 2022</span><a href="papers.html#EN01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="MS02" data-style="独立复核" data-dir="材料" data-kind="综合类期刊" data-hint="同一结果有多种核实途径时，写清每项验证的依据和来源，让读者判断它们是否彼此独立。">
+  <div class="sample-tag"><b>独立复核</b><span>材料</span></div>
+  <h3 class="s6">换一种计算方法，再用独立实验交叉核对</h3>
+  <p class="sample-text">为检验预测结构的稳定性，我们用精度更高的泛函重新计算了候选结构的能量。同时，我们将预测结果与其他研究者随后合成并收录到实验数据库的晶体结构进行比对。</p>
+  <a class="sample-source" href="papers.html#MS02" title="Scaling deep learning for materials discovery"><b>GNoME</b> <span>Nature · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看GNoME的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">换一种计算方法，再用独立实验交叉核对</h2>
+    <h3>落笔示例</h3><p class="passage">为检验预测结构的稳定性，我们用精度更高的泛函重新计算了候选结构的能量。同时，我们将预测结果与其他研究者随后合成并收录到实验数据库的晶体结构进行比对。</p>
+    <h3>原论文怎么写</h3><p>用两种独立方式验证发现的可信度：与此后实验合成的ICSD结构比对，以及换更精确的r2SCAN泛函复算。</p>
+    <h3>用到自己的论文里</h3><p>同一结果有多种核实途径时，写清每项验证的依据和来源，让读者判断它们是否彼此独立。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-023-06735-9" target="_blank" rel="noopener">Scaling deep learning for materials discovery ↗</a>
+    <span>Amil Merchant 等 · Nature · 2023</span><a href="papers.html#MS02">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="EN02" data-style="条件反转" data-dir="能源" data-kind="综合类期刊" data-hint="如果比较结果随条件发生反转，指出哪一组在什么条件下失去优势，区分观察与可能的解释。">
+  <div class="sample-tag"><b>条件反转</b><span>能源</span></div>
+  <h3 class="s6">找出最优样品失去优势的测试条件</h3>
+  <p class="sample-text">样品的容量排序随测试电流密度而变化。当电流密度升至 2,000 mA/g 时，H-1500 的比容量略低于 M-1500。这一差异提示，还需考察高电流下的储钠动力学。</p>
+  <a class="sample-source" href="papers.html#EN02" title="Revealing the closed pore formation of waste wood-derived hard carbon for advanced sodium-ion battery"><b>Hard Carbon for Na-ion</b> <span>Nature Communications · 2023</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Hard Carbon for Na-ion的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">找出最优样品失去优势的测试条件</h2>
+    <h3>落笔示例</h3><p class="passage">样品的容量排序随测试电流密度而变化。当电流密度升至 2,000 mA/g 时，H-1500 的比容量略低于 M-1500。这一差异提示，还需考察高电流下的储钠动力学。</p>
+    <h3>原论文怎么写</h3><p>Results 小节标题本身就是结论变量（结晶纤维素、无定形组分、温度），逐个变量做对照后再用一个&#x27;碳化模型&#x27;小节汇总成机理图</p>
+    <h3>用到自己的论文里</h3><p>如果比较结果随条件发生反转，指出哪一组在什么条件下失去优势，区分观察与可能的解释。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-023-39637-5" target="_blank" rel="noopener">Revealing the closed pore formation of waste wood-derived hard carbon for advanced sodium-ion battery ↗</a>
+    <span>Zheng Tang 等 · Nature Communications · 2023</span><a href="papers.html#EN02">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的实验提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
+  </div>
+  <div class="opts">
+    <label class="t">投稿去向</label>
+    <div class="seg" role="group" aria-label="投稿去向">
+      <button data-venue="会议" aria-pressed="false">会议</button>
+      <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
+      <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
+    </div>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
+  </div>
+  <div class="paper-wrap">
+    <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
+    <div class="more" id="more"><button id="toggle">展开全文</button></div>
+  </div>
+  <div class="card-foot">
+    <span class="stamp s9" id="stamp" aria-hidden="true">已复制</span>
+    <button class="copy" id="copy">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
+      <span>复制提示词</span>
+    </button>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
+  </div>
+</section>
+
+
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
+<section class="sec" id="ba">
+  <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
+  <div class="ms">
+    <article class="sheet before">
+      <h3>修改前</h3>
+      <p>热处理后合金<del>强度显著</del><span class="nb"><del>提高</del><span class="mk">1</span></span>，<del>这证明析出相强化了</del><span class="nb"><del>合金</del><span class="mk">2</span></span>，<del>综合性能</del><span class="nb"><del>优异</del><span class="mk">3</span></span>。</p>
+    </article>
+    <article class="sheet after">
+      <h3>修改后</h3>
+      <p><ins>室温拉伸试验中，未时效组和时效组的平均屈服强度分别为 420 和 465 MPa，每组测试 3 个独立</ins><span class="nb"><ins>试样</ins><span class="mk">1</span></span>。显微观察显示，时效组中出现细小析出物。<ins>析出物可能有助于提高屈服强度，但现有对照尚未区分其作用与晶粒尺寸变化的</ins><span class="nb"><ins>影响</ins><span class="mk">2</span></span>。<ins>两组平均断后伸长率分别为 18% 和 </ins><span class="nb"><ins>14%</ins><span class="mk">3</span></span>。</p>
+    </article>
+    <div class="nw">
+  <ol class="notes">
+    <li><span class="mk">1</span><span><s>显著提高</s>　<b>用测量条件、独立试样数和两组均值交代变化</b></span></li>
+    <li><span class="mk">2</span><span><s>证明析出相强化</s>　<b>分开写观察结果、可能解释和未排除的因素</b></span></li>
+    <li><span class="mk">3</span><span><s>综合性能优异</s>　<b>补充与强度变化方向相反的延性结果</b></span></li>
+  </ol>
+  <p class="cap">以下为虚构的合金热处理实验。数值仅用于演示怎样区分性能变化与机理解释。</p>
+    </div>
+  </div>
+</section>
+<section class="sec" id="figs">
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>呈现实验结果</em></div>
+  <div class="fstrip"><a href="figures.html#EN02_F6"><span class="plate"><img src="../img/EN02_F6.webp" alt="电池容量、倍率与循环性能对比" loading="lazy"></span><span class="s6">电池容量、倍率与循环性能对比<small>Nature Communications · 2023</small></span></a><a href="figures.html#MS01_F5"><span class="plate"><img src="../img/MS01_F5.webp" alt="双对数学习曲线与斜率对比" loading="lazy"></span><span class="s6">双对数学习曲线与斜率对比<small>Nature Communications · 2022</small></span></a><a href="figures.html#EN02_F7"><span class="plate"><img src="../img/EN02_F7.webp" alt="原位衍射谱、充放电曲线与实物照片" loading="lazy"></span><span class="s6">原位衍射谱、充放电曲线与实物照片<small>Nature Communications · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
+</section>
+<section class="sec" id="check">
+  <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
+  <ul class="todo">
+    <li><label><input type="checkbox"><span>单位、方向、样品编号和图表原始数值一致。</span></label></li>
+    <li><label><input type="checkbox"><span>误差棒所表示的量、独立样本数和重复测量次数表达清楚。</span></label></li>
+    <li><label><input type="checkbox"><span>现有对照能支持文中的原因解释，未排除的因素已交代。</span></label></li>
+  </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">核对分组</h3><p>对齐图表中的样品、参照组和评价指标。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">读出变化</h3><p>把主要结果放回测试条件和可比范围。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">审视解释</h3><p>区分观察与推断，保留与预期不一致的证据。</p></li>
+  </ol>
+  </details>
+</section>
+<section class="sec" id="evidence">
+  <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>材料与能源 · 6 篇</em></div>
+  <p class="ev-intro">实验包括性能测试、计算验证和能源系统情景分析。点任意一条，看是哪些论文做到了。</p>
+  <ul class="meters" id="meters">
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">各项验证都对应研究主张<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 6 篇">6<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 6 篇，按被引排序。<a href="papers.html#rule=experiments.claims">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">交代场景、对照、指标和实施细节<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 6 篇">6<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 6 篇，按被引排序。<a href="papers.html#rule=experiments.setup">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">说明选择对照的依据<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 6 篇">6<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 6 篇，按被引排序。<a href="papers.html#rule=experiments.baseline">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has" tabindex="0" aria-expanded="false"><span class="nm">展示失败情形或研究局限<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 6 篇">6<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:100.0%"></i></span><div class="who"><p>做到的 6 篇，按被引排序。<a href="papers.html#rule=experiments.failure">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">对多数结果解释原因<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 5 篇">5<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:83.3%"></i></span><div class="who"><p>做到的 5 篇，按被引排序。<a href="papers.html#rule=experiments.why">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">用消融或对照分析因素的作用<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 4 篇">4<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:66.7%"></i></span><div class="who"><p>做到的 4 篇，按被引排序。<a href="papers.html#rule=experiments.ablation">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#EN02">Hard Carbon for Na-ion<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN01">NiFe Lattice Oxygen<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">至少部分报告重复性或不确定性<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 3 篇">3<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:50.0%"></i></span><div class="who"><p>做到的 3 篇，按被引排序。<a href="papers.html#rule=experiments.variance">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a><a href="papers.html#MS03">ML High-Entropy Alloys<small>Science</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">多数结果段先讲发现再给数字<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 2 篇">2<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:33.3%"></i></span><div class="who"><p>做到的 2 篇，按被引排序。<a href="papers.html#rule=experiments.first">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a><a href="papers.html#EN03">Electrolysis Techno-Economics<small>EES</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">开头列出实验目标或待答问题<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 1 篇">1<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:16.7%"></i></span><div class="who"><p>做到的 1 篇，按被引排序。<a href="papers.html#rule=experiments.questions">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS01">NequIP<small>Nature Communications</small></a></div></div></li>
+    <li class="has x" tabindex="0" aria-expanded="false"><span class="nm">报告运行时间或计算量<span class="ex">哪些论文</span></span><span class="fig s9" aria-label="6 篇里 1 篇">1<small>/ 6 篇</small></span><span class="bar" aria-hidden="true"><i style="width:16.7%"></i></span><div class="who"><p>做到的 1 篇，按被引排序。<a href="papers.html#rule=experiments.runtime">在论文库里看 →</a></p><div class="pc"><a href="papers.html#MS02">GNoME<small>Nature</small></a></div></div></li>
+  </ul>
+  <button class="ev-more" id="ev-more" data-label="查看全部 10 条">查看全部 10 条</button>
+  <div class="quote">
+    <div class="big s9">3<small> / 6</small></div>
+    <p>有 3 篇至少部分交代了<b>重复性或不确定性</b>。同一试样的多次测量、不同批次的独立重复和多个模型情景各有不同含义。</p>
+  </div>
+  <p class="caveat">这组论文既有实物实验，也有计算研究与情景分析。敏感性区间说明情景变化对结果的影响，不能直接当作实验重复的置信区间。</p>
+</section>
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">6</span><span class="pf-t">篇高引论文<small>合计被引 0.9 万次 · 32 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>1</b></span><span class="vt gold">Nature 子刊 <b>3</b></span><span class="vt gold">Science <b>1</b></span><span class="vt">EES <b>1</b></span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
+<nav class="pn" aria-label="上一章和下一章">
+  <a href="method.html"><small>上一章</small><b class="s6">方法</b></a>
+  <a class="nx" href="conclusion.html"><small>下一章</small><b class="s6">结论</b></a>
+</nav>
+</main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制实验提示词</button>
+</div>
+
+<script type="text/plain" id="p-full">
+请根据我给出的图表和记录，撰写或润色实验结果与讨论。保持原稿的语言，保留原始数据和图表编号。
+
+我的材料
+【粘贴主要主张、样品对照表、测试设置、数据或图表、误差说明和已有解释】
+
+投稿去向：【期刊或会议的名称，可写会议、领域期刊或综合类期刊】
+参考论文：【可选，粘贴想借鉴的结果与讨论段落】
+
+第一步：读图和对照
+检查研究问题、改变的变量、参照对象和评价指标如何对应。确认误差线、重复次数及数据归一化的含义。若样品编号、测试条件或结果存在矛盾，先问我。
+
+第二步：解释结果
+按研究问题组织段落。材料实验请区分对照样品的性能差异与表征手段提供的机理证据。计算研究请区分模型预测和独立验证。能源评估请标明基准情景及替代假设，说明哪些判断随输入改变而变化。
+将关键数字与测试条件、单位和对照放在一起。保留与预期不一致的结果。多个因素同时改变时，指出哪些解释仍需验证。若只有单次观测，保留其样本范围。
+
+第三步：交付
+给出正文并标出需要核实的数据和解释。数字取自原始材料，待补内容用【待补】表示。统计显著性须有相应检验支撑。
+</script>
+<script type="text/plain" id="p-short">
+请用我的数据撰写实验结果与讨论，说明比较双方和测试条件，保留反例与不确定性，区分实测、预测和机理推断，关键条件缺失时先问我。投稿去向：【名称】。材料：【粘贴或上传】
+</script>
+
+<footer class="foot">
+  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs"><a class="soc" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>抖音 · 看 AI 工具实拍</span></a></span></div>
+  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
+</footer>
+</div>
+
+<script src="../assets/site.js?v=5e185b370e"></script>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="../assets/section.js?v=508652765a"></script>
+</body>
+</html>

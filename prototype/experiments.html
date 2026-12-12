@@ -11,9 +11,10 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=f216f87c7c">
+<link rel="stylesheet" href="assets/section.css?v=410ca1e688">
 </head>
-<body data-ref="粘贴一两篇目标期刊上你想模仿的论文的实验部分">
+<body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的实验部分">
 <div class="wrap">
 
 <header class="top">
@@ -27,17 +28,17 @@
       <h5>研究领域</h5>
       <a href="experiments.html" class="on" aria-current="true"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="rcv/experiments.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <a href="energy/experiments.html"><b>材料与能源</b><small>6 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
       <span>自动化<small>筹备中</small></span>
-      <span>能源<small>筹备中</small></span>
       <span>数学<small>筹备中</small></span>
-      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
     </div>
   </details>
   <nav class="mainnav" aria-label="主导航">
-    <a href="abstract.html" class="on" aria-current="page">写作</a>
+    <a href="intro.html" class="on" aria-current="page">写作</a>
     <a href="figures.html" class="fig">图表</a>
     <a href="papers.html">论文库</a>
   </nav>
@@ -47,40 +48,129 @@
   </button>
 </header>
 
-<div class="grid">
-<aside class="rail" aria-label="写作章节">
-  <div class="rail-in">
-    <h4>写作 · 六章</h4>
-    <ol>
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
       <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
       <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
       <li class="s6"><a href="related.html"><span>03</span>相关工作</a></li>
       <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
       <li class="s6 on" aria-current="page"><a href="experiments.html"><span>05</span>实验</a></li>
       <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
-    </ol>
-    <nav class="toc" aria-label="本页"><h4>本页</h4><a href="#prompt">提示词</a><a href="#steps">它会做什么</a><a href="#ba">落笔前后</a><a href="#examples">高引论文这样写</a><a href="#figs">本章配图</a><a href="#check">用完后核对</a><a href="#evidence">写法依据</a></nav>
-    <a class="railfig" href="figures.html"><span class="rf-img"><i style="background-image:url(img/B02_F2.webp)"></i><i style="background-image:url(img/B03_F5.webp)"></i><i style="background-image:url(img/B13_F1.webp)"></i><i style="background-image:url(img/A12_F6.webp)"></i></span><b class="s6">图表 →</b><small>16 张顶刊原图，连同提示词和配色一起复制</small></a>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">实验</h1>
+    <p>如何让实验数据回答你提出的问题？</p>
   </div>
-</aside>
-
-<main>
-<section class="hero">
-  <div class="no s9" aria-hidden="true">05</div>
-  <div class="kicker">写作 · 第五章 · EXPERIMENTS</div>
-  <h1 class="s9">实验</h1>
-  <p class="lead">实验部分要回答"你的说法成立吗"。把提示词连同结果表和实验记录交给智能体，它让<strong>每个实验对上一条贡献</strong>，每段结果<strong>先说结论，再给数字和原因</strong>。</p>
-  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
-  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span><span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></div>
-</section>
-
-<section class="card" id="prompt" aria-labelledby="p-title">
-  <div class="card-top">
-    <h2 class="s6" id="p-title">提示词</h2>
-    <div class="seg" role="group" aria-label="版本">
-      <button data-mode="full" aria-pressed="true">完整版</button>
-      <button data-mode="short" aria-pressed="false">一句话版</button>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="预测验证" aria-pressed="false">预测验证</button><button data-style="拆解差异" aria-pressed="false">拆解差异</button><button data-style="分步对照" aria-pressed="false">分步对照</button><button data-style="逐层验证" aria-pressed="false">逐层验证</button>
     </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>电气与电力</option><option>土木与交通</option><option>人工智能</option><option>电子与半导体</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>领域期刊</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
+  <div class="samples"><article class="sample" data-key="EE01" data-style="预测验证" data-dir="电气与电力" data-kind="领域期刊" data-hint="如果已有理论预测，可以先说明预期出现什么变化，再用对应的观测量检验预测，交代不一致之处。">
+  <div class="sample-tag"><b>预测验证</b><span>电气与电力</span></div>
+  <h3 class="s6">先从理论预测变化，再看仿真响应</h3>
+  <p class="sample-text">根据极点轨迹，控制参数的调整会改变系统的阻尼特性。为验证这一预测，我们在时域仿真中改变相应参数，比较调整前后的振荡幅值及其衰减过程。</p>
+  <a class="sample-source" href="papers.html#EE01" title="Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory"><b>Grid-Forming Duality</b> <span>IEEE TPWRS · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Grid-Forming Duality的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先从理论预测变化，再看仿真响应</h2>
+    <h3>落笔示例</h3><p class="passage">根据极点轨迹，控制参数的调整会改变系统的阻尼特性。为验证这一预测，我们在时域仿真中改变相应参数，比较调整前后的振荡幅值及其衰减过程。</p>
+    <h3>原论文怎么写</h3><p>每个算例都先用理论（极点轨迹、摇摆方程）预测，再用时域仿真在指定时刻改参数验证，理论与仿真成对出现</p>
+    <h3>用到自己的论文里</h3><p>如果已有理论预测，可以先说明预期出现什么变化，再用对应的观测量检验预测，交代不一致之处。</p>
+    <div class="original"><a href="https://doi.org/10.1109/tpwrs.2022.3151851" target="_blank" rel="noopener">Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory ↗</a>
+    <span>Yitong Li 等 · IEEE TPWRS · 2022</span><a href="papers.html#EE01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="CE02" data-style="拆解差异" data-dir="土木与交通" data-kind="综合类期刊" data-hint="从总体结果中选出与趋势不同的情形，结合分组数据说明差异出在哪里，并区分已有证据和可能解释。">
+  <div class="sample-tag"><b>拆解差异</b><span>土木与交通</span></div>
+  <h3 class="s6">从总体趋势中找出值得解释的例外</h3>
+  <p class="sample-text">全球估算给出了替代材料的总体减排潜力，但各地可获得的材料与水泥需求并不总是匹配。分地区比较后，可以进一步判断哪些地区受到材料供应的限制。</p>
+  <a class="sample-source" href="papers.html#CE02" title="Cement substitution with secondary materials can reduce annual global CO2 emissions by up to 1.3 gigatons"><b>Cement Substitution</b> <span>Nature Communications · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Cement Substitution的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">从总体趋势中找出值得解释的例外</h2>
+    <h3>落笔示例</h3><p class="passage">全球估算给出了替代材料的总体减排潜力，但各地可获得的材料与水泥需求并不总是匹配。分地区比较后，可以进一步判断哪些地区受到材料供应的限制。</p>
+    <h3>原论文怎么写</h3><p>全球结论之后按国家拆解，并专门讨论中国这一反例以及碱激发带来的权衡，避免只报有利数字。</p>
+    <h3>用到自己的论文里</h3><p>从总体结果中选出与趋势不同的情形，结合分组数据说明差异出在哪里，并区分已有证据和可能解释。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41467-022-33289-7" target="_blank" rel="noopener">Cement substitution with secondary materials can reduce annual global CO2 emissions by up to 1.3 gigatons ↗</a>
+    <span>Izhar Hussain Shah 等 · Nature Communications · 2022</span><a href="papers.html#CE02">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="AI01" data-style="分步对照" data-dir="人工智能" data-kind="综合类期刊" data-hint="如果保留了中间结果，可以按阶段并列比较收益和损失，避免把多个同时发生的改动归因给单个设计。">
+  <div class="sample-tag"><b>分步对照</b><span>人工智能</span></div>
+  <h3 class="s6">借中间结果说明收益出现在哪一步</h3>
+  <p class="sample-text">我们在相同评测任务上比较各训练阶段的模型。相邻两个检查点之间的变化，反映了这一阶段训练后的表现差异，也能显示哪些任务的收益没有延续到下一阶段。</p>
+  <a class="sample-source" href="papers.html#AI01" title="DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"><b>DeepSeek-R1</b> <span>Nature · 2025</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看DeepSeek-R1的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">借中间结果说明收益出现在哪一步</h2>
+    <h3>落笔示例</h3><p class="passage">我们在相同评测任务上比较各训练阶段的模型。相邻两个检查点之间的变化，反映了这一阶段训练后的表现差异，也能显示哪些任务的收益没有延续到下一阶段。</p>
+    <h3>原论文怎么写</h3><p>按训练阶段逐列比较中间检查点（Dev1-Dev3），每一步的得失都归因到该阶段新增的数据或训练，读者能看出每个环节的作用</p>
+    <h3>用到自己的论文里</h3><p>如果保留了中间结果，可以按阶段并列比较收益和损失，避免把多个同时发生的改动归因给单个设计。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-025-09422-z" target="_blank" rel="noopener">DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning ↗</a>
+    <span>Daya Guo 等 · Nature · 2025</span><a href="papers.html#AI01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="ED03" data-style="逐层验证" data-dir="电子与半导体" data-kind="综合类期刊" data-hint="按照各组实验能够验证的能力组织结果，让读者看清增加一项任务带来了哪些新证据。">
+  <div class="sample-tag"><b>逐层验证</b><span>电子与半导体</span></div>
+  <h3 class="s6">用不同任务分别验证系统的能力</h3>
+  <p class="sample-text">图像分类用于检验网络能否完成基本推理。随后，我们将任务扩展到通信信号的编解码，并通过多波束聚焦实验考察系统在反馈条件下调整输出的能力。</p>
+  <a class="sample-source" href="papers.html#ED03" title="A programmable diffractive deep neural network based on a digital-coding metasurface array"><b>Metasurface Diffractive DNN</b> <span>Nature Electronics · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Metasurface Diffractive DNN的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">用不同任务分别验证系统的能力</h2>
+    <h3>落笔示例</h3><p class="passage">图像分类用于检验网络能否完成基本推理。随后，我们将任务扩展到通信信号的编解码，并通过多波束聚焦实验考察系统在反馈条件下调整输出的能力。</p>
+    <h3>原论文怎么写</h3><p>三类应用（图像分类、CDMA编解码、强化学习多波束聚焦）由易到难排列，分别对应&#x27;能做深度学习&#x27;&#x27;能用于通信&#x27;&#x27;能现场自学习&#x27;三个主张</p>
+    <h3>用到自己的论文里</h3><p>按照各组实验能够验证的能力组织结果，让读者看清增加一项任务带来了哪些新证据。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41928-022-00719-9" target="_blank" rel="noopener">A programmable diffractive deep neural network based on a digital-coding metasurface array ↗</a>
+    <span>Che Liu 等 · Nature Electronics · 2022</span><a href="papers.html#ED03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的实验提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
   </div>
   <div class="opts">
     <label class="t">投稿去向</label>
@@ -89,7 +179,7 @@
       <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
       <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
     </div>
-    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
   </div>
   <div class="paper-wrap">
     <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
@@ -101,20 +191,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
       <span>复制提示词</span>
     </button>
-    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
   </div>
 </section>
 
-<section class="sec" id="steps">
-  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
-  <ol class="steps">
-    <li><span class="n s9">壹</span><h3 class="s6">对上主张</h3><p>把每个实验和引言里的一条贡献对应起来，找出没有支撑的主张。</p></li>
-    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>实验设置或结果数字找不到时才问，最多三个问题。</p></li>
-    <li><span class="n s9">叁</span><h3 class="s6">结论先行</h3><p>每段结果先说结论，再给数字和条件，再讲原因。</p></li>
-    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>附上主张与实验对照表，列出需要你补的实验。</p></li>
-  </ol>
-</section>
 
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
 <section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">
@@ -137,17 +222,10 @@
     </div>
   </div>
 </section>
-
-<section class="sec" id="examples">
-  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>
-  <div class="exm"><a class="ex-card" href="papers.html#CH01"><span class="ex-h"><b class="s6">Cu/Co Tandem Nitrate Reduction</b><span class="ex-c">被引 1,020</span></span><span class="ex-v">Nature Communications · 2022 · 化学工程</span><p>用单铜、单钴对照样和不同铜钴比例样品层层排除其他解释，再用动力学常数、SECM 和原位拉曼从三方面印证串联机理。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#EV01"><span class="ex-h"><b class="s6">Global Flood Prediction</b><span class="ex-c">被引 726</span></span><span class="ex-v">Nature · 2024 · 环境工程</span><p>每个结论都附样本量、P值和效应量，并主动说明评测设置对基准更有利，让优势结论更可信</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#ME02"><span class="ex-h"><b class="s6">Programmable Shape Memory Polymer</b><span class="ex-c">被引 447</span></span><span class="ex-v">Nature · 2023 · 机械与制造</span><p>用&#x27;提出假设—设计实验验证—追问下一个问题&#x27;的链条推进，每段开头一句交代这段要回答什么</p><span class="ex-go">看这篇的全部要点 →</span></a></div>
-</section>
-
 <section class="sec" id="figs">
-  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>实验部分的数据图：对比、误差和多组结果怎么画。</em></div>
-  <div class="fstrip"><a href="figures.html#B03_F4"><span class="plate"><img src="img/B03_F4.webp" alt="分面柱状图（灰色对手 + 一抹亮色）" loading="lazy"></span><span class="s6">分面柱状图（灰色对手 + 一抹亮色）<small>Nature · 2025</small></span></a><a href="figures.html#B03_F5"><span class="plate"><img src="img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html"><span><b class="s9">16</b>张顶刊原图<br>去图表页 →</span></a></div>
+  <div class="sec-h"><h2 class="s6">本章配图</h2><i>FIGURES</i><em>呈现实验结果</em></div>
+  <div class="fstrip"><a href="figures.html#B03_F5"><span class="plate"><img src="img/B03_F5.webp" alt="折线 + 误差带 + 小多图" loading="lazy"></span><span class="s6">折线 + 误差带 + 小多图<small>Nature · 2025</small></span></a><a href="figures.html#MS01_F5"><span class="plate"><img src="img/MS01_F5.webp" alt="双对数学习曲线与斜率对比" loading="lazy"></span><span class="s6">双对数学习曲线与斜率对比<small>Nature Communications · 2022</small></span></a><a href="figures.html#B02_F3"><span class="plate"><img src="img/B02_F3.webp" alt="小提琴图叠散点 + 三线表" loading="lazy"></span><span class="s6">小提琴图叠散点 + 三线表<small>Nature · 2023</small></span></a><a class="all" href="figures.html#all"><span><b class="s9">25</b>张顶刊原图<br>去图表页 →</span></a></div>
 </section>
-
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   <ul class="todo">
@@ -155,8 +233,16 @@
     <li><label><input type="checkbox"><span>对照表里"没有实验支撑"的主张，已经补了实验或从引言里删掉。</span></label></li>
     <li><label><input type="checkbox"><span>它写的原因解释，你认同，并且没有超出实验能证明的范围。</span></label></li>
   </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">对上主张</h3><p>把每个实验和引言里的一条贡献对应起来，找出没有支撑的主张。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>实验设置或结果数字找不到时才问，最多三个问题。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">结论先行</h3><p>每段结果先说结论，再给数字和条件，再讲原因。</p></li>
+    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>附上主张与实验对照表，列出需要你补的实验。</p></li>
+  </ol>
+  </details>
 </section>
-
 <section class="sec" id="evidence">
   <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>44 篇高引论文</em></div>
   <p class="ev-intro">提示词里的规则，对应高引论文实验部分的这些统计。点任意一条，看是哪些论文做到了。</p>
@@ -179,14 +265,19 @@
   </div>
   <p class="caveat">样本覆盖 14 个工科方向，结果部分多叫 Results 或 Results and Discussion。“开头列出问题”只有约四分之一高引论文做到，提示词把它列为结果多时的建议；“先说结论”做到多数段落的有 18 篇，另有 24 篇做到部分。</p>
 </section>
-
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
 <nav class="pn" aria-label="上一章和下一章">
   <a href="method.html"><small>上一章</small><b class="s6">方法</b></a>
   <a class="nx" href="conclusion.html"><small>下一章</small><b class="s6">结论</b></a>
 </nav>
 </main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制实验提示词</button>
 </div>
-<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制实验提示词</span></button><a href="#prompt">看全文</a></div>
 
 <script type="text/plain" id="p-full">
 请帮我修改或重写论文的实验与结果部分（也可能叫 Results、Results and Discussion、案例研究或数值结果）。
@@ -240,7 +331,8 @@
 4. 需要我确认的地方：全部【待补】，以及你推测出来的原因解释。
 </script>
 <script type="text/plain" id="p-short">
-请帮我修改或重写论文的实验部分。先读我给的材料，列出本文的主张、每个实验验证哪条主张、实验设置和结果数字；只有实验设置或结果数字找不到时才问我，最多三个问题。然后写：开头说明要回答哪几个问题，设置写全数据、样品或场景，对比对象，指标，以及实现、仪器或硬件，每段结果先说结论、再给数字和条件、最后解释原因，关键设计有消融、对照或敏感性分析，写出失败情形，写明重复次数和误差含义。数字只能来自我的材料，缺的标【待补】，不要编造，不推广到没测过的场景。最后给出主张与实验对照表、改动说明和需要我确认的地方。投稿去向：【名称】。材料：【粘贴】
+请根据实验记录和结果撰写或润色实验部分。围绕研究问题组织对照，保留测试条件、单位与不确定性，区分观察结果和原因推测。只使用我给出的事实、数据和文献，关键信息不足时先问我。投稿去向：【名称】。
+我的材料：【粘贴或上传】
 </script>
 
 <footer class="foot">
@@ -249,8 +341,8 @@
 </footer>
 </div>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="assets/section.js"></script>
+<script src="assets/section.js?v=508652765a"></script>
 </body>
 </html>

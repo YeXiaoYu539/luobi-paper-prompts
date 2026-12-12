@@ -617,3 +617,55 @@ footer .gh a{color:var(--red-ink);border-bottom:1px solid currentColor}
 @keyframes vseal{0%{opacity:0;transform:rotate(-10deg) scale(1.7)}55%{opacity:1;transform:rotate(-3deg) scale(.96)}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
 @media (min-width:720px){.verse{font-size:24px}}
 @media (max-width:420px){.verse{font-size:18px;letter-spacing:.24em}.verse::before{width:18px;margin-right:10px}}
+
+/* 长方向名与多行筛选在窄屏上仍保留完整的点击区域。 */
+.pfil .seg{flex-wrap:wrap;max-width:100%;border-radius:8px;gap:3px}
+.pfil .seg button{border-radius:5px;padding:7px 12px}
+.pp,.pp dd,.pp .tt,.pp .good,.pp .mt,.pp .lk{min-width:0;overflow-wrap:anywhere}
+.pp dl{grid-template-columns:4.5em minmax(0,1fr)}
+.fmenu{max-width:calc(100vw - 32px)}
+.wall .wc{min-width:0}
+.wall img{max-height:172px;object-fit:contain}
+.wall a{overflow:hidden}
+.home-hero .lead{font-size:16px;line-height:1.9}
+.mainnav a.fig::after{display:none}
+.top{position:relative;z-index:10}
+.top .field summary{border-radius:6px}
+.fmenu a{flex-wrap:wrap;gap:2px 8px}
+.field .fmenu a small{white-space:nowrap}
+.top .brand small,.ch p,.foot,.hint,.stats span,.fmenu p,.field summary small{color:var(--ink2)}
+@media(max-width:760px){
+  .top{padding:14px 0 8px;gap:10px}
+  .mainnav{order:3;width:100%;margin-left:0;justify-content:space-between;border-top:1px solid var(--rule2);padding-top:8px}
+  .mainnav a{flex:1;text-align:center;padding:6px}
+  .top .field{position:static;margin-left:auto}
+  .top .fmenu{left:auto;right:0;top:60px;width:282px}
+  .brand small{display:none}
+  .top .field summary{font-size:13px;padding:6px 9px;gap:4px}
+  .home-hero{padding-top:28px}
+  .home-hero .lead{font-size:15px}
+  .wall img{max-height:150px}
+  .sec-h{flex-wrap:wrap}
+  .sec-h i{display:none}
+}
+@media(max-width:450px){
+  .wrap{padding-inline:16px}
+  .top .brand{gap:7px}
+  .top .field summary small{display:none}
+  .top{column-gap:6px}
+  .top .theme{width:31px;height:31px}
+  .top .brand b{font-size:20px}
+  .top .seal{width:32px;height:34px;font-size:13px}
+  .pp{grid-template-columns:62px minmax(0,1fr);column-gap:12px}
+  .pp .cit b{font-size:18px}
+  .pfil .seg button{font-size:13px;padding:7px 9px}
+  .stats b{font-size:30px}
+}
+@media(max-width:365px){
+  .top .theme.dy{display:none}
+  .top .field summary{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important}
+}

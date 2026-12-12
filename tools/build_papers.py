@@ -5,8 +5,9 @@
   领域元数据：{"field", "name", "dirs": [方向...], "papers": {编号: {"dir", "name", "desc"}}}，一句话介绍是本站自写的。
 不输出任何原文文字。
 """
-import csv, glob, json, os, sys
+import csv, glob, json, os, sys, statistics
 from collections import Counter
+from pathlib import Path
 
 ROOT, META, OUT = sys.argv[1:4]
 FIGJSON = sys.argv[4] if len(sys.argv) > 4 else None
@@ -15,7 +16,7 @@ MT = json.load(open(META, encoding="utf-8"))
 
 
 def vtype(v):
-    if any(k in v for k in ("Nature", "Science")): return "综合类期刊"
+    if v.startswith(("Nature", "Science")): return "综合类期刊"
     if any(k in v for k in ("Conference", "Robotics: Science and Systems")): return "会议"
     return "领域期刊"
 
@@ -45,7 +46,14 @@ for p in sorted(glob.glob(os.path.join(ROOT, "data", "annotations", "*.json"))):
 from summarize_annotations import load as load_intro          # 计算“本文起始位置%”
 POS = {r["编号"]: r["本文起始位置%"] for r in load_intro(ROOT)}
 REV = Counter(r["编号"] for r in csv.DictReader(open(os.path.join(ROOT, "data", "review_items.csv"), encoding="utf-8-sig")))
-FIGS = Counter(f["id"].split("_")[0] for f in json.load(open(FIGJSON, encoding="utf-8"))) if FIGJSON else Counter()
+FIGS = Counter()
+if FIGJSON:
+    catalog = Path(FIGJSON)
+    figures = json.loads(catalog.read_text(encoding="utf-8"))
+    energy = catalog.with_name("energy.json")
+    if catalog.name == "figures.json" and energy.is_file():
+        figures.extend(json.loads(energy.read_text(encoding="utf-8")))
+    FIGS.update(f["id"].split("_")[0] for f in figures)
 IDS = sorted(k for k in A if k in MT["papers"])
 
 
@@ -129,8 +137,9 @@ for k in IDS:
         "doi": s["DOI"], "arxiv": s["arXiv"], "review": s["评审文件地址"] or None, "review_items": REV.get(k, 0),
         "figs": FIGS.get(k, 0), "learn": learn, "good": good,
     })
-c = sorted(p["cites"] for p in papers)
-summary = {"n": len(papers), "cites_sum": sum(c), "cites_median": c[len(c) // 2], "cites_date": "2026-12-08", "cites_source": "OpenAlex",
+c = [p["cites"] for p in papers]
+median = statistics.median(c)
+summary = {"n": len(papers), "cites_sum": sum(c), "cites_median": int(median) if median == int(median) else median, "cites_date": "2026-12-08", "cites_source": "OpenAlex",
            "reviews_files": sum(1 for p in papers if p["review"]), "reviews_with_items": sum(1 for p in papers if p["review_items"]),
            "review_items": sum(REV.values()), "vtype": Counter(p["vtype"] for p in papers), "dir": Counter(p["dir"] for p in papers)}
 summary["field"], summary["field_name"], summary["dirs"] = MT["field"], MT["name"], MT["dirs"]

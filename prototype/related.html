@@ -11,9 +11,10 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=f216f87c7c">
+<link rel="stylesheet" href="assets/section.css?v=410ca1e688">
 </head>
-<body data-ref="粘贴一两篇目标期刊上你想模仿的论文的相关工作部分">
+<body class="wide write-page" data-ref="粘贴一两篇目标期刊上你想模仿的论文的相关工作部分">
 <div class="wrap">
 
 <header class="top">
@@ -27,17 +28,17 @@
       <h5>研究领域</h5>
       <a href="related.html" class="on" aria-current="true"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="rcv/related.html"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <a href="energy/related.html"><b>材料与能源</b><small>6 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
       <span>自动化<small>筹备中</small></span>
-      <span>能源<small>筹备中</small></span>
       <span>数学<small>筹备中</small></span>
-      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
     </div>
   </details>
   <nav class="mainnav" aria-label="主导航">
-    <a href="abstract.html" class="on" aria-current="page">写作</a>
+    <a href="intro.html" class="on" aria-current="page">写作</a>
     <a href="figures.html" class="fig">图表</a>
     <a href="papers.html">论文库</a>
   </nav>
@@ -47,40 +48,129 @@
   </button>
 </header>
 
-<div class="grid">
-<aside class="rail" aria-label="写作章节">
-  <div class="rail-in">
-    <h4>写作 · 六章</h4>
-    <ol>
+<main class="writing">
+<nav class="chapters" aria-label="写作章节"><ol>
       <li class="s6"><a href="abstract.html"><span>01</span>摘要</a></li>
       <li class="s6"><a href="intro.html"><span>02</span>引言</a></li>
       <li class="s6 on" aria-current="page"><a href="related.html"><span>03</span>相关工作</a></li>
       <li class="s6"><a href="method.html"><span>04</span>方法</a></li>
       <li class="s6"><a href="experiments.html"><span>05</span>实验</a></li>
       <li class="s6"><a href="conclusion.html"><span>06</span>结论</a></li>
-    </ol>
-    <nav class="toc" aria-label="本页"><h4>本页</h4><a href="#prompt">提示词</a><a href="#steps">它会做什么</a><a href="#ba">落笔前后</a><a href="#examples">高引论文这样写</a><a href="#check">用完后核对</a><a href="#evidence">写法依据</a></nav>
-    <a class="railfig" href="figures.html"><span class="rf-img"><i style="background-image:url(img/B02_F2.webp)"></i><i style="background-image:url(img/B03_F5.webp)"></i><i style="background-image:url(img/B13_F1.webp)"></i><i style="background-image:url(img/A12_F6.webp)"></i></span><b class="s6">图表 →</b><small>16 张顶刊原图，连同提示词和配色一起复制</small></a>
+    </ol></nav>
+<header class="write-head">
+  <div>
+    <h1 class="s9">相关工作</h1>
+    <p>怎样串联已有研究，讲清你的工作与它们的关系？</p>
   </div>
-</aside>
-
-<main>
-<section class="hero">
-  <div class="no s9" aria-hidden="true">03</div>
-  <div class="kicker">写作 · 第三章 · RELATED WORK</div>
-  <h1 class="s9">相关工作</h1>
-  <p class="lead">相关工作不是文献清单。把提示词连同你的文献和论文材料交给智能体，它把文献<strong>分成几类</strong>，每类讲清<strong>做到了什么、离你的问题差在哪</strong>。</p>
-  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
-  <div class="meta"><span>草稿 v0.1</span><span>未经真实稿件测试</span><span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></div>
-</section>
-
-<section class="card" id="prompt" aria-labelledby="p-title">
-  <div class="card-top">
-    <h2 class="s6" id="p-title">提示词</h2>
-    <div class="seg" role="group" aria-label="版本">
-      <button data-mode="full" aria-pressed="true">完整版</button>
-      <button data-mode="short" aria-pressed="false">一句话版</button>
+  <a class="skip-examples" href="#prompt">直接用通用提示词 <span>↘</span></a>
+</header>
+<section id="examples" aria-label="写作范例">
+  <div class="write-filters">
+    <div class="styles" role="group" aria-label="写法">
+      <button data-style="" aria-pressed="true">全部写法</button>
+      <button data-style="争议切入" aria-pressed="false">争议切入</button><button data-style="路线比较" aria-pressed="false">路线比较</button><button data-style="共同瓶颈" aria-pressed="false">共同瓶颈</button><button data-style="近邻对照" aria-pressed="false">近邻对照</button>
     </div>
+    <div class="write-selects">
+      <select aria-label="按论文方向筛选" id="direction"><option value="">全部方向</option><option>环境工程</option><option>生物医学工程</option><option>人工智能</option><option>电气与电力</option></select>
+      <select aria-label="按发表类型筛选" id="kind"><option value="">全部发表类型</option><option>领域期刊</option><option>综合类期刊</option></select>
+    </div>
+  </div>
+  <div class="sample-info"><span id="shown" role="status"></span><span>中文示例由落笔编写，点「看拆解」了解原论文。</span></div>
+  <div class="samples"><article class="sample" data-key="EV02" data-style="争议切入" data-dir="环境工程" data-kind="领域期刊" data-hint="围绕一个有争议的判断并列不同证据，比较各自的研究条件，再说明本文可以检验争议的哪一部分。">
+  <div class="sample-tag"><b>争议切入</b><span>环境工程</span></div>
+  <h3 class="s6">围绕一个有分歧的判断组织文献</h3>
+  <p class="sample-text">早期神经网络在训练范围之外的表现引发了对洪峰预测的担忧。近期研究则发现，一些深度模型在罕见事件中仍有预测能力。两类研究对极端事件的界定和训练集划分有何不同？</p>
+  <a class="sample-source" href="papers.html#EV02" title="Deep learning rainfall–runoff predictions of extreme events"><b>Rainfall–Runoff Extremes</b> <span>HESS · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Rainfall–Runoff Extremes的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">围绕一个有分歧的判断组织文献</h2>
+    <h3>落笔示例</h3><p class="passage">早期神经网络在训练范围之外的表现引发了对洪峰预测的担忧。近期研究则发现，一些深度模型在罕见事件中仍有预测能力。两类研究对极端事件的界定和训练集划分有何不同？</p>
+    <h3>原论文怎么写</h3><p>围绕一个待检验的假设组织文献：先列支持该担忧的说法，再列与之相悖的近期证据</p>
+    <h3>用到自己的论文里</h3><p>围绕一个有争议的判断并列不同证据，比较各自的研究条件，再说明本文可以检验争议的哪一部分。</p>
+    <div class="original"><a href="https://doi.org/10.5194/hess-26-3377-2022" target="_blank" rel="noopener">Deep learning rainfall–runoff predictions of extreme events ↗</a>
+    <span>Jonathan Frame 等 · HESS · 2022</span><a href="papers.html#EV02">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="BM03" data-style="路线比较" data-dir="生物医学工程" data-kind="综合类期刊" data-hint="用同一个应用条件比较各类路线，讲清楚每一类的长处和代价，再解释你为什么选择现在的做法。">
+  <div class="sample-tag"><b>路线比较</b><span>生物医学工程</span></div>
+  <h3 class="s6">用实际使用条件衡量不同技术路线</h3>
+  <p class="sample-text">人在回路优化能直接评估穿戴者的反应，但往往要借助实验室设备。肌骨仿真减少了实测需求，却依赖足够准确的个体模型。在日常步行中，两种方法都面临获取个人信息的成本。</p>
+  <a class="sample-source" href="papers.html#BM03" title="Personalizing exoskeleton assistance while walking in the real world"><b>Exoskeleton Personalization</b> <span>Nature · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Exoskeleton Personalization的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">用实际使用条件衡量不同技术路线</h2>
+    <h3>落笔示例</h3><p class="passage">人在回路优化能直接评估穿戴者的反应，但往往要借助实验室设备。肌骨仿真减少了实测需求，却依赖足够准确的个体模型。在日常步行中，两种方法都面临获取个人信息的成本。</p>
+    <h3>原论文怎么写</h3><p>对人在回路优化、肌骨仿真、数据驱动模型三类做法各用一两句先讲成效再讲代价，最后自然引出本文选择</p>
+    <h3>用到自己的论文里</h3><p>用同一个应用条件比较各类路线，讲清楚每一类的长处和代价，再解释你为什么选择现在的做法。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-022-05191-1" target="_blank" rel="noopener">Personalizing exoskeleton assistance while walking in the real world ↗</a>
+    <span>Patrick Slade 等 · Nature · 2022</span><a href="papers.html#BM03">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="AI01" data-style="共同瓶颈" data-dir="人工智能" data-kind="综合类期刊" data-hint="把已有工作放在一起，找出它们共同依赖的资源或假设，说明这种依赖为何值得重新考察。">
+  <div class="sample-tag"><b>共同瓶颈</b><span>人工智能</span></div>
+  <h3 class="s6">从不同训练路线中找出共同依赖</h3>
+  <p class="sample-text">不同推理模型利用人工示范的方式各异。有的模型直接学习解题过程，有的借助人类对中间步骤的判断来优化策略。这些方法都需要有人事先给出解题过程或评价依据。</p>
+  <a class="sample-source" href="papers.html#AI01" title="DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"><b>DeepSeek-R1</b> <span>Nature · 2025</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看DeepSeek-R1的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">从不同训练路线中找出共同依赖</h2>
+    <h3>落笔示例</h3><p class="passage">不同推理模型利用人工示范的方式各异。有的模型直接学习解题过程，有的借助人类对中间步骤的判断来优化策略。这些方法都需要有人事先给出解题过程或评价依据。</p>
+    <h3>原论文怎么写</h3><p>把三条路线的不足归结为同一个根源（依赖人类示范），一句话就为本文的纯强化学习立住动机</p>
+    <h3>用到自己的论文里</h3><p>把已有工作放在一起，找出它们共同依赖的资源或假设，说明这种依赖为何值得重新考察。</p>
+    <div class="original"><a href="https://doi.org/10.1038/s41586-025-09422-z" target="_blank" rel="noopener">DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning ↗</a>
+    <span>Daya Guo 等 · Nature · 2025</span><a href="papers.html#AI01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article>
+<article class="sample" data-key="EE01" data-style="近邻对照" data-dir="电气与电力" data-kind="领域期刊" data-hint="优先讲清与本文最接近的工作，指出比较时有哪些条件被改变，再交代你的分析保留了哪些条件。">
+  <div class="sample-tag"><b>近邻对照</b><span>电气与电力</span></div>
+  <h3 class="s6">先讲清最接近的工作做到了哪一步</h3>
+  <p class="sample-text">已有研究从锁相环和直流电压环的动态特性讨论两类变流器的联系。部分分析对控制环节做了特定改动，这也留下一个问题，原有控制结构之间是否存在同样的对应关系？</p>
+  <a class="sample-source" href="papers.html#EE01" title="Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory"><b>Grid-Forming Duality</b> <span>IEEE TPWRS · 2022</span></a>
+  <div class="sample-actions">
+    <button class="analyze" aria-haspopup="dialog" aria-label="查看Grid-Forming Duality的写法分析">看拆解</button>
+    <button class="adopt" aria-pressed="false">借鉴这种写法</button>
+  </div>
+  <template>
+    <h2 class="s6" id="analysis-title">先讲清最接近的工作做到了哪一步</h2>
+    <h3>落笔示例</h3><p class="passage">已有研究从锁相环和直流电压环的动态特性讨论两类变流器的联系。部分分析对控制环节做了特定改动，这也留下一个问题，原有控制结构之间是否存在同样的对应关系？</p>
+    <h3>原论文怎么写</h3><p>对最接近的几篇统一尝试逐篇点出局限（用了改进型锁相环、把锁相环与直流电压环合并分析），再归纳出两条根本障碍</p>
+    <h3>用到自己的论文里</h3><p>优先讲清与本文最接近的工作，指出比较时有哪些条件被改变，再交代你的分析保留了哪些条件。</p>
+    <div class="original"><a href="https://doi.org/10.1109/tpwrs.2022.3151851" target="_blank" rel="noopener">Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory ↗</a>
+    <span>Yitong Li 等 · IEEE TPWRS · 2022</span><a href="papers.html#EE01">论文库 · 各章可学之处 →</a></div>
+  </template>
+</article></div>
+  <div class="sample-tail">
+    <button id="browse-more" hidden>查看更多范例</button>
+    <button id="clear-filters" hidden>清除筛选</button>
+  </div>
+</section>
+<dialog id="reading" aria-labelledby="analysis-title">
+  <button class="dismiss" aria-label="关闭拆解">×</button>
+  <div id="reading-body"></div>
+  <button id="reading-choose" class="copy">借鉴这种写法</button>
+</dialog>
+
+<section class="card" id="prompt" tabindex="-1" aria-labelledby="p-title">
+  <div class="card-top">
+    <h2 class="s6" id="p-title">我的相关工作提示词</h2>
+    <div class="seg" role="group" aria-label="版本">
+      <button data-mode="short" aria-pressed="true">简洁版</button>
+      <button data-mode="full" aria-pressed="false">详细版</button>
+    </div>
+  </div>
+  <div class="choice" id="choice" hidden>
+    <span>已选写法</span><strong id="picked"></strong>
+    <button id="change-example">重选</button>
+    <button id="remove-example">移除</button>
   </div>
   <div class="opts">
     <label class="t">投稿去向</label>
@@ -89,7 +179,7 @@
       <button data-venue="领域期刊" aria-pressed="false">领域期刊</button>
       <button data-venue="综合类期刊" aria-pressed="false">综合类期刊</button>
     </div>
-    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">我有想模仿的参考论文</label>
+    <label class="chk" id="ref-wrap"><input type="checkbox" id="ref">附上自己的参考论文</label>
   </div>
   <div class="paper-wrap">
     <div class="paper" id="paper" data-collapsed="true" tabindex="0" aria-label="提示词全文"></div>
@@ -101,20 +191,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.500 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.500 16H8"/></svg>
       <span>复制提示词</span>
     </button>
-    <span class="hint" id="hint" role="status">红色虚线处换成你自己的内容，粘贴到你的智能体，连同材料一起发送。</span>
+    <span class="hint" id="hint" role="status">把提示词和自己的材料一起发给智能体。</span>
   </div>
 </section>
 
-<section class="sec" id="steps">
-  <div class="sec-h"><h2 class="s6">它会做什么</h2><i>FOUR STEPS</i></div>
-  <ol class="steps">
-    <li><span class="n s9">壹</span><h3 class="s6">读文献</h3><p>从你的文献和笔记里弄清每篇做了什么，以及你的工作要解决什么。</p></li>
-    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>没有文献、看不出你的做法、找不到最接近的工作时才问。</p></li>
-    <li><span class="n s9">叁</span><h3 class="s6">分类来写</h3><p>两到四类，每类讲做到了什么、离你的问题差在哪。</p></li>
-    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>列出分类和需要你核对的文献。</p></li>
-  </ol>
-</section>
 
+<nav class="reading-nav" aria-label="延伸阅读">
+  <a href="#ba">落笔前后</a><a href="#check">自查清单</a><a href="#evidence">写法依据</a>
+  <a href="papers.html">本领域论文库 ↗</a>
+</nav>
 <section class="sec" id="ba">
   <div class="sec-h"><h2 class="s6">落笔前后</h2><i>BEFORE / AFTER</i></div>
   <div class="ms">
@@ -138,13 +223,6 @@
   </div>
 </section>
 
-<section class="sec" id="examples">
-  <div class="sec-h"><h2 class="s6">高引论文这样写</h2><i>EXAMPLES</i><em>每个方向一篇</em></div>
-  <div class="exm"><a class="ex-card" href="papers.html#B08"><span class="ex-h"><b class="s6">Diffusion Policy</b><span class="ex-c">被引 2,946</span></span><span class="ex-v">RSS · 2023 · 控制与机器人</span><p>对同期的扩散策略工作单独一段说明各自侧重点不同、结论在仿真中一致，并强调本文真机实验的额外证据。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#CE03"><span class="ex-h"><b class="s6">D2STGNN Traffic Forecasting</b><span class="ex-c">被引 652</span></span><span class="ex-v">PVLDB · 2022 · 土木与交通</span><p>末段集中列出两条不足，并点名几项动态图工作各自忽略了路网拓扑、时间或节点信息中的哪一项。</p><span class="ex-go">看这篇的全部要点 →</span></a><a class="ex-card" href="papers.html#AE01"><span class="ex-h"><b class="s6">Net-Zero Aviation</b><span class="ex-c">被引 584</span></span><span class="ex-v">Nature Sustainability · 2023 · 航空航天</span><p>把行业承诺（政策文件）和学术评估放在同一段，先交代减排路线有哪几类，再给出SAF的定义，为后文铺好术语</p><span class="ex-go">看这篇的全部要点 →</span></a></div>
-</section>
-
-
-
 <section class="sec" id="check">
   <div class="sec-h"><h2 class="s6">用完后自己核对</h2><i>CHECK</i></div>
   <ul class="todo">
@@ -152,8 +230,16 @@
     <li><label><input type="checkbox"><span>最接近的工作已经点名，差别说得对。</span></label></li>
     <li><label><input type="checkbox"><span>所有【待补】和【引用】都已填上或删掉。</span></label></li>
   </ul>
+  <details class="advanced-guide" id="steps">
+    <summary>详细版提示词会做什么？</summary>
+    <ol class="steps">
+    <li><span class="n s9">壹</span><h3 class="s6">读文献</h3><p>从你的文献和笔记里弄清每篇做了什么，以及你的工作要解决什么。</p></li>
+    <li><span class="n s9">贰</span><h3 class="s6">只问缺的</h3><p>没有文献、看不出你的做法、找不到最接近的工作时才问。</p></li>
+    <li><span class="n s9">叁</span><h3 class="s6">分类来写</h3><p>两到四类，每类讲做到了什么、离你的问题差在哪。</p></li>
+    <li><span class="n s9">肆</span><h3 class="s6">交代清楚</h3><p>列出分类和需要你核对的文献。</p></li>
+  </ol>
+  </details>
 </section>
-
 <section class="sec" id="evidence">
   <div class="sec-h"><h2 class="s6">写法依据</h2><i>EVIDENCE</i><em>44 篇高引论文</em></div>
   <p class="ev-intro">提示词里的规则，对应高引论文相关工作部分的这些统计。点任意一条，看是哪些论文做到了。</p>
@@ -171,14 +257,19 @@
   </div>
   <p class="caveat">样本 44 篇，其中 42 篇有相关工作内容。位置：34 篇融进引言正文，只有 7 篇单独成节或在引言里设小节，多是计算机、机器人方向。篇幅中位数约 400 词，引用约 23 篇。</p>
 </section>
-
+<div class="write-source">
+  <a class="proof" href="papers.html"><span class="pf-n s9">44</span><span class="pf-t">篇高引论文<small>合计被引 9.8 万次 · 324 条公开评审意见</small></span><span class="pf-v"><span class="vt gold">Nature <b>12</b></span><span class="vt gold">Nature 子刊 <b>13</b></span><span class="vt gold">Science <b>1</b></span><span class="vt gold">Science Robotics <b>2</b></span><span class="vt">CVPR / ICCV <b>2</b></span><span class="vt etc">等 18 种期刊和会议</span></span><span class="pf-go">看论文库 →</span></a>
+  <p>写作范例根据论文标注整理，提示词仍在试用中。<span id="busuanzi_container_page_pv" style="display:none">本页浏览 <b id="busuanzi_value_page_pv">…</b> 次</span></p>
+</div>
 <nav class="pn" aria-label="上一章和下一章">
   <a href="intro.html"><small>上一章</small><b class="s6">引言</b></a>
   <a class="nx" href="method.html"><small>下一章</small><b class="s6">方法</b></a>
 </nav>
 </main>
+<div class="dock" id="dock" hidden>
+  <a href="#prompt">查看提示词</a>
+  <button class="copy" id="dock-copy">复制相关工作提示词</button>
 </div>
-<div class="dock" id="dock" aria-hidden="true"><button class="copy" id="dock-copy" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span>复制相关工作提示词</span></button><a href="#prompt">看全文</a></div>
 
 <script type="text/plain" id="p-full">
 请帮我修改或重写论文的相关工作部分。
@@ -230,7 +321,8 @@
 3. 需要我确认的地方：全部【待补】和【引用】，以及你推断出来的分类和差别。
 </script>
 <script type="text/plain" id="p-short">
-请帮我修改或重写论文的相关工作。先读我给的材料，弄清本文的问题和做法、每篇文献做了什么、能分成哪几类、最接近本文的是哪一两篇；没有文献、看不出本文做法或找不到最接近的工作时才问我，最多三个问题。然后按方法思路分两到四类，每类先概括思路、再点代表工作、最后一两句说明与本文的差距，点名最接近的工作并说清差别，不逐篇罗列。只用我给的文献，文献内容只能来自我的材料，缺的标【待补】，不要编造。最后列出分类说明和需要我确认的地方。投稿去向：【名称】。材料：【粘贴】
+请根据文献笔记和我的研究内容撰写或润色相关工作。围绕值得比较的问题组织文献，说明本文与已有工作的联系和差别。只使用我给出的事实、数据和文献，关键信息不足时先问我。投稿去向：【名称】。
+我的材料：【粘贴或上传】
 </script>
 
 <footer class="foot">
@@ -239,8 +331,8 @@
 </footer>
 </div>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="assets/section.js"></script>
+<script src="assets/section.js?v=508652765a"></script>
 </body>
 </html>

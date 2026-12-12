@@ -11,7 +11,8 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=f216f87c7c">
+
 </head>
 <body class="wide">
 <div class="wrap">
@@ -27,18 +28,18 @@
       <h5>研究领域</h5>
       <a href="../papers.html"><b>工科通用</b><small>44 篇论文</small></a>
       <a href="../rcv/papers.html" class="on" aria-current="true"><b>机器人与计算机视觉</b><small>37 篇论文</small></a>
+      <a href="../energy/papers.html"><b>材料与能源</b><small>6 篇论文</small></a>
       <h5>筹备中</h5>
       <span>医学<small>筹备中</small></span>
       <span>电子信息<small>筹备中</small></span>
       <span>自动化<small>筹备中</small></span>
-      <span>能源<small>筹备中</small></span>
       <span>数学<small>筹备中</small></span>
-      <p>每个领域单独挑选高引论文、单独统计，写作规则按领域给出；图表页各领域共用。</p>
+      <p>切换领域，查看对应的写作范例、图样和论文。</p>
     </div>
   </details>
   <nav class="mainnav" aria-label="主导航">
-    <a href="abstract.html">写作</a>
-    <a href="../figures.html" class="fig">图表</a>
+    <a href="intro.html">写作</a>
+    <a href="figures.html" class="fig">图表</a>
     <a href="papers.html" class="on" aria-current="page">论文库</a>
   </nav>
   <a class="theme dy" href="https://www.douyin.com/user/MS4wLjABAAAAx6_aKv-PbGO3W13vBg1HQ6eM5cN_M8fryc1ZXTAP2zlSS4qsn6EtIh3GVtH9hHb_" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
@@ -50,7 +51,7 @@
 <main>
 <section class="ph">
   <div class="kicker">论文库 · PAPERS</div>
-  <h1 class="s9">规则从这 37 篇论文里来</h1>
+  <h1 class="s9">本领域的 37 篇论文</h1>
   <p class="lead">我们按章读完了每一篇，记下它们怎么写：缺口怎么讲、实验怎么组织、局限怎么交代。写作页上的每个比例，都能在这里找到对应的论文。原文请到出版方页面阅读。</p>
   <div class="stats">
     <div><b class="s9">37<small>篇</small></b><span>2022 到 2025 年的高引论文</span></div>
@@ -64,7 +65,7 @@
 
 <div class="pfil">
   <div class="seg" role="group" aria-label="按方向筛选"><button data-d="全部" aria-pressed="true">全部<sup>37</sup></button><button data-d="定位与状态估计" aria-pressed="false">定位与状态估计<sup>11</sup></button><button data-d="运动控制与操作" aria-pressed="false">运动控制与操作<sup>13</sup></button><button data-d="计算机视觉" aria-pressed="false">计算机视觉<sup>13</sup></button></div>
-  <div class="seg" role="group" aria-label="按发表类型筛选"><button data-v="全部" aria-pressed="true">全部<sup>37</sup></button><button data-v="综合类期刊" aria-pressed="false">综合类期刊<sup>16</sup></button><button data-v="领域期刊" aria-pressed="false">领域期刊<sup>15</sup></button><button data-v="会议" aria-pressed="false">会议<sup>6</sup></button><button data-v="公开评审" aria-pressed="false">公开评审<sup>9</sup></button></div>
+  <div class="seg" role="group" aria-label="按发表类型筛选"><button data-v="全部" aria-pressed="true">全部<sup>37</sup></button><button data-v="综合类期刊" aria-pressed="false">综合类期刊<sup>14</sup></button><button data-v="领域期刊" aria-pressed="false">领域期刊<sup>15</sup></button><button data-v="会议" aria-pressed="false">会议<sup>8</sup></button><button data-v="公开评审" aria-pressed="false">公开评审<sup>9</sup></button></div>
   <div class="sort" role="group" aria-label="排序">排序 <button data-s="cites" aria-pressed="true">被引最多</button><button data-s="year" aria-pressed="false">最新</button></div>
 </div>
 <div class="rulebar" id="rulebar"><span id="rb-t"></span><button id="rb-x">看全部论文</button></div>
@@ -187,7 +188,7 @@
     <p class="ds">用深度学习融合雷达等传感器，实现全天候自动驾驶定位</p>
     <ul class="good"><li><em>引言</em>新手常直接宣布“我们融合 A 和 B”；本文先从物理上解释了为什么选毫米波雷达（波长远大于雨雾颗粒，能穿透或绕过）。</li><li><em>实验</em>泛化性用严格的跨条件协议检验（白天训练、恶劣天气测试），而不是同分布测试集。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>面向跨领域读者从大到小逐级收窄：自动驾驶的社会意义、传感器与 AI、定位任务、各传感器在恶劣天气下的长短处，最后用一段集中交代方法和发现。</dd><dt>摘要</dt><dd>面向跨领域读者，先用两句讲自动驾驶为何还没普及，再把难点收束到“恶劣天气下的定位”，结尾一句展望对安全可靠自动驾驶的意义。</dd><dt>相关工作</dt><dd>按传感器逐一评价长处和短板（GPS 精度不足、相机与激光雷达怕天气、毫米波雷达抗天气但粗糙），最后归结为“方法应兼取各传感器之长”，自然引出多模态融合。</dd><dt>方法</dt><dd>Methods 第一段先交代标准自监督里程计怎么做，再说明本文在其上加了什么（距离传感器重建、掩码、融合），读者能马上分清继承与创新。</dd><dt>实验</dt><dd>采用“只用白天数据训练、直接在夜晚雨雾雪上测试”的跨条件协议，让泛化性主张有一个严格且容易理解的检验方式。</dd><dt>结论</dt><dd>按“五个挑战”逐条回顾：做了什么、证明了什么、仍有什么限制，每条都把局限就地交代，而不是在最后笼统一句。</dd></dl><ul class="good"><li><em>实验</em>主动报告不利结果，如数据量少时融合模型反而更差、激光雷达在雾中退化，并解释原因。</li><li><em>方法</em>网络编码器的选择用替换实验（ResNet、MobileNet、VGG）在精度和耗时之间给出依据。</li><li><em>结论</em>Discussion 按主张逐条回顾，并在每条后面跟上对应局限。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s42256-022-00520-5" target="_blank" rel="noopener">出版方页面</a> · <a href="../figures.html#A11_F1">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s42256-022-00520-5" target="_blank" rel="noopener">出版方页面</a> · <a href="figures.html#A11_F1">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="A12" data-dir="定位与状态估计" data-vt="综合类期刊" data-rv="1" data-cites="100" data-year="2024">
@@ -199,7 +200,7 @@
     <p class="ds">从激光雷达点流中实时检测运动物体</p>
     <ul class="good"><li><em>引言</em>新手常把相近任务的工作一概说成“不适用”；本文按一致性检查、占据图、语义分割、运动分割四类分别说明为什么不行，并给出 100 ms 延迟这样的具体代价。</li><li><em>相关工作</em>先介绍相邻任务的方法，再单独一段逐条说明它们为何不能直接解决本文任务。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>先借事件相机定义任务，再指出激光雷达逐点采样本身就有微秒级时间分辨率，使“把这个任务搬到激光雷达上”显得顺理成章，随后逐一排除替代路线（FMCW、运动物体分割）。</dd><dt>摘要</dt><dd>用“现有做法延迟几十到几百毫秒”对“本文每点几微秒”形成数量级反差，一句话就把缺口和贡献对上了。</dd><dt>相关工作</dt><dd>先介绍相邻任务（运动物体分割）的四类方法，再单独用一段逐类说明它们为什么做不到“事件检测”（帧累积延迟、占据图开销大、学习法依赖标注），缺口和综述分开写，条理清楚。</dd><dt>方法</dt><dd>三个检测各对应一条遮挡原理，每条都按“物理现象→检测规则→误检来源→剔除办法”的顺序写，原理与实现一一对应。</dd><dt>实验</dt><dd>明确说明为何只选 LMNet 和 SMOS 两个代表方法、为何不比语义分割类和一致性检查类方法（目标不同、无开源实现），并为公平起见额外报告帧输出模式。</dd><dt>结论</dt><dd>Discussion 逐类对比本方法与学习类、一致性检查类、占据地图类方法的原理差异，解释“为什么本方法会更好”，而不是重复数字。</dd></dl><ul class="good"><li><em>实验</em>解释不比某些方法的理由（目标不同、无开源实现），而不是悄悄略过。</li><li><em>实验</em>对异常偏高的结果（nuScenes 上 IoU 更高）主动说明原因，避免读者误读。</li><li><em>结论</em>Discussion 坦承核心原理之一前人已用过，再说明本文的不同之处。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s41467-023-44554-8" target="_blank" rel="noopener">出版方页面</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44554-8/MediaObjects/41467_2023_44554_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="../figures.html#A12_F3">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-023-44554-8" target="_blank" rel="noopener">出版方页面</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-023-44554-8/MediaObjects/41467_2023_44554_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="figures.html#A12_F3">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="B01" data-dir="运动控制与操作" data-vt="综合类期刊" data-rv="0" data-cites="1479" data-year="2022">
@@ -223,7 +224,7 @@
     <p class="ds">强化学习训练的无人机在竞速中战胜人类世界冠军</p>
     <ul class="good"><li><em>引言</em>声称“首次”时加了限定语，并事先说明比较条件对人类公平（同样的飞行器、只用机载信息），而不是空喊超越人类。</li><li><em>摘要</em>没有堆砌数字，而是用比赛对手和条件（真实场地、机载传感器）让结论可检验。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>一条直线叙事：大背景（深度强化学习只在虚拟环境超过人）→具体任务→前人差多少→本文系统→怎么比→比的结果；并在引言里交代对手是谁、硬件是否相同，使“冠军级”这一说法可以被检验。</dd><dt>摘要</dt><dd>用对手身份（多位世界冠军、真实场地、一对一比赛）代替数字来界定结果的分量，结果句短而可检验。</dd><dt>相关工作</dt><dd>按时间线回顾自主竞速的进展，每到一个阶段先承认其成绩再用一句话点出差距（慢一倍、依赖动作捕捉导致比较不公平），自然引出本文的条件设定。</dd><dt>方法</dt><dd>把正文的系统总览和 Methods 的细节分开：正文用一节加一张总览图讲两大模块和仿真到现实的思路，Methods 再按仿真、训练、残差建模、感知逐块展开。</dd><dt>实验</dt><dd>不只报胜负，还把输掉的比赛按原因拆分，并逐段对比人机快慢、对差异给出可检验的假设（如规划时间尺度不同）。</dd><dt>结论</dt><dd>坦白说明系统相对人类飞手的结构性优势和劣势（惯性测量、延迟、相机帧率），让“冠军级”的比较更公平可信。</dd></dl><ul class="good"><li><em>方法</em>每个建模选择都附一句理由，例如感知残差是随机的所以用高斯过程，动力学残差基本确定所以用近邻回归。</li><li><em>实验</em>在仿真对比中主动给基线同样的真实数据，避免“只有我方用了额外信息”的不公平比较。</li><li><em>结论</em>主动列出人机比较中自己占的结构性便宜和具体局限（不会摔后恢复、怕光照变化）。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06419-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06419-4/MediaObjects/41586_2023_6419_MOESM1_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="../figures.html#B02_F2">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-023-06419-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06419-4/MediaObjects/41586_2023_6419_MOESM1_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="figures.html#B02_F2">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="B03" data-dir="运动控制与操作" data-vt="综合类期刊" data-rv="0" data-cites="2884" data-year="2025">
@@ -235,7 +236,7 @@
     <p class="ds">DreamerV3：一套超参数掌握上百种控制任务的世界模型方法</p>
     <ul class="good"><li><em>引言</em>缺口写的是使用者要付出的具体代价（专家经验、算力、反复试验），而不是泛泛的“性能还不够好”；结果只把一个标志性成果讲透，没有把所有实验都搬进引言。</li><li><em>方法</em>每个技巧都先说清它要解决的困难和常见替代做法为何失败，而不是只给公式。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>三段式极简结构：第一段从成就讲到“换领域就得重新调参”的瓶颈；第二段一句话给出本文及其核心想法，并概括证据的覆盖范围；第三段只挑一个公认难题作为标志性结果收尾。</dd><dt>摘要</dt><dd>缺口句直接点出“换一个领域就要大量调参”，本文句同时给出对比对象（专用方法）、范围（150 多个任务）和条件（单一配置），读者一句话就知道贡献边界。</dd><dt>相关工作</dt><dd>三段分别对应本文的三个卖点（通用算法、Minecraft、世界模型），并用资源对比（数百块 GPU 对一块 GPU、是否需要人类数据）说清与最接近工作的差别。</dd><dt>方法</dt><dd>整节围绕“固定超参数跨领域”这一目标组织，每个鲁棒性技巧都写成“难点—旧做法为何不行—新做法”的三步。</dd><dt>实验</dt><dd>每个基准用一个条目写清规模、预算和对手，再给一句结论；对不公平的比较（如对手用十倍数据、对手提前重置关卡）主动说明。</dd><dt>结论</dt><dd>结论很短，以两个具体的未来方向（从网络视频学世界知识、跨领域共用一个世界模型）收尾，而不是泛泛说“值得进一步研究”。</dd></dl><ul class="good"><li><em>实验</em>把基线的不公平之处（数据量多十倍、未公开的数据增强）主动写出来。</li><li><em>实验</em>开头一段先交代评测目标、对手选择原则和硬件，后面每个基准只用一个条目。</li><li><em>相关工作</em>用资源和数据依赖的具体对比来区分最接近的工作。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s41586-025-08744-2" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2301.04104" target="_blank" rel="noopener">arXiv</a> · <a href="../figures.html#B03_F1">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s41586-025-08744-2" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2301.04104" target="_blank" rel="noopener">arXiv</a> · <a href="figures.html#B03_F1">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="B04" data-dir="运动控制与操作" data-vt="领域期刊" data-rv="0" data-cites="670" data-year="2023">
@@ -259,7 +260,7 @@
     <p class="ds">用强化学习让人形机器人在真实世界行走</p>
     <ul class="good"><li><em>引言</em>核心想法写成“我们假设……”并举例说明机制，随后的结果预告逐项对应图号，读者能直接去核对，而不是堆砌形容词。</li><li><em>方法</em>先用 MDP/POMDP 把问题说清，再讲网络和训练，而不是直接从网络结构写起。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>提出方法之后单独用一段把自己放进方法谱系（域随机化的仿真到现实迁移），点出最近的两条路线各用什么结构，再把本文的核心想法表述成一个可检验的假设。</dd><dt>摘要</dt><dd>把方法背后的核心假设单独写成一句（历史观测-动作序列里含有环境信息，模型可以据此在上下文中自适应），让读者明白为什么选这种结构。</dd><dt>相关工作</dt><dd>提出方法之后单独用一小段把本文放进“域随机化+仿真到现实”的谱系，点出最近两条路线（LSTM 记忆网络、TCN 显式估计器），再顺势提出本文假设。</dd><dt>方法</dt><dd>Methods 开头一段先交代本节包含哪几块并指向总览图，随后从 MDP/POMDP 的问题设定讲起，读者始终知道每块在整体中的位置。</dd><dt>实验</dt><dd>对“涌现行为”（坡道上换步态、被台阶绊住后抬腿更高）不只放视频，还分析 transformer 隐状态的神经元响应和降维聚类，给出行为背后的证据。</dd><dt>结论</dt><dd>局限写得具体可复现：左右不对称（向左横移更好）、速度跟踪不够准、遇到很强的拉扯会摔倒。</dd></dl><ul class="good"><li><em>方法</em>每个训练技巧都从实际碰到的障碍讲起（如观测空间直接训练太慢），读者能看出为何需要它。</li><li><em>实验</em>消融时对每种网络结构单独调参并控制参数量，保证比较公平。</li><li><em>结论</em>局限写成具体、可观察的现象，而不是一句“仍有改进空间”。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1126/scirobotics.adi9579" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2303.03381" target="_blank" rel="noopener">arXiv</a> · <a href="../figures.html#B05_F8">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1126/scirobotics.adi9579" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2303.03381" target="_blank" rel="noopener">arXiv</a> · <a href="figures.html#B05_F8">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="B06" data-dir="运动控制与操作" data-vt="领域期刊" data-rv="0" data-cites="422" data-year="2023">
@@ -286,24 +287,24 @@
     <div class="lk"><a href="https://doi.org/10.1126/scirobotics.adg1462" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2310.10943" target="_blank" rel="noopener">arXiv</a></div>
   </div>
 </li>
-<li class="pp" id="B08" data-dir="运动控制与操作" data-vt="综合类期刊" data-rv="0" data-cites="2946" data-year="2023">
+<li class="pp" id="B08" data-dir="运动控制与操作" data-vt="会议" data-rv="0" data-cites="2946" data-year="2023">
   <div class="cit"><b class="s9">2,946</b><small>次被引</small><i style="width:38%"></i></div>
   <div>
     <h3 class="s6">Diffusion Policy</h3>
     <p class="tt" lang="en">Diffusion Policy: Visuomotor Policy Learning via Action Diffusion</p>
-    <div class="mt"><span class="vt gold">RSS</span><span>2023</span><span>运动控制与操作</span><span>Cheng Chi 等</span></div>
+    <div class="mt"><span class="vt">RSS</span><span>2023</span><span>运动控制与操作</span><span>Cheng Chi 等</span></div>
     <p class="ds">把扩散模型用作机器人视觉运动策略</p>
     <ul class="good"><li><em>引言</em>把从扩散模型继承来的优点和自己为机器人场景新增的设计分开陈述，没有把别人的性质算成自己的贡献；量化结果同时交代了评测范围。</li><li><em>方法</em>每个架构改动都交代动机，并说明适用条件和推荐的使用顺序。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>首段用三个任务特性（多模态、时序相关、高精度）定义难点，随后“方法带来的性质”列表与之呼应；再把“核心贡献”和“为了在实体机器人上用起来所做的技术贡献”分两层写。</dd><dt>摘要</dt><dd>第二句就把评测规模和平均提升幅度亮出来，读者在读机理之前先知道方法有多强。</dd><dt>相关工作</dt><dd>对同期的扩散策略工作单独一段说明各自侧重点不同、结论在仿真中一致，并强调本文真机实验的额外证据。</dd><dt>方法</dt><dd>在网络结构一节末尾给出&#x27;先用哪种、何时换另一种&#x27;的明确使用建议，把设计取舍变成可操作的指引。</dd><dt>实验</dt><dd>仿真结果用一组加粗的结论句组织（能表达短程/长程多模态、更适合位置控制、对延迟稳健等），每句后面再给证据。</dd><dt>结论</dt><dd>结论最后提出一个更高层的判断：策略结构本身是行为克隆的性能瓶颈，提醒领域不要只关注数据。</dd></dl><ul class="good"><li><em>实验</em>把仿真结果归纳成若干条结论句，而不是逐表复述数字。</li><li><em>实验</em>真机部分逐任务报告主要失败模式，不只报成功率。</li><li><em>相关工作</em>明确区分同期工作并说明本文与其关注点的不同。</li></ul></details>
     <div class="lk"><a href="https://doi.org/10.15607/rss.2023.xix.026" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2303.04137" target="_blank" rel="noopener">arXiv</a></div>
   </div>
 </li>
-<li class="pp" id="B09" data-dir="运动控制与操作" data-vt="综合类期刊" data-rv="0" data-cites="3500" data-year="2023">
+<li class="pp" id="B09" data-dir="运动控制与操作" data-vt="会议" data-rv="0" data-cites="3500" data-year="2023">
   <div class="cit"><b class="s9">3,500</b><small>次被引</small><i style="width:42%"></i></div>
   <div>
     <h3 class="s6">ALOHA</h3>
     <p class="tt" lang="en">Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware</p>
-    <div class="mt"><span class="vt gold">RSS</span><span>2023</span><span>运动控制与操作</span><span>Tony Z. Zhao 等</span></div>
+    <div class="mt"><span class="vt">RSS</span><span>2023</span><span>运动控制与操作</span><span>Tony Z. Zhao 等</span></div>
     <p class="ds">用低成本双臂硬件和动作分块学习精细操作</p>
     <ul class="good"><li><em>引言</em>每个设计选择都给了理由（为什么端到端、为什么一次预测一串动作），而不是只陈述“我们用了什么”。</li><li><em>相关工作</em>每段末尾都落到本文的切入角度。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>链式推进：每提出一个方案就指出它带来的新难题，再给出下一个方案（低成本硬件→精度差→端到端学习→依赖示教质量→遥操作系统；模仿学习误差累积→动作分块）。全程用同一个例子（开调料杯）把抽象难点讲具体。</dd><dt>摘要</dt><dd>用一个设问句把&#x27;低成本、不精确的硬件能否靠学习完成精细操作&#x27;立成全文要回答的问题，再分硬件和算法两层回应。</dd><dt>相关工作</dt><dd>每一段都以&#x27;本文从哪个角度处理&#x27;收尾，读者读完一段就知道这条线和本文的接口在哪里。</dd><dt>方法</dt><dd>硬件部分先列五条设计原则，再说明每个选型由哪几条原则推出，让工程取舍有据可查。</dd><dt>实验</dt><dd>按子任务逐级报告成功率，能看出基线卡在哪一步、本方法在哪一步损失，失败分析因此很具体。</dd><dt>结论</dt><dd>篇幅很短，用一个具体做不到的任务点出能力边界，再把详细局限放到附录。</dd></dl><ul class="good"><li><em>方法</em>每个设计前先说它要解决的具体困难，如朴素分块会导致动作突变。</li><li><em>实验</em>基线逐个说明结构差异，读者能理解对比的意义。</li><li><em>实验</em>对表现差的任务按阶段拆解失败模式并给出感知层面的原因。</li></ul></details>
@@ -343,7 +344,7 @@
     <p class="ds">四足在复杂地形上学习时自发出现步态切换</p>
     <ul class="good"><li><em>引言</em>对每个既有假说都写出支持它的研究和它解释不了的情形，而不是一句“尚无定论”带过；新概念给出了定义，并说明它与相近概念的包含关系。</li><li><em>引言</em>明确列出待回答的研究问题，后文实验逐一对应。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>科学问题型引言的展开顺序：现象→已有的几种假说及各自的反例→研究手段的局限（动物实验）与替代（机器人）→本文提出的新判据→编号列出的研究问题，用问题清单代替贡献清单。</dd><dt>摘要</dt><dd>把全文写成一个可检验的科学假说（可行性是步态转换的首要判据），摘要依次给出假说、方法、两种地形下的发现和由此得出的推论。</dd><dt>相关工作</dt><dd>先逐条梳理生物学界提出的几种步态转换判据并指出各自的反例，再用一段总结已有解释，自然引出本文的新判据。</dd><dt>方法</dt><dd>单设&#x27;运动指标&#x27;一节，逐个说明每个指标衡量什么、为什么能间接反映可行性以及它在哪些地形上不适用。</dd><dt>实验</dt><dd>用64组奖励权重的系统扫描和13种观测组合的消融来回答&#x27;哪个因素才是必要的&#x27;，实验设计直接服务于假说检验。</dd><dt>结论</dt><dd>用一组要点把每项实验发现对应到假说上，并为每条发现补上生物学旁证（如猫马后足踩前足落点、蟾蜍落地依赖前庭）。</dd></dl><ul class="good"><li><em>实验</em>用系统的参数扫描和消融检验&#x27;哪个因素必要&#x27;，而不只展示最好的一组。</li><li><em>实验</em>主动指出一个指标与实验结果不一致之处并解释其模型假设的局限。</li><li><em>方法</em>对核心概念（可行性）与相近概念做辨析，并说明各项间接指标的适用范围。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s41467-024-47443-w" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2306.07419" target="_blank" rel="noopener">arXiv</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47443-w/MediaObjects/41467_2024_47443_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="../figures.html#B12_F7">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-024-47443-w" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2306.07419" target="_blank" rel="noopener">arXiv</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-47443-w/MediaObjects/41467_2024_47443_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="figures.html#B12_F7">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="B13" data-dir="运动控制与操作" data-vt="综合类期刊" data-rv="1" data-cites="76" data-year="2025">
@@ -355,7 +356,7 @@
     <p class="ds">用稀疏字典学习做可解释、省样本的基于模型强化学习</p>
     <ul class="good"><li><em>引言</em>点出了最接近的前作（用单个 SINDy 模型加速强化学习），并用一句话说清本文在它基础上推广了什么。</li><li><em>引言</em>点名最接近的前作，并用一句话说清本文在其基础上扩展了什么。</li></ul>
     <details><summary>各章可学之处</summary><dl><dt>引言</dt><dd>第一段就把深度强化学习的三条缺点编号列出并立刻给出对策；之后三段分别铺垫两条技术线（基于模型的强化学习、稀疏字典学习）以及二者交汇处最接近的工作；贡献小节再用“方法能做到什么”的要点列表回应那三条缺点。</dd><dt>摘要</dt><dd>用两句分别点出深度强化学习的两类缺陷（样本代价高、黑箱且部署昂贵），再引入一种恰好针对这两点的工具，缺口与方法的对应很清楚。</dd><dt>相关工作</dt><dd>点名最接近的前作（用单个 SINDy 模型加速深度强化学习、只在简单基准上验证），一句话说明本文把它推广到模型集成并同时学习奖励。</dd><dt>方法</dt><dd>Methods 第一句就用算法框给出整个 Dyna 式流程，后续小节只补充采样策略、环境和评测设置。</dd><dt>实验</dt><dd>把样本效率换算成真实代价（全阶流体仿真每步约45秒、训练185小时对比代理环境14小时），读者能直观感受到收益。</dd><dt>结论</dt><dd>每条局限（长时域不稳定、字典规模随维度组合增长、部分可观测）都配上已有或可行的缓解路径，局限写成了后续研究的路线图。</dd></dl><ul class="good"><li><em>实验</em>把样本效率提升换算成实际计算时间，收益更具体。</li><li><em>实验</em>如实报告方法表现差的情形（部分随机种子失败、某环境策略蒸馏损失大）并分析原因。</li><li><em>结论</em>局限逐条配上可行的改进方向。</li></ul></details>
-    <div class="lk"><a href="https://doi.org/10.1038/s41467-025-65738-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2403.09110" target="_blank" rel="noopener">arXiv</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-65738-4/MediaObjects/41467_2025_65738_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="../figures.html#B13_F1">看收录的图</a></div>
+    <div class="lk"><a href="https://doi.org/10.1038/s41467-025-65738-4" target="_blank" rel="noopener">出版方页面</a> · <a href="https://arxiv.org/abs/2403.09110" target="_blank" rel="noopener">arXiv</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-65738-4/MediaObjects/41467_2025_65738_MOESM2_ESM.pdf" target="_blank" rel="noopener">公开评审文件</a> · <a href="figures.html#B13_F1">看收录的图</a></div>
   </div>
 </li>
 <li class="pp" id="C01" data-dir="计算机视觉" data-vt="会议" data-rv="0" data-cites="20204" data-year="2023">
@@ -525,8 +526,8 @@
 </footer>
 </div>
 
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=5e185b370e"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-<script src="../assets/papers.js"></script>
+<script src="../assets/papers.js?v=30393b7771"></script>
 </body>
 </html>

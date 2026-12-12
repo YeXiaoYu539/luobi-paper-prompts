@@ -7,3 +7,5 @@ _deploy_parts/
 _deploy.tar
 *.tar
 prototype/screenshots/_tmp/
+/备份/
+/.luobi-work/
