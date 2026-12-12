@@ -9,44 +9,84 @@
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{DESC}}">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23C8372D'/%3E%3Crect x='5' y='5' width='54' height='54' rx='5' fill='none' stroke='%23FBF3EA' stroke-opacity='.6' stroke-width='2'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23FBF3EA' font-family='serif' font-weight='700'%3E%E8%90%BD%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='8' fill='%23c8372d'/%3E%3Cpath d='M8 32.8 11.5 17 26 10.6l7.5 7.5L27 32.6 11.3 36l9.1-9.1a3.5 3.5 0 1 0-3.2-3.2Z' fill='%23fff8ed'/%3E%3Cpath d='m28.5 8 7.4 7.4' stroke='%23fff8ed' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem('luobi-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(_){}</script>
 <link rel="stylesheet" href="assets/site.css">
 {{PAGE_CSS}}
 </head>
 <body{{BODY_ATTRS}}>
-<div class="wrap">
-
-<header class="top">
-  <a class="brand" href="index.html" aria-label="落笔 首页">
-    <span class="seal s9" aria-hidden="true">落<br>笔</span>
-    <span><b class="s9">落笔</b><small>论文提示词手册 · 测试版</small></span>
-  </a>
-  <details class="field">
-    <summary aria-label="切换研究领域">{{FIELD_NAME}}<small>{{N_PAPERS}} 篇</small><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></summary>
-    <div class="fmenu">
-      <h5>研究领域</h5>
+<header class="masthead" id="top" tabindex="-1">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="落笔首页">
+      <svg class="seal" viewBox="0 0 44 44" aria-hidden="true">
+        <rect x="1" y="1" width="42" height="42" rx="8" fill="currentColor"/>
+        <path d="M8 32.8 11.5 17 26 10.6l7.5 7.5L27 32.6 11.3 36l9.1-9.1a3.5 3.5 0 1 0-3.2-3.2Z" fill="#fff8ed"/>
+        <path d="m28.5 8 7.4 7.4" stroke="#fff8ed" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <span><b class="s9">落笔</b><small>LUOBI</small></span>
+    </a>
+    <nav class="mainnav" aria-label="主导航">
+      <a href="index.html"{{ON_HOME}}>首页</a>
+      <a href="intro.html"{{ON_WRITE}}>论文写作</a>
+      <a href="figures.html"{{ON_FIG}}>科研绘图</a>
+      <a href="papers.html"{{ON_PAPERS}}>论文库</a>
+    </nav>
+    <div class="utilities">
+      <details class="field">
+        <summary aria-label="切换研究领域，当前为{{FIELD_NAME}}" title="切换研究领域">
+          <svg viewBox="0 0 24 24" class="layers" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>
+          {{FIELD_NAME}}
+          <svg viewBox="0 0 16 16" class="chevron" aria-hidden="true"><path d="m3.5 6 4.5 4.5L12.5 6"/></svg>
+        </summary>
+        <nav class="fmenu" aria-label="切换研究领域">
+          <div class="menu-label"><b class="s6">研究领域</b><small>切换后保留当前页面</small></div>
 {{FIELD_ITEMS}}
-      <h5>筹备中</h5>
-{{FIELDS_SOON}}
-      <p>切换领域，查看对应的写作范例、图样和论文。</p>
+        </nav>
+      </details>
+      <button class="theme" id="theme" type="button" aria-label="切换深色或浅色" title="切换深色或浅色">
+        <svg viewBox="0 0 24 24" class="moon" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z"/><path d="M17.5 3.5v5M15 6h5"/></svg>
+        <svg viewBox="0 0 24 24" class="sun" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
     </div>
-  </details>
-  <nav class="mainnav" aria-label="主导航">
-    <a href="intro.html"{{ON_WRITE}}>写作</a>
-    <a href="figures.html" class="fig{{ON_FIG}}">图表</a>
-    <a href="papers.html"{{ON_PAPERS}}>论文库</a>
-  </nav>
-{{SOCIAL_TOP}}
-  <button class="theme" id="theme" aria-label="切换深色或浅色">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-  </button>
+  </div>
 </header>
 
+<div class="wrap">
 {{BODY}}
-
-{{FOOTER}}
 </div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <div class="colophon">
+        <p class="s6">临顶刊之帖，<b class="s9">落笔</b>如有神。</p>
+        <img src="assets/landscape.svg" width="550" height="128" loading="lazy" alt="">
+      </div>
+      <nav aria-label="写作章节直达" class="foot-write">
+        <h2 class="s6">论文写作</h2>
+        <div>{{FOOT_CHAPTERS}}</div>
+      </nav>
+      <nav aria-label="研究资源">
+        <h2 class="s6">科研资源</h2>
+        <a href="figures.html">推荐图样</a>
+        <a href="figures.html#all">全部图样</a>
+        <a href="papers.html">论文库</a>
+      </nav>
+      <nav aria-label="关于落笔">
+        <h2 class="s6">关于落笔</h2>
+        <a href="{{REPO}}" target="_blank" rel="noopener" id="gh-link">GitHub 源码</a>
+        <a href="{{REPO}}/issues" target="_blank" rel="noopener">问题反馈</a>
+        {{SOCIAL}}
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span class="signature s6">落笔 <span>·</span> 论文提示词手册</span>
+      <div class="licenses"><a href="{{REPO}}/blob/main/LICENSE-CONTENT.md" target="_blank" rel="noopener">内容 CC BY 4.0</a><a href="{{REPO}}/blob/main/LICENSE" target="_blank" rel="noopener">代码 MIT</a><span>论文原图版权归原作者</span></div>
+      <span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">全站访问 <b id="busuanzi_value_site_pv"></b> 次</span>
+      <a href="#top" class="to-top">返回顶部 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V3m-6 6 6-6 6 6"/></svg></a>
+    </div>
+  </div>
+</footer>
 {{AFTER}}
 <script src="assets/site.js"></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>

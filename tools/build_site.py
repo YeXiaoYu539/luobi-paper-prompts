@@ -1,6 +1,6 @@
 """生成网站样张：首页、六个写作章节页、图表页、论文库，并按实际用到的字裁剪标题字体。
 用法: python build_site.py <项目目录> <模板目录> <字体源目录>
-  模板目录：shell.html（页眉页脚）、section.html、figures.html、figures.after.html、site.css、site.js、section.js、figures.js、papers.js。
+  模板目录：shell.html（页眉页脚）、section.html、figures.html、figures.after.html、landscape.svg、site.css、site.js、section.js、figures.js、papers.js。
   内容：content/fields/<领域>、content/intro、content/writing、content/figures 和 content/site.json。
   输出到 prototype/：index.html、<章节>.html、figures.html、papers.html、assets/、img/、fonts/。
 依赖: pip install fonttools brotli pillow
@@ -17,7 +17,6 @@ from showcase import writing_library, examples_html, load_figures, field_figures
 CHAPTERS = [("01", "abstract", "摘要", "ABSTRACT", "一"), ("02", "intro", "引言", "INTRODUCTION", "二"),
             ("03", "related", "相关工作", "RELATED WORK", "三"), ("04", "method", "方法", "METHOD", "四"),
             ("05", "experiments", "实验", "EXPERIMENTS", "五"), ("06", "conclusion", "结论", "CONCLUSION", "六")]
-SOON = ["医学", "电子信息", "自动化", "数学"]           # 领域菜单里“筹备中”的领域
 EN_NUM = {2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE"}
 CN_NUM = "壹贰叁肆伍陆"
 CIRC = "①②③④⑤⑥⑦⑧⑨"
@@ -64,14 +63,30 @@ def rel(frm, to):
     return ("../" * frm.count("/")) + to
 
 
-def field_items():
+FIELD_PATHS = {
+    "eng": "M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v4",
+    "rcv": "M8 3H4v4m12-4h4v4M4 17v4h4m12-4v4h-4M2 12q10-13 20 0-10 13-20 0zm13 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
+    "energy": "M8 2h8l4 7-4 7H8L4 9zM4 9h16M8 2l4 7 4-7m-4 7v7m-4 0-3 5m11-5 3 5",
+    "ai": "M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m14 0h3M2 15h3m14 0h3",
+    "ece": "M5 4a10 10 0 0 0 0 14M8 7a6 6 0 0 0 0 8M19 4a10 10 0 0 1 0 14M16 7a6 6 0 0 1 0 8M14 11a2 2 0 1 1-4 0 2 2 0 1 1 4 0m-2 2v8M9 21h6",
+    "mech": "M10 2h4l.6 2.5 2 .9L19 4l2 3.6-1.9 1.9v2.9l2.3 1.4-1.4 3.7-2.6-.4-2.7 2L14 22h-4l-.7-2.9-2.7-2-2.6.4-1.4-3.7 2.3-1.4V9.5L3 7.6 5 4l2.4 1.4 2-.9zM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0",
+    "climate": "M3 19h18m-18-4L9 6l5 9 3-4 4 4M14 5a3 3 0 1 1 3 3M7 22h10",
+    "bme": "M5 3c0 10 14 8 14 18M19 3c0 10-14 8-14 18M6 6h12M9 9h6m-6 6h6m-9 3h12",
+}
+
+
+def field_items(home=False):
     out = []
     for f in FIELDS:
-        page = CUR["page"]
-        href = rel(CUR["field"]["dir"] if CUR["field"] else "", f["dir"]) + page
-        on = CUR["field"] and f["id"] == CUR["field"]["id"]
-        out.append('      <a href="%s"%s><b>%s</b><small>%s 篇论文</small></a>' % (href, ' class="on" aria-current="true"' if on else "", E(f["name"]), f.get("n", "")))
+        href = rel(CUR["field"]["dir"], f["dir"]) + CUR["page"]
+        on = f["id"] == CUR["field"]["id"]
+        path = FIELD_PATHS.get(f["id"], FIELD_PATHS["eng"])
+        current = ' aria-current="page"' if on else ""
+        out.append(f'<a href="{href}"{current}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{path}"/></svg>'
+                   f'<b>{E(f["name"])}</b><small>{f["n"]} 篇{"论文" if home else ""}</small></a>')
     return "\n".join(out)
+
+
 DY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3v11.2a3.3 3.3 0 1 1-3.3-3.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14.5 3c.4 2.6 2.2 4.3 4.8 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
 
 
@@ -83,30 +98,19 @@ def socials(cls="soc"):
     return "".join(out)
 
 
-def social_top():
-    """页眉右侧的小图标：只放抖音。"""
-    return "".join('  <a class="theme dy" href="%s" target="_blank" rel="noopener me" title="作者的抖音：AI 工具实拍" aria-label="作者的抖音">%s</a>' % (E(l["url"]), DY_ICON)
-                   for l in SITE.get("links", []) if l.get("url") and l["platform"] == "抖音")
-
-
-def footer():
-    return """<footer class="foot">
-  <div class="f1"><span class="motto s6">帮你把稿子改好，不替你写。</span><span class="socs">%s</span></div>
-  <div class="f2"><span>测试版</span><span>内容 CC BY 4.0 · 代码 MIT</span><span>图表原图版权归原作者</span><span class="gh" hidden><a id="gh-link" href="#">GitHub</a></span><span id="busuanzi_container_site_pv" style="display:none" title="由第三方服务“不蒜子”统计，统计方会获得访问者的 IP 地址">访问 <b id="busuanzi_value_site_pv">…</b> 次</span></div>
-</footer>""" % socials()
-
-
-def shell(tpl, title, desc, body, nav, n_papers, after="", scripts=(), attrs=""):
-    soon = "\n".join('      <span>%s<small>筹备中</small></span>' % s for s in SITE.get("soon", SOON))
-    fname = CUR["field"]["name"] if CUR["field"] else FIELDS[0]["name"]
-    fn = CUR["field"].get("n", n_papers) if CUR["field"] else FIELDS[0].get("n", n_papers)
+def shell(tpl, title, desc, body, nav, after="", scripts=(), attrs=""):
+    fname = CUR["field"]["name"]
+    chapters = "".join(f'<a href="{cid}.html">{nm}</a>' for _, cid, nm, *_ in CHAPTERS)
+    social = "".join(f'<a href="{E(item["url"])}" target="_blank" rel="noopener me">{E(item["platform"])}主页</a>'
+                     for item in SITE.get("links", []) if item.get("url"))
     on = lambda k: ' class="on" aria-current="page"' if nav == k else ""
     page_css = {"write": "section", "fig": "figures"}.get(nav)
     style = f'<link rel="stylesheet" href="assets/{page_css}.css">' if page_css else ""
     out = tpl.replace("{{PAGE_CSS}}", style)
-    for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "N_PAPERS": str(fn), "FIELDS_SOON": soon, "FIELD_NAME": E(fname), "FIELD_ITEMS": field_items(),
-                 "ON_WRITE": on("write"), "ON_FIG": " on" if nav == "fig" else "", "ON_PAPERS": on("papers"),
-                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOTER": footer(), "SOCIAL_TOP": social_top()}.items():
+    for k, v in {"TITLE": title, "DESC": E(desc), "BODY": body, "AFTER": after, "FIELD_NAME": E(fname), "FIELD_ITEMS": field_items(),
+                 "ON_HOME": on("home"), "ON_WRITE": on("write"), "ON_FIG": on("fig"), "ON_PAPERS": on("papers"),
+                 "SCRIPTS": "\n".join('<script src="assets/%s"></script>' % s for s in scripts), "BODY_ATTRS": attrs, "FOOT_CHAPTERS": chapters,
+                 "SOCIAL": social, "REPO": E(SITE["repository"])}.items():
         out = out.replace("{{%s}}" % k, v)
     return out
 
@@ -284,15 +288,15 @@ def build_home(D, figs, metas):
     years = [int(p["year"]) for p in papers]
     F = {f["id"]: f for f in figs}
     ids = [f["id"] for f in figs if f["featured"]]
-    columns = [ids[:3], ids[3:6], ids[6:8]] if len(ids) >= 8 else [ids[i::3] for i in range(3)]
+    # 首页只陈列前六张图。让总高度较大的一列居中，避免左右留白过大。
+    columns = [ids[i:i + 2] for i in range(0, 6, 2)]
+    def column_height(column):
+        return sum(min(176, max(94, F[i]["h"] * 166 / F[i]["w"])) for i in column)
+    columns.sort(key=column_height)
+    columns = [columns[1], columns[2], columns[0]]
     covers = {cat: next(f["id"] for f in figs if f["大类"] == cat) for cat in CAT_DESC}
     wall = "".join('<div class="wc">%s</div>' % "".join(
         '<a href="figures.html#%s" title="%s"><img src="img/%s" alt="%s" width="%d" height="%d"></a>' % (i, E(F[i]["名称"]), F[i]["image"], E(F[i]["名称"]), F[i]["w"], F[i]["h"]) for i in col) for col in columns)
-    jump = "".join(
-        '<a href="%sindex.html"%s>%s</a>' % (
-            rel(CUR["field"]["dir"], item["dir"]),
-            ' aria-current="page"' if CUR["field"]["id"] == item["id"] else "", E(item["name"]))
-        for item in FIELDS)
     top = sorted(papers, key=lambda p: -p["cites"])
     famous = top[:6]
     fam = "".join('<a href="papers.html#%s">%s<small>%s</small></a>' % (p["id"], E(name(p)), format(p["cites"], ",")) for p in famous)
@@ -301,20 +305,20 @@ def build_home(D, figs, metas):
     cats = "".join('<a class="cat" href="figures.html#cat=%s"><img src="img/%s" alt="" loading="lazy"><span class="ct"><b class="s6">%s</b><small>%d 张 · %s</small></span></a>' % (
         c, F[covers[c]]["image"], c, sum(1 for f in figs if f["大类"] == c), CAT_DESC[c]) for c in ["示意图", "数据图", "组合图"])
     return '''<main>
-<nav class="field-strip" aria-label="浏览研究领域">%s</nav>
 <section class="home-hero">
   <div>
     <div class="kicker">%s · %s</div>
     <h1 class="s9"><span>照着顶刊，</span><br><span>写论文、<em>画图</em>。</span></h1>
-    <p class="verse s6"><span>临顶刊之帖，</span><span><b class="v-seal s9">落笔</b>如有神</span></p>
-    <p class="lead">从六章范例里挑一种写法，或从 %d 张论文原图里选布局、配颜色。带上简短提示词，和你的智能体一起改。</p>
-    <div class="cta"><a class="btn pri s6" href="intro.html">挑选写法 →</a><a class="btn s6" href="figures.html">挑选图样</a></div>
+    <p class="lead">从六章写作范例中挑选写法，或从 %d 张论文原图中选布局和配色。复制简短提示词，和你的智能体一起打磨。</p>
+    <div class="cta"><a class="btn pri s6" href="intro.html">挑选写法<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-6-6 6 6-6 6"/></svg></a><a class="btn s6" href="figures.html">挑选图样<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10h16m-6-6 6 6-6 6"/></svg></a></div>
   </div>
   <div>
     <div class="wall">%s</div>
-    <p class="wall-cap">点击原图，试试不同配色</p>
+    <a class="wall-cap" href="figures.html">浏览本领域推荐图样 <span aria-hidden="true">↗</span></a>
   </div>
 </section>
+
+<nav class="field-strip" aria-label="浏览研究领域">%s</nav>
 
 <section class="band">
   <div class="sec-h"><h2 class="s6">范例来自哪些论文</h2><i>EVIDENCE</i><a href="papers.html">看全部 %d 篇 →</a></div>
@@ -337,7 +341,7 @@ def build_home(D, figs, metas):
   <div class="sec-h"><h2 class="s6">图表</h2><i>FIGURES</i><a href="figures.html#all">看全部 %d 张 →</a></div>
   <div class="cats">%s</div>
 </section>
-''' % (jump, E(S["field_name"]), publication_mix(S), len(figs), wall, S["n"], S["n"], min(years), max(years), wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
+''' % (E(S["field_name"]), publication_mix(S), len(figs), wall, field_items(home=True), S["n"], S["n"], min(years), max(years), wan(S["cites_sum"]), S["cites_source"], S["cites_date"], format(S["cites_median"], ","),
               paper_stat(S), venue_tags(papers, 6), fam, chs, len(figs), cats) + "</main>"
 
 
@@ -423,7 +427,7 @@ def build_papers(D):
     <div>%s</div>
   </div>
   <div class="vrow">%s</div>
-  <p class="beta"><b>测试版</b><span>一句话介绍和可学之处由智能体阅读原文后整理，还没有逐条人工核对。发现与原文不符的地方，欢迎在 GitHub 提问题反馈。</span></p>
+  <p class="beta"><b>测试版</b><span>一句话介绍和可学之处由智能体阅读原文后整理，还没有逐条人工核对。如与原文不符，欢迎<a href="{{REPO}}/issues" target="_blank" rel="noopener">在 GitHub 反馈</a>。</span></p>
 </section>
 
 <div class="pfil">
@@ -473,7 +477,7 @@ def main():
     out = os.path.join(root, "prototype")
     for d in ("fonts", "assets", "img"): os.makedirs(os.path.join(out, d), exist_ok=True)
     revisions = {}
-    for asset in ("site.css", "site.js", "section.css", "section.js", "figures.css", "figures.js", "papers.js"):
+    for asset in ("site.css", "site.js", "landscape.svg", "section.css", "section.js", "figures.css", "figures.js", "papers.js"):
         source = Path(tdir) / asset
         shutil.copy(source, Path(out) / "assets" / asset)
         revisions[asset] = hashlib.sha256(source.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:10]
@@ -525,16 +529,16 @@ def main():
             body, P, full = build_section(md, ch, T("section.html"), D, figs)
             metas[ch[1]] = {}
             attrs = ' class="wide write-page" data-ref="%s"' % E(P["ref"])
-            write(ch[1] + ".html", shell(shell_t, "%s · %s · 落笔 论文提示词手册" % (ch[2], F["name"]), P["desc"], body, "write", n, scripts=["section.js"], attrs=attrs))
+            write(ch[1] + ".html", shell(shell_t, "%s · %s · 落笔 论文提示词手册" % (ch[2], F["name"]), P["desc"], body, "write", scripts=["section.js"], attrs=attrs))
             for line in full.split("\n"):             # 提示词里由脚本渲染成宋体的行
                 if re.match(r"^第.步：", line) or line in ("结构", "表达", "底线", "我的材料"):
                     c.chars["s6"].update(line)
         CUR["page"] = "papers.html"
         write("papers.html", shell(shell_t, "论文库 · %s · 落笔 论文提示词手册" % F["name"], "落笔 %s 的写作规则来自这 %d 篇高引论文：出处、被引次数和每篇的可学之处。" % (F["name"], n),
-                                   build_papers(D), "papers", n, scripts=["papers.js"], attrs=' class="wide"'))
+                                   build_papers(D), "papers", scripts=["papers.js"], attrs=' class="wide"'))
         CUR["page"] = "index.html"
         write("index.html", shell(shell_t, "落笔 · 照着顶刊写论文、画图" + ("" if not F["dir"] else " · " + F["name"]), "论文写作提示词和顶刊图表样式，规则来自 %d 篇高引论文的统计。" % n,
-                                  build_home(D, figs, metas), "home", n, attrs=' class="wide"'))
+                                  build_home(D, figs, metas), "home", attrs=' class="wide"'))
         CUR["page"] = "figures.html"
         # 双击 HTML 也能复制图片，各领域共用同一份按需加载的本地图像数据。
         items = [dict(f, src=rel(F["dir"], "") + "img/" + f["image"]) for f in figs]
@@ -544,15 +548,17 @@ def main():
         data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
         after = T("figures.after.html").replace("{{DATA}}", data)
         write("figures.html", shell(shell_t, "科研图表 · %s · 落笔" % F["name"],
-              "浏览论文图样，独立选择参考图与配色，生成简短的绘图提示词。", body, "fig", n,
+              "浏览论文图样，独立选择参考图与配色，生成简短的绘图提示词。", body, "fig",
               after=after, scripts=["figures.js"], attrs=' class="wide"'))
     images = {}
     for f in library:
         with open(os.path.join(out, "img", f["image"]), "rb") as img:
             mime = "image/jpeg" if f["image"].endswith(".jpg") else "image/webp"
             images[f["id"]] = "data:" + mime + ";base64," + base64.b64encode(img.read()).decode()
-    with open(os.path.join(out, "assets", "offline-images.js"), "w", encoding="utf-8") as file:
-        file.write("window.luobiImages=" + json.dumps(images, separators=(",", ":")) + ";\n")
+    offline = Path(out) / "assets" / "offline-images.js"
+    bundle = "window.luobiImages=" + json.dumps(images, separators=(",", ":")) + ";\n"
+    if not offline.exists() or offline.read_text(encoding="utf-8") != bundle:
+        offline.write_text(bundle, encoding="utf-8")
     for f in library:
         c.chars["s6"].update(f["名称"])
     c.chars["s9"].update("已复制")

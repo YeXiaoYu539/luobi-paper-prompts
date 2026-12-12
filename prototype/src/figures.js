@@ -372,6 +372,19 @@
       setScope('all');
     }
   }
+  // 页脚跳转即使目标和地址栏的散列相同，也应清除旧筛选并回到图样墙顶部。
+  document.querySelectorAll('.foot a[href^="figures.html"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      const all = link.hash === '#all';
+      reset();
+      setScope(all ? 'all' : 'featured');
+      history.replaceState(null, '', location.pathname + location.search + link.hash);
+      document.querySelector('.fig-scope [aria-pressed="true"]').focus({preventScroll: true});
+      window.scrollTo({top: 0});
+    });
+  });
   setScope(scope);
   fromHash();
   window.addEventListener('hashchange', fromHash);

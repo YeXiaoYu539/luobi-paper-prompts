@@ -12,6 +12,9 @@ class Page(HTMLParser):
         self.path = path
         self.ids = set()
         self.links = []
+        self.nav = None
+        self.nav_links = {}
+        self.current = {}
         self.examples = []
         self.comparison = []
         self.data = {}
@@ -23,6 +26,12 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "nav":
+            self.nav = a.get("aria-label")
+        if tag == "a" and self.nav:
+            self.nav_links.setdefault(self.nav, []).append(a["href"])
+            if a.get("aria-current") == "page":
+                self.current.setdefault(self.nav, []).append(a["href"])
         if "id" in a:
             self.ids.add(a["id"])
         if tag == "script":
@@ -36,6 +45,8 @@ class Page(HTMLParser):
                 self.links.append(a[key])
 
     def handle_endtag(self, tag):
+        if tag == "nav":
+            self.nav = None
         if tag == "script":
             self.script = None
 
@@ -56,6 +67,8 @@ def check_field(directory, field):
     assert len(records) == len(identities) == library["summary"]["n"], source
     assert len({p["doi"].lower() for p in records}) == len(records), source
     assert "" not in journals and len(journals) >= 30, (source, len(journals))
+    cited = {p["doi"].strip().lower() for p in records if p["vtype"] != "会议" and p["cites"] >= 100}
+    assert len(cited) >= 30, (source, len(cited))
     assert identities <= papers.ids, source
     assert all(p["cites"] >= 0 and p["venue"] and p["learn"] for p in records), source
     papers.ids.update("rule=" + key for key in papers.data["rules"])
@@ -79,7 +92,7 @@ def check_field(directory, field):
         page = pages[chapter]
         assert len(page.examples) >= 3 and set(page.examples) <= identities, page.path
         assert len(set(page.examples)) == len(page.examples), page.path
-        assert {"p-full", "p-short", "copy", "prompt", "reading"} <= page.ids, page.path
+        assert {"p-full", "p-short", "copy", "prompt", "reading", "draft", "dock"} <= page.ids, page.path
         if chapter == "intro":
             assert len(set(page.comparison)) == 3 and set(page.comparison) <= set(page.examples), page.path
     print(field["name"], len(journals), "篇期刊论文，", sum(len(p.examples) for p in pages.values()), "个范例，", len(field["gallery"]), "张推荐图")
@@ -94,6 +107,13 @@ def main():
         pages.update(check_field(root / "prototype" / field["dir"], field))
     count = 0
     for path, page in pages.items():
+        assert {"top", "theme", "gh-link"} <= page.ids, path
+        expected = {root / "prototype" / field["dir"] / path.name for field in fields}
+        for nav in (["切换研究领域", "浏览研究领域"] if path.name == "index.html" else ["切换研究领域"]):
+            assert {(path.parent / href).resolve() for href in page.nav_links[nav]} == expected, path
+            assert [(path.parent / href).resolve() for href in page.current[nav]] == [path], path
+        assert len(page.nav_links["写作章节直达"]) == 6, path
+        assert page.current["主导航"] == [path.name if path.name in ("index.html", "figures.html", "papers.html") else "intro.html"], path
         for link in page.links:
             url = urlsplit(link)
             if url.scheme or url.netloc:

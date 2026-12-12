@@ -3,7 +3,7 @@
 .writing { --accent: var(--red-ink); }
 .chapters ol {
   display: flex;
-  gap: 36px;
+  gap: 38px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -13,12 +13,13 @@
   display: block;
   padding: 15px 2px 13px;
   border-bottom: 2px solid transparent;
-  font-size: 16px;
+  font-size: 15px;
   letter-spacing: .06em;
   color: var(--ink2);
 }
 .chapters a:hover, .chapters .on a { color: var(--accent); border-color: currentColor; }
-.chapters li span { display: none; }
+.chapters li span { margin-right: 7px; font: 13px var(--latin); opacity: .72; }
+@media (max-width: 760px) { .chapters li span { display: none; } }
 .write-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; padding: 36px 0 24px; }
 .write-head h1 { margin: 0; font-size: clamp(42px, 5vw, 60px); line-height: 1.15; letter-spacing: .04em; }
 .write-head p { margin: 12px 0 0; color: var(--ink2); }
@@ -85,7 +86,7 @@
 .advanced-guide summary { cursor: pointer; font-size: 15px; }
 .write-source p { color: var(--ink2); font-size: 13px; }
 .write-page .sec { padding-top: 50px; }
-.write-page .foot { padding-bottom: 96px; }
+
 :is(#reading,#compare) {
   width: min(610px,calc(100vw - 28px)); max-height: 86dvh; background: var(--sheet);
   padding: 32px; border: 1px solid var(--rule); border-radius: 9px; color: var(--ink); overscroll-behavior: contain;

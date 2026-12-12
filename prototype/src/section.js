@@ -247,11 +247,21 @@
     event.target.textContent = all ? '收起' : event.target.dataset.label;
   });
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-      const show = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
+    const footer = document.querySelector('.foot');
+    // 直接跳到自查或写作依据时可能跳过整张提示卡，观察从章首到卡片末尾的完整区域。
+    const draft = $('draft');
+    let pastPrompt = false, atFooter = false;
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.target === draft) pastPrompt = !entry.isIntersecting && entry.boundingClientRect.bottom < 0;
+        if (entry.target === footer) atFooter = entry.isIntersecting;
+      }
+      const show = pastPrompt && !atFooter;
       $('dock').hidden = !show;
       $('dock').classList.toggle('on', show);
-    }).observe(prompt);
+    });
+    observer.observe(draft);
+    observer.observe(footer);
   }
   filter();
   render();

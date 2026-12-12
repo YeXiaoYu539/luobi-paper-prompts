@@ -31,7 +31,7 @@
   function fromHash(){
     var h=decodeURIComponent(location.hash.slice(1));
     if(/^rule=/.test(h)&&R[h.slice(5)]){st.rule=h.slice(5);apply();$('rulebar').scrollIntoView({block:'center'});}
-    else if(h&&$(h)){var li=$(h);li.classList.remove('hide');var d=li.querySelector('details');if(d)d.open=true;
+    else if(h&&items.includes($(h))){var li=$(h);li.classList.remove('hide');var d=li.querySelector('details');if(d)d.open=true;
       li.scrollIntoView({block:'start'});li.classList.remove('hl');void li.offsetWidth;li.classList.add('hl');}
   }
   sort();apply();fromHash();addEventListener('hashchange',fromHash);

@@ -1,19 +1,44 @@
 (function(){
-  /* 深浅色切换、领域菜单 */
-  document.addEventListener('click',function(e){
-    var t=e.target.closest('#theme');
-    if(t){var r=document.documentElement,dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
-      r.setAttribute('data-theme',dark?'light':'dark');try{localStorage.setItem('luobi-theme',dark?'light':'dark')}catch(_){}}
-    var m=document.querySelector('.field[open]');if(m&&!e.target.closest('.field'))m.removeAttribute('open');
+  const theme = document.getElementById('theme');
+  const root = document.documentElement;
+  const media = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : media.matches;
+  function updateLabel(){
+    theme.title = isDark() ? '切换至浅色模式' : '切换至深色模式';
+    theme.setAttribute('aria-label',theme.title);
+  }
+  updateLabel();
+  media.addEventListener?.('change',updateLabel);
+  theme.addEventListener('click',()=>{
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('luobi-theme',root.dataset.theme); } catch (_) {}
+    updateLabel();
   });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.field[open]');if(m)m.removeAttribute('open');}});
-  /* 部署在 GitHub Pages 时，由网址推出仓库地址，显示在页脚 */
-  var h=location.hostname;
-  if(/\.github\.io$/.test(h)){var u=h.split('.')[0],r=location.pathname.split('/')[1];
-    var a=document.getElementById('gh-link');if(a&&r){a.href='https://github.com/'+u+'/'+r;a.parentNode.hidden=false;}}
-  /* 浏览量：不蒜子常要几秒才返回，先显示占位，取到数字后由它填入；本地打开或 20 秒仍无数字就隐藏 */
-  ['site','page'].forEach(function(k){var c=document.getElementById('busuanzi_container_'+k+'_pv');if(!c)return;
-    if(location.protocol==='file:')return;
-    c.style.display='inline';
-    setTimeout(function(){var v=document.getElementById('busuanzi_value_'+k+'_pv');if(v&&!/\d/.test(v.textContent))c.style.display='none';},20000);});
+  const menu = document.querySelector('.field');
+  for(const type of ['click','focusin']){
+    document.addEventListener(type,event=>{
+      if(menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+  }
+  document.addEventListener('keydown',event=>{
+    if(event.key === 'Escape' && menu.open){
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+  // 统计结果到达后再显示，避免空白数字占位或网络失败时残留省略号。
+  for (const scope of ['site','page']) {
+    const box = document.getElementById('busuanzi_container_'+scope+'_pv');
+    if (!box) continue;
+    const value = document.getElementById('busuanzi_value_'+scope+'_pv');
+    const reveal = () => {
+      if (/\d/.test(value.textContent)) {
+        box.style.display = 'inline';
+        observer.disconnect();
+      }
+    };
+    const observer = new MutationObserver(reveal);
+    observer.observe(value, {childList:true, characterData:true, subtree:true});
+    reveal();
+  }
 })();
